@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dracola" nameDescription="a dracola" race="undead" experience="165000" evented = "25" speed="410" skulled="2" looting="1" manacost="0">
+	<health now="350000" max="350000"/>
+	<look type="231" corpse="41162"/>
+	<targetchange interval="2000" chance="5"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="1"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="spawn_for_time"/>
+    </script>
+	<attacks>
+	<attack name="melee" interval="1500" min="-3500" max="-5000"/>
+	<attack name="lifedrain" interval="2000" chance="20" length="8" spread="3" min="-3500" max="-7000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>	
+	<attack name="poison" interval="2000" chance="20" length="8" spread="3" min="-1800" max="-3500">
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+	<attack name="physical" interval="2000" chance="10" length="8" spread="3">
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+	<attack name="physical" interval="3000" chance="20" range="3" min="-4000" max="-6000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="7" target="1" min="-3000" max="-6200">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+		<attack name="poison" interval="2000" chance="20" range="7" min="-1500" max="-3400">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="25" target="1" range="7" min="-1900" max="-3500">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="40" min="2000" max="6000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="-18"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+		<immunity drown="1"/>
+	</immunities>
+	<voices interval="2000" chance="5">
+		<voice sentence="DEATH CAN'T STOP MY HUNGER!" yell="1"/>
+	</voices>
+</monster>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Elder Wyrm" nameDescription="an elder wyrm" race="blood" experience="42000" evented = "4" skulled="1" looting="1" speed="420" manacost="0">
+	<health now="38000" max="38000"/>
+	<level min="650" max="750"/>
+	<look type="561" corpse="41162" />
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<script>
+       <event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+    </script>
+
+    <attacks>
+		<attack name="melee" interval="2000" min="-1600" max="-2700" />
+		<attack name="energy" interval="2000" chance="15" radius="4" target="1" min="-1000" max="-2100">
+			<attribute key="areaEffect" value="teleport" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" radius="5" target="0" min="-1100" max="-2200">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" length="8" spread="0" min="-1100" max="-2200">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" length="5" spread="2" target="1" min="-1200" max="-2200">
+			<attribute key="areaEffect" value="blacksmoke" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="40">
+        <defense name="healing" interval="2000" chance="17" min="300" max="800">
+            <attribute key="areaEffect" value="blueshimmer"/>
+        </defense>
+    </defenses>
+    <elements>
+    <element firePercent="10" />
+    <element earthPercent="10" />
+    <element energyPercent="10" />
+    <element deathPercent="10" />
+    <element physicalPercent="10" />
+    <element holyPercent="10" />
+    <element icePercent="10" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Shriiiek" yell="1" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="25" chance="65000"/><!-- Platinum Coin -->
+		<item id="11302;11301;11304;11303;8891;9931;11356;2645" chance="3000" /><!-- zaoan helmet -->
+		<item id="8889;8887;12607;8880;2522;2520;11117;5741" chance="4500" /><!-- skullcrackerarmor;frozen plate;elite draken mail;swamplair armor -->
+		<item id="40407" countmax="1" chance="25"/><!-- star coins -->
+	</loot>
+</monster>
+

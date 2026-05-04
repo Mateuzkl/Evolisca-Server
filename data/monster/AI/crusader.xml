@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Crusader" nameDescription="a crusader" race="blood" experience="0" monsterLevel="0" speed="750" damagereduction="80" power ="5" damagepenetration="20">
+	<health now="77500" max="77500"/>
+	<look type="145" corpse="6080"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag armpenpercent="15"/>
+		<flag respenpercent="15"/>
+	</flags>
+	<script>
+        <event name="last_bastion"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-3000" max="-5000" stunchance="15"/>
+		<attack name="Ultra Berserk" interval="1000" min="-27000" max="-28000"/>
+	</attacks>
+	<defenses armor="95" defense="95">
+		<defense name="healing" interval="1000" min="17000" max="19000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+</monster>

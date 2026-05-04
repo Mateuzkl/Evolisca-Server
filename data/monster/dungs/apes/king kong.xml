@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="King Kong" nameDescription="a dungeon monster" race="blood" experience="30000" evented = "25" speed="360" dungeon="1"><!--dungeon, promoted-->
+	<health now="45000" max="45000"/>
+	<look type="721" corpse="41162" corpseActionId = "41022"/>
+	<level min="100" max="100"/>
+	<targetchange interval="5000" chance="15"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="75"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+       <event name="auto_loot"/>
+       <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000"  min="-210" max="-400"/>
+		<attack name="physical" interval="1300" chance="55" range="3" target="1"  min="-200" max="-600">
+			<attribute key="areaEffect" value="groundshaker"/>
+		</attack>
+		<attack name="physical" interval="1500" chance="45" range="7"  min="-200" max="-700">
+			<attribute key="shootEffect" value="largerock"/>
+		</attack>
+	</attacks>
+	
+	<defenses armor="10" defense="10"/>
+	
+	<voices interval="5000" chance="5">
+		<voice sentence="Hugah!"/>
+		<voice sentence="Ungh! Ungh!"/>
+		<voice sentence="Huaauaauaauaa!"/>
+	</voices>
+	
+	<loot>
+		<item id="2160" countmax="15" chance="45412"/><!-- crystal coin -->
+        <item id="40407" countmax="2" chance="3000"/><!-- star coins -->
+        <item id="13247" chance="1000" warn="2"/><!-- Rapid Boar mount -->
+        <item id="25376" countmax="2" chance="2000"/><!-- dungeon token -->
+        <item id="41048"  chance="2000"/><!-- upgrade stone -->
+        <item id="5883" countmax="3" chance="10000"/><!-- ape fur -->
+        <item id="25380"  chance="2000"/><!-- talent token -->
+	</loot>
+</monster>

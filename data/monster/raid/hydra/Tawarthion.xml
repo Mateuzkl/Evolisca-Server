@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Tawarthion" nameDescription="a Tawarthion" race="blood" experience="700000" speed="650" skulled="2" looting="1" manacost="0">
+	<health now="5000000" max="5000000" />
+	<look type="1144" corpse="41162" />
+	<targetchange interval="4000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag ignorespawnboost="1"/>
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-8500" max="-10000"/>
+		<attack name="earth" interval="2000" chance="35" range="7" min="-8500" max="-16000">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="poisonfield" interval="2000" chance="20" radius="4" target="0" />
+		<attack name="poisoncondition" interval="2000" chance="10" length="8" spread="0" min="-550" max="-1000">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="fire" interval="1000" chance="25" target="1" radius="4" min="-9000" max="-17000">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="25" target="0" length="5" spread="0" min="-7000" max="-14000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="15" target="0" radius="3" range="7" min="-800" max="-1500">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="40" min="3000" max="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="20" />
+    <element earthPercent="20" />
+    <element energyPercent="20" />
+    <element deathPercent="20" />
+    <element physicalPercent="20" />
+    <element holyPercent="20" />
+    <element icePercent="20" />
+  </elements>
+	<immunities>
+		<immunity earth="0" />
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Munch munch munch!" />
+	</voices>
+<loot>
+        <item id="2160" countmax="50" chance="75000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="40407" countmax="30" chance="20000"/><!-- star coins -->
+        <item id="25380" chance="2500"/><!-- talent token --> 
+        <item id="46236" countmax="1" chance="100000"/><!-- raid token -->  
+        <item id="46047;46048;46049;46050" countmax="1" chance="70000"/> <!-- bloodforge (helmet - armor - legs - boots)-->
+    </loot>
+</monster>
+

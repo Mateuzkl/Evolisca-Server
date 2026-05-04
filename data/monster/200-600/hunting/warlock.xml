@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Warlock" nameDescription="a warlock" race="blood" experience="37375" speed="350" skulled="1" evented = "3" looting="1" manacost="0">
+	<health now="35500" max="35500"/>
+	<level min="550" max="650"/>
+	<look type="130" head="19" body="71" legs="128" feet="128" addons="1" corpse="41162"/>
+	<targetchange interval="5000" chance="30"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1000" max="-1600"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-700" max="-1600">
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="17" range="7" min="-400" max="-1100"/>
+		<attack name="speed" interval="2000" chance="12" range="7" speedchange="-600" duration="40000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="35" range="7" radius="3" target="1" min="-1000" max="-1700">
+			<attribute key="shootEffect" value="burstarrow"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="firefield" interval="2000" chance="20" range="7" radius="2" target="1">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="20" length="8" spread="0" min="-900" max="-1700">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+		<attack name="speed" interval="6000" chance="10" range="5" speedchange="-600" duration="20000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35">
+		<defense name="healing" interval="1000" chance="25" min="600" max="1200">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="10" />
+    <element earthPercent="10" />
+    <element energyPercent="10" />
+    <element deathPercent="10" />
+    <element physicalPercent="10" />
+    <element holyPercent="10" />
+    <element icePercent="10" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="stone golem" interval="2000" chance="10" max="1"/>
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Learn the secret of our magic! YOUR death!"/>
+		<voice sentence="Even a rat is a better mage than you."/>
+		<voice sentence="We don't like intruders!"/>
+	</voices>
+	<loot>
+		<item id="2148" countmax="80" chance="36500"/><!-- gold coin -->
+		<item id="2148" countmax="70" chance="3t6500"/><!-- gold coin -->
+		<item id="2679" countmax="5" chance="55000"/><!-- cherry -->
+		<item id="2689" countmax="1" chance="22500"/><!-- bread -->
+		<item id="2498;2516;2466;2470" countmax="1" chance="1500"/><!-- royal helmet dragon shield golden armor golden legs-->
+		<item id="7884;2536;2195;2487" countmax="1" chance="3000"/><!-- terra mantle medusa shield boots of haste crown armor-->
+		<item id="2519;2491;2488;2492" countmax="1" chance="2000"/><!-- crown shield crown helmet crown legs dragon scale mail-->
+		<item id="40407" countmax="1" chance="25"/><!-- star coins -->
+		<item id="5912;5909" countmax="1" chance="5000"/><!-- blue and white pieces of cloth.-->
+	</loot>
+</monster>

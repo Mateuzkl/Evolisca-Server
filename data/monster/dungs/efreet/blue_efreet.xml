@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Blue Efreet" nameDescription="a blue efreet" race="blood" experience="1500000" dungeon="1" skulled="1" looting="1" speed="650"><!--dungeon, promoted-->
+	<health now="800000" max="800000"/>
+	<look type="1691" corpse="0"/>
+	<level min="3000" max="3000"/>
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-3000" max="-5000" />
+		<attack name="physical" interval="2000" chance="40" radius="4" target="1" range="7" min="-3000" max="-5000">
+			<attribute key="shootEffect" value="huntingspear" />
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="7" min="-4000" max="-5500">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="140"/>
+	<loot>
+
+	</loot>
+</monster>

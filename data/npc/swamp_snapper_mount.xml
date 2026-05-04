@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Shams" walkinterval="2000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="128" mount="886" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					local state = getCreatureStorage(cid, PlayerStorageKeys.swamp_snapper_mount_unlock)
+					if(not canPlayerRideMount(cid, 95)) then
+						if(state == -1) then
+							selfSay("Hello "..getCreatureName(cid)..". I'm the local voodoomaster, i'm taming Swamp Snapper for the rituals. ({mount})", cid)
+							_state.topic = 1
+						elseif(state == 1) then
+							selfSay("You got all needed ingridients? ({yes}/{no})", cid)
+							_state.topic = 3
+						end
+					else
+						selfSay("You have already unlocked this mount!", cid)
+						_state.isidle = true
+					end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="mount" topic="1">
+		<response>
+			<action name="script">
+			<![CDATA[     
+				selfSay("I can trade you a Swamp Snapper... But i would like something from you, i need some ingredients for the next ritual. Can you get them for me? ({yes}/{no})", cid)				
+				_state.topic = 2
+			]]> 
+			</action>
+		</response>
+	</interact>
+		
+	<interact keywords="yes" topic="2">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Great, bring me 100x swamp grass, 100x swampling mosses. You will need to kill alot of Swamp Snapper to get those, you can find the Swamp Snapper roaming the mountains. I will wait for you here...", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.swamp_snapper_mount_unlock, 1)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="3">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			if(getPlayerItemCount(cid, 10603) >= 100 and getPlayerItemCount(cid, 20102) >= 100) then
+				doPlayerRemoveItem(cid, 10603, 100)
+				doPlayerRemoveItem(cid, 20102, 100)
+				doPlayerAddMount(cid, 95)
+				doPlayerAddExp(cid, 8000000)
+				doCreatureSetStorage(cid, PlayerStorageKeys.swamp_snapper_mount_unlock, 2)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned 8,000,000 experience points and You have unlocked Swamp Snapper mount, thanks.", cid)
+				doGratz(cid)
+			else
+				selfSay("Are you trying to trick me? We made a deal. 100x swamp grass, 100x swampling mosses no more, no less. Come back when you got it.", cid)
+			end
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="no">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Ohhh, I guess you dont want the mount then, comne back if you change your mind.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+		
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Bye!", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>
+
+
+
+
+
+
+

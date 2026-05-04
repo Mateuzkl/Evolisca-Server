@@ -1,0 +1,73 @@
+[28/5/2025 18:57:10] /attr attack, add, 100
+[28/5/2025 18:57:11] /attr attack, add, 100
+[28/5/2025 18:57:15] /attr attack, 100
+[28/5/2025 18:57:19] /attr attack 100
+[28/5/2025 18:57:28] /attr attack
+[28/5/2025 18:57:38] /attr attack;
+[28/5/2025 18:57:41] /attr add
+[28/5/2025 18:57:44] /attr add attack
+[28/5/2025 18:57:47] /attr add attack 1000
+[28/5/2025 18:57:49] /attr add attack 1000
+[28/5/2025 18:57:50] /attr add attack 1000
+[28/5/2025 18:57:50] /attr add attack 1000
+[28/5/2025 18:57:53] /attr add attack, 1000
+[28/5/2025 18:57:57] /attr add attack 12321321312
+[28/5/2025 18:58:1] /attr set
+[28/5/2025 18:58:4] /attr set attack 1000
+[28/5/2025 19:1:22] /lua doSetItemAttribute(getPlayerSlotItem(CONST_SLOT_LEFT), ITEM_ATTRIBUTE_ATTACK, 10000)
+[28/5/2025 19:1:22] /lua doSetItemAttribute(getPlayerSlotItem(CONST_SLOT_LEFT), ITEM_ATTRIBUTE_ATTACK, 10000)
+[28/5/2025 19:1:28] /lua doSetItemAttribute(getPlayerSlotItem(CONST_SLOT_LEFT), ITEM_ATTRIBUTE_ATTACK, 10000)
+[28/5/2025 19:1:28] /lua doSetItemAttribute(getPlayerSlotItem(CONST_SLOT_LEFT), ITEM_ATTRIBUTE_ATTACK, 10000)
+[28/5/2025 19:2:12] /lua doItemSetAttribute(getPlayerSlotItem(CONST_SLOT_LEFT), ITEM_ATTRIBUTE_ATTACK, 10000)
+[28/5/2025 19:3:55] /lua doItemSetAttribute(getPlayerSlotItem(SLOT_LEFT), ITEM_ATTRIBUTE_ATTACK, 10000)
+[28/5/2025 19:4:44] /lua doItemSetAttribute(getPlayerSlotItem(6), 33, 10000)
+[28/5/2025 19:4:50] /lua doItemSetAttribute(getPlayerSlotItem(6).uid, 33, 10000)
+[28/5/2025 19:5:15] /lua doItemSetAttribute(getPlayerSlotItem(6), "attack", 10000)
+[28/5/2025 19:6:20] /lua return getPlayerSlotItem(6)
+[28/5/2025 19:7:7] /lua return getPlayerSlotItem(6)
+[28/5/2025 19:7:9] /lua return getPlayerSlotItem(6).uid
+[28/5/2025 19:7:12] /lua return getPlayerSlotItem(6)
+[28/5/2025 19:7:14] /lua return getPlayerSlotItem(6).itemid
+[28/5/2025 19:7:19] /lua return getPlayerSlotItem(6)
+[28/5/2025 19:7:31] /lua return json.encode(getPlayerSlotItem(6))
+[28/5/2025 19:7:45] /lua return getPlayerSlotItem(1).uid
+[28/5/2025 19:7:47] /lua return getPlayerSlotItem(2).uid
+[28/5/2025 19:7:49] /lua return getPlayerSlotItem(cid,2).uid
+[28/5/2025 19:7:55] /lua return getPlayerSlotItem(cid,6).uid
+[28/5/2025 19:8:13] /lua doItemSetAttribute(getPlayerSlotItem(cid, 6).uid, "attack", 10000)
+[28/5/2025 19:8:20] /demote messo fan
+[28/5/2025 19:8:21] /demote messo fan
+[28/5/2025 19:8:43] /lua setPlayerGroupId(cid, 1)
+[29/5/2025 4:38:0] /t
+[29/5/2025 4:39:8] /t
+[29/5/2025 4:39:10] /town 2
+[29/5/2025 4:39:15] /c messo
+[29/5/2025 4:39:16] /t
+[29/5/2025 4:40:2] /c messo
+[29/5/2025 4:41:34] /attr
+[29/5/2025 4:41:36] /attr 1
+[30/5/2025 13:39:44] /goto cblade
+[30/5/2025 13:52:17] /goto messo
+[30/5/2025 13:52:23] /goto newty
+[30/5/2025 13:55:59] /goto newty
+[30/5/2025 13:59:40] /goto messo
+[30/5/2025 13:59:50] /a 3
+[30/5/2025 14:1:23] /goto messo
+[30/5/2025 14:1:24] /goto messo
+[30/5/2025 14:1:27] /a 2
+[30/5/2025 14:12:33] /a 3
+[30/5/2025 14:12:37] /a 3
+[30/5/2025 14:12:38] /a 3
+[30/5/2025 14:12:39] /a 3
+[30/5/2025 14:12:47] /a 3
+[30/5/2025 14:12:49] /a 3
+[30/5/2025 14:12:50] /a 3
+[30/5/2025 14:12:55] /a 3
+[30/5/2025 14:13:2] /a 3
+[30/5/2025 14:13:6] /r
+[30/5/2025 14:13:7] /r
+[30/5/2025 14:13:8] /r
+[30/5/2025 14:13:9] /r
+[30/5/2025 14:13:9] /r
+[30/5/2025 14:13:10] /r
+[30/5/2025 14:13:11] /t

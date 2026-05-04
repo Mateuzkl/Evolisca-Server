@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Preceptor Lazare" nameDescription="Preceptor Lazare" race="undead" experience="155000" damagereduction="10" damagepenetration="20" skulled="2" looting="1" speed="650">
+	<health now="3000000" max="3000000" />
+	<look type="1078" corpse="41162" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="0" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1000" min="-33000" max="-39000" />
+		<attack name="fire" interval="2000" chance="45" length="4" spread="3" min="-33000" max="-42800">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="physical" interval="2000" chance="5" range="10" min="-32000" max="-42000">
+			<attribute key="shootEffect" value="infernalbolt" />
+		</attack>
+		<attack name="physical" interval="2000" chance="5" range="1" min="-25000" max="-36000">
+			<attribute key="shootEffect" value="powerbolt" />
+		</attack>
+		<attack name="earth" interval="1000" chance="20" target="1" radius="4" min="-25000" max="-40000">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="10" target="1" min="-800" max="-2000">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="90" defense="85">
+		<defense name="healing" interval="2000" chance="15" min="18000" max="35000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="40"/>
+		<element earthPercent="40"/>	
+		<element holyPercent="40"/>
+		<element deathPercent="40"/>
+		<element icePercent="40"/>
+		<element firePercent="40"/>
+	</elements>
+	<immunities>
+      	<immunity lifedrain="1"/>
+      	<immunity paralyze="1"/>
+      	<immunity outfit="1"/>
+      	<immunity drunk="1"/>
+      	<immunity invisible="1"/>
+	</immunities>
+	   <voices interval="5000" chance="70">
+		<voice sentence="GGRRRRR!"/>
+		<voice sentence="ZZZZZZSSS!"/>
+	</voices>
+	<loot>
+	</loot>
+</monster>

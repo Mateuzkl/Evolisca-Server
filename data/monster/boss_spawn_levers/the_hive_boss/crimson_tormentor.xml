@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Crimson Tormentor" nameDescription="a Crimson Tormentor" race="venom" experience="700000" evented = "25" skulled="2" looting="1" speed="650">
+	<health now="7000000" max="7000000"/>
+	<look type="457" corpse="41162"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-8000" max="-11000"/>
+		<attack name="physical" interval="2000" chance="65" range="7" radius="4" target="1" min="-9000" max="-17000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="redspark"/>
+	 	</attack>
+	 	<attack name="fire" interval="1000" chance="25" target="1" radius="4" min="-10000" max="-13000">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="50" length="8" spread="3" min="-9000" max="-17000">
+            <attribute key="shootEffect" value="fire"/>
+            <attribute key="areaEffect" value="firearea"/>
+        </attack>
+         <attack name="ranged_stun_stone" interval="2000" chance="10" range="5"/>
+		<attack name="speed" interval="2000" chance="20" range="7" radius="4" target="1" speedchange="-850" duration="120000">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="greenbubble"/>
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="20" min="10000" max="25200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="25" />
+    <element earthPercent="25" />
+    <element energyPercent="25" />
+    <element deathPercent="25" />
+    <element physicalPercent="25" />
+    <element holyPercent="25" />
+    <element icePercent="25" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+		<item id="2157" countmax="5" chance="100000"/><!-- gold coin -->
+		<item id="9931;12607" countmax="1" chance="100000"/><!-- gold coin -->
+		<item id="27629" countmax="1" chance="25000"/><!-- tiger eyes -->
+		<item id="2148" countmax="69" chance="40500"/><!-- gold coin -->
+		<item id="2498;2516;2466;2470" countmax="1" chance="1500"/><!-- royal helmet dragon shield golden armor golden legs-->
+		<item id="7884;2536;2195;2487;2519;2491;2488;2492" countmax="1" chance="2000"/><!-- terra mantle medusa shield boots of haste crown armor crown shield crown helmet crown legs dragon scale mail-->
+		<item id="41197;15434;25523;41046;8926;2131;7410;40351;6433;15407;10554;25413;13298;40949;9955;25380;41048;13559;41241;22726;22397;22396;28999;46139;46137;42183" countmax="1" chance="100000"/><!-- mage's cap ghost chestplate grasshopper legs golden boots  infinity potion Soul Pearl huge chunk of crude irons nightmare doll yalahari amulet dream matter (for Cosmetics system) cluster of solaces (for Cosmetics system)  fairy wings  (for Cosmetics system) nightmare shield expedition backpack ursagrodon mount talent token upgrade stone-->
+	</loot>
+</monster>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Grinch Clan Goblin" nameDescription="a grinch clan goblin" race="blood" experience="15000" speed="800" manacost="0" bosses="1">
+	<health now="100" max="100"/>
+	<look type="61" corpse="6002"/>
+	<targetchange interval="5000" chance="0"/>
+	<strategy attack="0" defense="100"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="5"/>
+		<flag staticattack="0"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="physical" interval="1500" range="5" target="1" min="-1" max="-2">
+			<attribute key="shootEffect" value="smallstone"/>
+		</attack>
+		<attack name="outfit" interval="3000" chance="15" radius="3" target="1" range="6" item="7171" duration="6000">
+			<attribute key="areaeffect" value="bluenote"/>
+		</attack>
+	</attacks>
+	<defenses armor="0" defense="0">
+		<defense name="speed" interval="5000" chance="35" speedchange="1000" duration="8000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="1"/>
+		<immunity energy="1"/>
+		<immunity fire="1"/>
+		<immunity poison="1"/>
+		<immunity ice="1"/>
+		<immunity holy="1"/>
+		<immunity death="1"/>
+		<immunity drown="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="35">
+		<voice sentence="T'was not me hand in your pocket!"/>
+		<voice sentence="Look! Cool stuff in house. Let's get it!"/>
+		<voice sentence="Uhh! Nobody home!"/>
+		<voice sentence="Me just borrowed it!"/>
+		<voice sentence="Me no steal! Me found it!"/>
+		<voice sentence="Me had it for five minutes. It's family heirloom now!"/>
+		<voice sentence="Nice human won't hurt little, good goblin?"/>
+		<voice sentence="Gimmegimme!"/>
+		<voice sentence="Invite me in you lovely house plx!"/>
+		<voice sentence="Other Goblin stole it!"/>
+		<voice sentence="All presents mine!"/>
+		<voice sentence="Me got ugly ones purse"/>
+		<voice sentence="Free itans plz!"/>
+		<voice sentence="Not me! Not me!"/>
+		<voice sentence="Guys, help me here! Guys? Guys???"/>
+		<voice sentence="That only much dust in me pocket! Honest!"/>
+		<voice sentence="Can me have your stuff?"/>
+		<voice sentence="Halp, Big dumb one is after me!"/>
+		<voice sentence="Uh, So many shiny things!"/>
+		<voice sentence="Utani hur hur hur!"/>
+		<voice sentence="Mee? Stealing? Never!!!"/>
+		<voice sentence="Oh what fun it is to steal a one-horse open sleigh!"/>
+		<voice sentence="Must have it! Must have it!"/>
+		<voice sentence="Where me put me lockpick?"/>
+		<voice sentence="Catch me if you can!"/>
+	</voices>
+</monster>

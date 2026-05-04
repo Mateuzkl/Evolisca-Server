@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="The King" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="332"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.new_island_lvl_300_npc_mission2)
+			if(state == -1) then
+			selfSay("Hello, Maybe you can help me? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1) then -- check task.
+			if(getPlayerItemCount(cid, 2193) >= 75 and getPlayerItemCount(cid, 11231) >= 10) then
+			doPlayerRemoveItem(cid, 2193, 75)
+			doPlayerRemoveItem(cid, 11231, 10)
+            doPlayerAddExp(cid, 15000000)
+            addAttributePoint(cid)
+            doCreatureSetStorage(cid, PlayerStorageKeys.the_king_outfit_unlock, 1)
+            doCreatureSetStorage(cid, PlayerStorageKeys.new_island_lvl_300_npc_mission2, 2)
+			doGratz(cid)
+			selfSay("Congratulations! You've earned 15,000,000 experience points, a talent point and unlocked the king outfit.", cid)
+            selfSay("At last! Thank you!", cid)
+			_state.isidle = true 		
+				else
+			selfSay("I want to acquire a 75 ankhs (dropped by Dark Apprentice ,Dark Magician and Dark Monk) and 10x nettle blossoms (dropped by Plagueroot) . Can you assist me in finding them?({yes}/{no})", cid)
+			_state.isidle = true 	                                      			
+					end
+			else
+			selfSay("You have completed all my missions, and I've provided you with all the rewards. I don't have anything else to offer you at the moment.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("I want to acquire a 75 ankhs (dropped by Dark Apprentice ,Dark Magician and Dark Monk) and 10x nettle blossoms (dropped by Plagueroot) . Can you assist me in finding them?({yes}/{no})", cid)
+		_state.topic = 2
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("Good luck, and I look forward to your return with the items I desire.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.new_island_lvl_300_npc_mission2, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

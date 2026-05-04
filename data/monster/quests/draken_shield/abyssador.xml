@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Abyssador" nameDescription="Abyssador" race="blood" experience="1210" speed="500" manacost="490" skulled="2" looting="1">
+	<health now="10000000" max="10000000"/>
+	<look type="495" corpse="41162"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="90" defense="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="0"/>
+		<flag staticattack="50"/>
+		<flag runonhealth="100"/>
+	</flags>
+	  <script>
+        <event name="boss_dead_open_way"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-7000" max="-10000"/>
+		<attack name="speed" interval="2000" chance="20" range="7" speedchange="-400" duration="2500">
+			<attribute key="shootEffect" value="earth"/>
+		</attack>
+		<attack name="fire" interval="800" chance="25" radius="10" range="7" min="-5500" max="-9000">
+			<attribute key="areaEffect" value="greenspark"/>
+		</attack>
+		<attack name="energy" interval="750" chance="35" radius="12" range="3" target="1" min="-6000" max="-13000">
+			<attribute key="areaEffect" value="greenspark"/>			
+		</attack>
+      		<attack name="lifedrain" interval="700" chance="15" range="3" radius="4" target="1" min="-4300" max="-6500">
+      		<attribute key="shootEffect" value="poison"/>
+      		</attack>
+		<attack name="poison" interval="700" chance="12" radius="3" target="0" min="-400" max="-1300">
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="75">
+		<defense name="healing" interval="1000" chance="1" min="0" max="300000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="healing" interval="5000" chance="30" min="1000" max="1000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="5"/>
+		<element deathPercent="5"/>
+		<element energyPercent="5"/>
+		<element firePercent="5"/>
+		<element holyPercent="5"/>
+	</elements>
+	<immunities>
+		<immunity drown="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+		<immunity earth="1"/>
+		<immunity drunk="1"/>
+		<immunity outfit="1"/>
+	</immunities>
+	<voices interval="3000" chance="10">
+		<voice sentence="*** BRAINS *** SMALL ***"/>
+		<voice sentence="*** LIVE *** DRY ***"/>
+		<voice sentence="*** IMPORTANT ***"/>
+		<voice sentence="*** FIRE *** HOME *** VICTORY ***"/>
+		<voice sentence="*** EXISTENCE *** FUTILE ***"/>
+		<voice sentence="*** TIME ***"/>
+		<voice sentence="*** STEALTH ***"/>
+		<voice sentence="*** DEATH ***"/>
+	</voices>
+</monster>

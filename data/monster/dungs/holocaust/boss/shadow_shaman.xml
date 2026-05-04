@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Shadow Shaman" nameDescription="a dungeon boss" race="blood" experience="200000" dungeon="1" evented = "25" skulled="1" looting="1" speed="375">
+	<health now="800000" max="800000"/>
+	<level min="400" max="600"/>
+	<look type="416" corpse="13834"/>
+	 <level min="1200" max="1200"/>
+	<targetchange interval="5000" chance="15"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="100" speed="50" />
+	
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="75"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	
+	<attacks>
+		<attack name="physical" interval="1500" range="3" min="-3000" max="-5000">
+			<attribute key="shootEffect" value="death"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="45" range="4" min="-3000" max="-5500">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="65" range="5" min="-2500" max="-5000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="fire"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" radius="3" target="0" min="-2800" max="-6000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	
+	<defenses armor="85" defense="80">
+				<defense name="healing" interval="2000" chance="22" min="3000" max="5000">
+			<attribute key="areaEffect" value="redspark"/>
+		</defense>
+	</defenses>	
+	<loot>
+		<item id="2160" countmax="100" chance="35000"/><!-- crystal coin-->
+        <item id="2157" countmax="5" chance="8000"/><!-- GN -->
+        <item id="40407" countmax="5" chance="6000"/><!-- star coins -->
+        <item id="18448" countmax="1" chance="1000" warn="2"/><!-- Magma Crawler mount -->
+        <item id="25376" countmax="3" chance="5000"/><!-- dungeon token -->
+        <item id="41048" countmax="1" chance="4000"/><!-- upgrade stone -->
+        <item id="42422" countmax="1" chance="1000"/><!-- dungeon exp potion -->
+        <item id="25380" countmax="1" chance="2000"/><!-- talent token -->
+        <item id="45741" countmax="1" chance="2000" warn="2"/><!-- gorongra bones-->
+    </loot>
+</monster>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<creaturescripts>
+
+	<event type="throw" name="PlayerThrow" event="script" value="custom/playerThrow.lua"/>
+	<event type="textedit" name="NameScroll" event="script" value="custom/nameScroll.lua"/>
+	<event type="channeljoin" name="GuildEvents" event="script" value="guild.lua"/>
+	<event type="mailreceive" name="Mail" event="script" value="mail.lua"/>
+	<event type="reportbug" name="ReportBug" script="reportbug.lua"/>
+	<event type="advance" name="AdvanceSave" event="script" value="advancesave.lua"/>
+	<event type="tradeaccept" name="PlayerTrade" event="script" value="playerTrade.lua"/>
+	<event type="leaveparty" name="leaveparty" event="script" value="custom/playerLeaveParty.lua"/>
+	<event type="moveitem" name="MoveItemDepotReward" event="script" value="custom/depotreward.lua"/>
+	<event type="textedit" name="vocation_scroll" event="script" value="custom/vocation_scroll.lua"/>
+
+    <event type="combat" name="secure_pvp_check" event="script" value="custom/secure_pvp_check.lua"/>
+    <event type="statschange" name="lord_heksel_boss_protection" event="script" value="custom/lord_heksel_boss_protection.lua"/>
+    <event type="statschange" name="mechanics" event="script" value="custom/bosses/mechanics.lua"/>
+    <event type="statschange" name="snorlax_summon_protection" event="script" value="custom/snorlax_summon_protection.lua"/>
+    <event type="statschange" name="mitmah_vanguard_protection" event="script" value="custom/mitmah_vanguard_protection.lua"/>
+    <event type="target" name="target_last_man_standing_event" event="script" value="custom/last_man_standing_event.lua"/>
+	<event type="statschange" name="statschange_last_man_standing_event" event="script" value="custom/last_man_standing_event.lua"/>
+   <!-- <event type="combat" name="register_events" event="script" value="custom/register_events.lua"/>-->
+    <event type="combat" name="player_attack_zone" event="script" value="custom/player_cant_attack_monster.lua"/>
+
+	<event type="modalwindow" name="waypointsSys" event="script" value="custom/modal_window_system/waypoints.lua"/>
+	<event type="modalwindow" name="dailyrewardSys" event="script" value="custom/modal_window_system/daily_reward.lua"/>
+	<event type="modalwindow" name="bosstaskSys" event="script" value="custom/modal_window_system/task_boss.lua"/>
+	<event type="modalwindow" name="changesex" event="script" value="custom/modal_window_system/change_sex.lua"/>
+	<event type="modalwindow" name="retro_outfit_windo" event="script" value="custom/modal_window_system/retro_outfit.lua"/>
+	<event type="modalwindow" name="dollbosstaskSys" event="script" value="custom/modal_window_system/task_boss_doll.lua"/>
+
+	<event type="look" name="guildmembersonlook" event="script" value="custom/guildlook.lua"/> 
+	<event type="look" name="on_item_look" event="script" value="custom/look.lua"/> 
+
+	<!-- <event type="think" name="Idle" event="script" value="idle.lua"/> -->
+	<event type="think" name="dailyThink" event="script" value="daily.lua"/>
+	<event type="think" name="SkullCheck" event="script" value="skullcheck.lua"/>
+	<event type="think" name="staminatraining" event="script" value="custom/stamina.lua"/>
+	<event type="think" name="loot_rate" event="script" value="custom/lootrate.lua"/>
+	<event type="think" name="global_boosted" event="script" value="custom/global_boosted.lua"/>
+	<event type="think" name="exp_rate" event="script" value="custom/exprate.lua"/>
+
+
+	<event type="login" name="talentQuestFix" event="script" value="custom/fix_q_t.lua"/>
+	<event type="login" name="recordIp" event="script" value="recordIp.lua"/>
+	<event type="login" name="obs_login" event="script" value="obsidianknife.lua"/>
+	<event type="login" name="PlayerLogin" event="script" value="login.lua"/>
+	<event type="login" name="First_items" event="script" value="firstitems.lua"/>
+	<event type="login" name="first_login_storage" event="script" value="custom/first_login_storage.lua"/>
+	<event type="login" name="max_health_mana_bonus" event="script" value="custom/max_health_mana_bonus.lua"/>
+	<event type="login" name="rewardLogin" event="script" value="custom/onlinebounes.lua"/>
+    <event type="logout" name="rewardLogout" event="script" value="custom/onlinebounes.lua"/>
+    <event type="login" name="freeblessing" event="script" value="custom/freeblessing.lua"/> 
+    <event type="login" name="reset_talent_login" event="script" value="custom/reset_talent.lua"/> 
+	
+	<event type="kill" name="killcreature" event="script" value="party.lua"/>
+	<event type="kill" name="KillingInTheNameOf" event="script" value="custom/killinginthenameof.lua"/>
+	<event type="kill" name="SummonKill" event="script" value="obsidianknife.lua"/>
+	<!--<event type="kill" name="boss_raid_kill" event="script" value="custom/bosses/bosses_raid_killed.lua"/>-->
+	<event type="kill" name="mounts_tame" event="script" value="custom/mounts_auto_tame.lua"/>
+	<event type="kill" name="golden_lord" event="script" value="custom/golden_lord.lua"/>
+	<event type="kill" name="warlock_task" event="script" value="custom/warlock_task.lua"/>
+	<event type="kill" name="banshee_task" event="script" value="custom/banshee_task.lua"/>
+	<event type="kill" name="killtasks" event="script" value="custom/killtasks.lua"/>
+	<event type="kill" name="rotworm_missions" event="script" value="custom/rotworm_tasks.lua"/>
+	<event type="kill" name="bog_raider" event="script" value="custom/bog_raider.lua"/>
+	<event type="kill" name="infernalist" event="script" value="custom/infernalist.lua"/>
+	<event type="kill" name="death_mage" event="script" value="custom/death_mage.lua"/>
+	<event type="kill" name="mage_lizards_chosen" event="script" value="custom/mage_outfit_mission.lua"/>
+	<event type="kill" name="ise_boss" event="script" value="custom/ise_boss.lua"/>
+	<event type="kill" name="dreadlord_azazel_boss" event="script" value="custom/demon_boss.lua"/>
+	<event type="kill" name="dark_sorcerer_mission" event="script" value="custom/dark_sorcerer_mission.lua"/>
+	<event type="kill" name="nightstinger_mount_mission" event="script" value="custom/guzzlemaw_task.lua"/>
+	<event type="kill" name="blackbeard_the_ruthless" event="script" value="custom/Blackbeard the Ruthless.lua"/>
+	<event type="kill" name="rahemos_mission" event="script" value="custom/rahemos_mission.lua"/>
+	<event type="kill" name="frazzlemaw_mission" event="script" value="custom/frazzlemaw_mission.lua"/>
+	<event type="kill" name="wailing_widow" event="script" value="custom/wailing_widow.lua"/>
+	<event type="kill" name="royal_man" event="script" value="custom/royal_man.lua"/>
+	<event type="kill" name="demon_visco" event="script" value="custom/demon_visco_boss.lua"/>
+	<event type="kill" name="war_golem_mission" event="script" value="custom/war_golem_task.lua"/>
+	<event type="kill" name="draken_warmaster_task" event="script" value="custom/draken_warmaster_task.lua"/>
+	<event type="kill" name="mutated_visco_2k_talent" event="script" value="custom/1200_np_talent/mutated_visco.lua"/>
+	<event type="kill" name="acid_hydra_2k_talent" event="script" value="custom/1200_np_talent/acid_hydras.lua"/>
+	<event type="kill" name="lost_soul_2k_talent" event="script" value="custom/1200_np_talent/lost_soul.lua"/>
+	<event type="kill" name="primeval_chieftain_2k_talent" event="script" value="custom/1200_np_talent/primeval_chieftain.lua"/>
+	<event type="kill" name="kill_random_mobs" event="script" value="custom/1200_np_talent/kill_mobs.lua"/>
+	<event type="kill" name="mercenarys" event="script" value="custom/mercenary_task.lua"/>
+	<event type="kill" name="boogys" event="script" value="custom/1200_np_talent/boogy_mission_count.lua"/>
+	<event type="kill" name="seacrest_serpent" event="script" value="custom/seacrest_serpent_count.lua"/>
+	<event type="kill" name="barbarians" event="script" value="custom/barbarian_count.lua"/>
+	<event type="kill" name="xhioylong_demon_visco" event="script" value="custom/Xhioylong_npc/demon_visco.lua"/>
+	<event type="kill" name="xhioylong_meghanada" event="script" value="custom/Xhioylong_npc/meghanada.lua"/>
+	<event type="kill" name="xhioylong_shenlong" event="script" value="custom/Xhioylong_npc/shenlong.lua"/>
+	<event type="kill" name="gabriel_jungle_cores" event="script" value="custom/gabriel_npc/jungle_cores.lua"/>
+	<event type="kill" name="gabriel_rorc" event="script" value="custom/gabriel_npc/rorc.lua"/>
+	<event type="kill" name="crystal_spider_boss" event="script" value="custom/1200_np_talent/crystal_spider_boss.lua"/>
+	<event type="kill" name="crystal_spider_boss_mission" event="script" value="custom/1200_np_talent/crystal_spider_boss_dead.lua"/>
+	<event type="kill" name="chakoya_tribewarden_mission" event="script" value="custom/chakoya_tribewarden.lua"/>
+	<event type="kill" name="daily_task_npc" event="script" value="custom/daily_tasks.lua"/>
+	<event type="kill" name="daily_serpent_spawn" event="script" value="custom/serpent_spawn.lua"/>
+	<event type="kill" name="little_devil_task" event="script" value="custom/little_devil_task.lua"/>
+
+	
+	<event type="extendedopcode" name="titlesManager" event="script" value="custom/opcode/titlesManager.lua"/>
+	<event type="extendedopcode" name="bosses_bar" event="script" value="custom/opcode/bossbar.lua"/>
+	<event type="extendedopcode" name="ExtendedOpcode" event="script" value="extendedopcode.lua"/>
+	<event type="extendedopcode" name="inspectionOpcode" event="script" value="custom/opcode/inspection.lua"/>
+	<event type="extendedopcode" name="tooltipOpcode" event="script" value="custom/opcode/tooltip.lua"/>
+	<event type="extendedopcode" name="icon_opcode" event="script" value="custom/opcode/icon_opcode.lua"/>
+	<event type="extendedopcode" name="bank_opcode" event="script" value="custom/opcode/bank_system.lua"/>
+	<event type="extendedopcode" name="store_opcode" event="script" value="custom/opcode/store/store.lua"/>
+	<event type="extendedopcode" name="market_opcode" event="script" value="custom/opcode/market.lua"/>
+	<event type="extendedopcode" name="craft_opcode" event="script" value="custom/opcode/craft.lua"/>
+	<event type="extendedopcode" name="shop_opcode" event="script" value="custom/opcode/game_shop.lua"/>
+	<event type="extendedopcode" name="boss_opcode" event="script" value="custom/opcode/boss.lua"/>
+	<event type="extendedopcode" name="dungeaon" event="script" value="custom/opcode/dungeon/dungeonCreatureScript.lua"/>
+	<event type="extendedopcode" name="footprintsopc" event="script" value="custom/opcode/footprints.lua"/>
+	<event type="extendedopcode" name="task_module" event="script" value="custom/opcode/task_module.lua"/>
+	<event type="extendedopcode" name="dolls_module" event="script" value="custom/opcode/dolls.lua"/>
+	<event type="extendedopcode" name="auto_loot_module" event="script" value="custom/opcode/auto_loot.lua"/>
+	<event type="extendedopcode" name="daily_reward_module" event="script" value="custom/opcode/daily_reward.lua"/>
+
+	<event type="death" name="spawn_for_time" event="script" value="custom/bosses/bosses_for_hour/spawn_for_hour.lua"/>
+	<event type="death" name="boss_dead_open_way" event="script" value="custom/quests/boss_dead_open_way.lua"/>
+	<event type="death" name="PlayerDeath" event="script" value="custom/deathbroadcast.lua"/>
+	<event type="death" name="boss_summoner" event="script" value="custom/boss_summoner.lua"/>
+	<event type="death" name="boss_dwarven_quest" event="script" value="custom/dwerven_legs_quest.lua"/>
+	<event type="death" name="boss_1k_ring" event="script" value="custom/1k_ring_boss.lua"/>
+	<event type="death" name="saga_outfit_boss" event="script" value="custom/saga_outfit.lua"/>
+
+<!--<event type="death" name="bosses_loots" event="script" value="custom/bosses/bosses_loots.lua"/>-->
+	<event type="death" name="auto_loot" event="script" value="custom/auto_loot.lua"/>
+	<event type="death" name="orb_bonus" event="script" value="custom/orb_bonus.lua"/>
+	<event type="death" name="crusd_chest_bonus" event="script" value="custom/crused_chest_system.lua"/>
+	<event type="death" name="boss_draken_legs" event="script" value="custom/draken_legs_boss.lua"/>
+	<event type="death" name="pinguin_death" event="script" value="custom/pinguin_death.lua"/>
+	<event type="death" name="boss_tp_death" event="script" value="custom/boss_tp_death.lua"/>
+	<event type="death" name="boss_1800_weapon" event="script" value="custom/weapon_1800_boss.lua"/>
+	<!-- <event type="death" name="spawn_normal_bosses" event="script" value="custom/bosses/bosses_for_hour/spawn_normal_bosses.lua"/> -->
+	<event type="death" name="spawn_daily_bosses" event="script" value="custom/bosses/bosses_for_hour/12_hours_spawn_again.lua"/>
+	<event type="death" name="dungeaon_mobs" event="script" value="custom/opcode/dungeon/dungeons_counter.lua"/>
+	<event type="death" name="special_boss_event" event="script" value="custom/bosses/special_boss_event.lua"/>
+	<event type="death" name="first_boss_kill_talent" event="script" value="custom/boss_talent_first_time.lua"/>
+	<event type="death" name="last_bastion" event="script" value="custom/quests/last_bastion.lua"/>
+	<event type="death" name="lost_temple" event="script" value="custom/quests/lost_temple.lua"/>
+
+
+	<event type="login" name="RewardChestLogin" event="script" value="custom/reward_chest/rewardchest_pontos.lua"/>
+	<event type="death" name="RewardChestDeath" event="script" value="custom/reward_chest/rewardchest_boss.lua"/>
+	
+</creaturescripts>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Um Samy" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="138" head="133" body="133" legs="133" feet="133" addons="3" mount="762"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.war_golem_task_check)
+			if(state == -1) then
+			selfSay("hello my friend i don't need to waste my and your time for nothing but i have one mission and i will reward you when done do you accept my task? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1 or state == 2) then -- check task.
+			if(getCreatureStorage(cid, PlayerStorageKeys.war_golem_task_check) >= 2) then
+            doPlayerAddLevel(cid, 2)
+            addAttributePoint(cid)
+            addAttributePoint(cid)
+            doPlayerAddMount(cid, 145)
+            doCreatureSetStorage(cid, PlayerStorageKeys.war_golem_task_check, 3)
+			doGratz(cid)
+			selfSay("Congratulations! You got 2 levels, a talent point and You have unlocked Jousting Eagle mount.", cid)
+			_state.isidle = true 		
+				else
+			if(getCreatureStorage(cid, PlayerStorageKeys.war_golem_task_check) <= 1) then
+			selfSay("Kill 15000 of war golem, be careful on yourself.", cid)
+			_state.isidle = true 	                                      			
+					end
+				end
+			else
+			selfSay("You helped me before thank.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("Kill 15000 of war golem, be careful on yourself.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.war_golem_task_check, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Ashee" nameDescription="an Ashee" race="blood" experience="100000000" speed="800" manacost="0" damagereduction="10" damagepenetration="15" evented = "25" skulled="2" looting="1">
+	<health now="100000000" max="100000000"/>
+	<look type="149" head="0" body="47" legs="105" feet="105" addons="3" corpse="41162"/>
+	<targetchange interval="1000" chance="80"/>
+	<strategy attack="130" defense="250"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag staticattack="3"/>
+		<flag lightlevel="0"/>
+		<flag lightcolor="0"/>
+		<flag targetdistance="4"/>
+		<flag runonhealth="22000"/>
+	</flags>
+	<script>
+        <event name="RewardChestDeath"/>
+        <event name="spawn_daily_bosses"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="spawn_for_time"/>
+    </script>
+	<attacks>
+		<attack name="ice" interval="1000" range="7" target="1" min="-18000" max="-28000">
+			<attribute key="shootEffect" value="SHIVERARROW"/>
+		</attack>		
+		<attack name="outfit" interval="3000" chance="15" radius="3" target="1" monster="ashee" duration="6000">
+			<attribute key="areaeffect" value="bluenote"/>
+		</attack>
+		<attack name="ice" interval="2000" chance="10" range="7" min="-18000" max="-30000">
+			<attribute key="shootEffect" value="snowball" />
+		</attack>
+		<attack name="ice" interval="2000" chance="15" length="8" spread="3" min="-20000" max="-32000">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	<attack name="boss stun" interval="1000" chance="10"/>
+	</attacks>
+	<defenses armor="30" defense="35">
+		<defense name="healing" interval="2000" chance="10" min="16000" max="25000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		
+	</defenses>
+	<elements>
+		<element icePercent="10"/>
+		<element firePercent="0"/>
+		<element earthPercent="0"/>
+		<element physicalPercent="0"/>
+		<element holyPercent="0"/>
+		<element energyPercent="0"/>
+		<element deathPercent="0"/>
+	</elements>
+	<immunities>
+		<immunity poison="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="2000" chance="5">
+		<voice sentence="So you think you are cool?"/>
+		<voice sentence="I hope it is not too cold for you! HeHeHe."/>
+		<voice sentence="Freeze!"/>
+	</voices>
+	<loot>
+	 <item id="40904" countmax="1" chance="100000"/><!-- gold token -->
+    <item id="41060;36510;41298;41294;41273;28308" countmax="1" chance="100000"/><!-- dolls --> 
+	</loot>
+</monster>

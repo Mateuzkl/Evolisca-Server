@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Semna" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="128" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					local state = getCreatureStorage(cid, PlayerStorageKeys.rotworm_npc_mission_storage)
+					if(state == -1) then --first task
+						selfSay("Welcome young traveller. I got troubles hunting some monsters. There are too much of them in some of the camps, could you help me? In case you will do all my tasks, I'll reward you with Citizen outfit, so everyone will see how strong you are! ({yes}/{no})", cid)
+						_state.topic = 5
+					elseif(state == 1) then -- already got first task
+						local killed = getCreatureStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count)
+						if(killed >= 50) then -- dont first task
+							doPlayerAddItem(cid, 2160, 5)
+							doPlayerAddExp(cid, 6000)
+							doGratz(cid)
+							doPlayerSendTextMessage(cid, MESSAGE_EVENT_ADVANCE, "Congratulations! You've earned 6,000 experience points and 5 Crystal coins.")
+							doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_mission_storage, 2)
+							doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_kill_storage, 0)
+							doCreatureSetStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count, 0)
+							selfSay("Thank you so much! Here is your reward. In next mission I want you to kill 80 Skeleton . Do you agree? ({yes}/{no})", cid)
+							_state.topic = 2
+						else --not done
+							selfSay("You need to kill 50 Carrion Worms! Come back when you will finish. You have killed "..(killed).." already.", cid)
+							_state.isidle = true 
+						end
+					elseif(state == 2) then --he rejected next mission lasttime, but now came again prolly for it.
+						selfSay("You're back? In next mission I want you to kill 80 Skeleton. Do you agree? ({yes}/{no})", cid)
+						_state.topic = 2
+					elseif(state == 3) then -- already took second mission, lets check
+						local killed = getCreatureStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count)
+						if(killed >= 80) then -- done second task
+							doPlayerAddOutfitId(cid, 1, 1)
+							doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_kill_storage, 0)
+							doCreatureSetStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count, 0)
+							doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_mission_storage, 4)
+							doPlayerAddExp(cid, 11000)
+							doGratz(cid)
+							doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "Congratulations! You've earned 11,000 experience points and unlocked first Citizen addon.")
+							selfSay("Oh! You're done?! Here is another reward for you, awesome Citizen addon. The last task will be to kill 120 Cyclops. Do you want this task? ({yes}/{no})", cid)
+							_state.topic = 3
+						else --not done
+							selfSay("You need to kill 80 Skeletons! Come back when you will finish. You have killed "..killed.." already.", cid)
+							_state.isidle = true 
+						end
+					elseif(state == 4) then	
+						selfSay("You're back? In next mission I want you to kill 120 Cyclops. Do you agree? ({yes}/{no})", cid)
+						_state.topic = 3						
+					elseif(state == 5) then --finished(?) last mission
+						local killed = getCreatureStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count)
+						if(killed >= 120) then -- done second task
+						    doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_kill_storage, 0)
+							doCreatureSetStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count, 0)
+							doPlayerAddOutfitId(cid, 1, 2)
+							addAttributePoint(cid)
+							doPlayerAddExp(cid, 90000)
+							doGratz(cid)
+							doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_mission_storage, 6)
+							doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "Congratulations! You've earned 11,000 experience points, a talent point and unlocked second Citizen addon.")
+							selfSay("Great job! Here is my reward for you, last Citizen addon. Thank you for helping me. Good bye!", cid)
+							_state.isidle = true 
+						else --not done
+							selfSay("You need to kill 120 Cyclops! Come back when you will finish. You have killed "..killed.." already.", cid)
+							_state.isidle = true 
+						end
+					else
+						selfSay("You have completed all my missions, and I've provided you with all the rewards. I don't have anything else to offer you at the moment?", cid)
+						_state.isidle = true
+					end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="5">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("So, you need to kill 50 Carrion Worms. Come back when you will finish my task.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_mission_storage, 1)
+		doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_kill_storage, 1)
+		doCreatureSetStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count, 0)
+		registerCreatureEvent(cid, "hunter_0")
+		_state.isidle = true
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Farewell then. Come back if you will change your mind!", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="2">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_mission_storage, 3)
+		selfSay("Okay! As I said, kill 80 Skeletons. I will be waiting here.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_kill_storage, 2)
+		doCreatureSetStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count, 0)
+		registerCreatureEvent(cid, "hunter_0")
+		_state.isidle = true
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="3">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_mission_storage, 5)
+		selfSay("Okay! As I said, kill 120 Cyclops. I will be waiting here.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.rotworm_npc_kill_storage, 3)
+		doCreatureSetStorage(cid,  PlayerStorageKeys.rotworm_npc_kill_count, 0)
+		registerCreatureEvent(cid, "hunter_0")
+		_state.isidle = true
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

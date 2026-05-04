@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Wizard Gabriel" walkinterval="5000" floorchange="0" walkable="0">
+    <health now="100" max="100"/>
+    <look type="130" head="78" body="94" legs="87" feet="78" addons="3"/>
+    <interaction talkradius="4" idletime="30">
+        <interact keywords="hi" focus="1">
+            <keywords>hello</keywords> 
+            <response>
+        <action name="script">
+            <![CDATA[
+            local state = getCreatureStorage(cid, PlayerStorageKeys.gabriel_mission)
+            if(state <= 0) then 
+                 selfSay("Hello There! Are you sparing me a minute of your time? ({yes}/{no})", cid)
+                _state.topic = 1
+            elseif(state == 1 or state == 2) then
+                selfSay("Have you completed killing 8000 Rorc? ({yes}/{no})", cid)
+                _state.topic = 2
+            elseif(state == 3) then
+                selfSay("this mission will take a long time to collect soulshade set and craft it to shadow blueprint, Are you ready to begin? ({yes}/{no})", cid)
+                _state.topic = 3     
+            elseif(state == 4) then
+                selfSay("Do you have 10x shadow blueprint, 1000 star coins , 1500 gold nuggets and 3 Evolisca Coins? ({yes}/{no})", cid)
+                _state.topic = 4 
+            elseif(state == 5) then
+                selfSay("You are interested? ({yes})", cid)         
+                _state.topic = 5
+            elseif(state == 6) then
+                selfSay("Have you completed killing 10 Jungle Cores? ({yes}/{no})", cid)
+                _state.topic = 6
+            else
+                selfSay("Got nothing to say.", cid)
+                _state.isidle = true
+            end
+            ]]> 
+        </action>
+    </response>
+    </interact>
+    
+    <interact keywords="yes" topic="1">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+           selfSay("Great, kill 8000 Rorc and come back to report your mission.", cid)
+            doCreatureSetStorage(cid, PlayerStorageKeys.gabriel_mission, 1)   
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+    
+    <interact keywords="yes" topic="2">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            if(getCreatureStorage(cid, PlayerStorageKeys.gabriel_mission) == 2) then
+                doCreatureSetStorage(cid, PlayerStorageKeys.gabriel_mission, 3)
+                addAttributePoint(cid)
+                doGratz(cid)
+                selfSay("Congratulations! a talent point.", cid)
+            else
+                selfSay("You need to kill 8000 Rorc.", cid)
+            end
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+    
+    <interact keywords="yes" topic="3">
+    <response>
+        <action name="script">
+        <![CDATA[  
+            doCreatureSetStorage(cid, PlayerStorageKeys.gabriel_mission, 4)
+            selfSay("you need to bring me 10x shadow blueprint, 1000 star coins , 1500 gold nuggets and 3 Evolisca Coins.", cid)
+            _state.isidle = true
+        ]]> 
+        </action>
+    </response>
+    </interact>
+    
+
+    <interact keywords="yes" topic="4">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            if(getPlayerItemCount(cid, 41643) >= 10 and getPlayerItemCount(cid, 2157) >= 1500 and getPlayerItemCount(cid, 40407) >= 1000 and getPlayerItemCount(cid, 41108) >= 3) then
+                doPlayerRemoveItem(cid, 41643, 10)
+                doPlayerRemoveItem(cid, 2157, 1500)
+                doPlayerRemoveItem(cid, 40407, 1000)
+                doPlayerRemoveItem(cid, 41108, 3)
+                doCreatureSetStorage(cid, PlayerStorageKeys.gabriel_mission, 5)           
+                addAttributePoint(cid)
+                selfSay("Congratulations! You got talent point.", cid)
+                doGratz(cid)
+                _state.isidle = true 
+            else
+                selfSay("you need to bring me 10x shadow blueprint, 1000 star coins , 1500 gold nuggets and 3 Evolisca Coins.", cid)
+            end
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+    
+
+    
+    <interact keywords="yes" topic="5">
+    <response>
+        <action name="script">
+        <![CDATA[  
+            selfSay("Excellent! Now, you need to help me by killing 10 Jungle Cores.", cid)
+            doCreatureSetStorage(cid, PlayerStorageKeys.gabriel_mission, 6)
+            _state.isidle = true
+        ]]> 
+        </action>
+    </response>
+    </interact>
+
+    <interact keywords="yes" topic="6">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            if(getCreatureStorage(cid, PlayerStorageKeys.gabriel_jungle_core_count) >= 10) then
+                doCreatureSetStorage(cid, PlayerStorageKeys.gabriel_mission, 7)           
+                addAttributePoint(cid)
+            local spell = ""
+            local effect = ""
+            local name = ""
+        if(isKnight(cid)) then
+            spell = "Knight Berserk"
+            effect = "Increases damage bonus by +50% and sacrifycing 50% reduction for next 20 seconds."
+            name = "Knight Berserk"
+        elseif(isPaladin(cid)) then
+            spell = "Paladin Berserk"
+            effect = "Increase damage by 25% and -30% of the healing amount."
+            name = "Paladin Berserk"
+        elseif(isSorcerer(cid)) then
+            spell = "Limit Break"
+            effect = "Increases your damage and Critical bonus by +20 and less reduction by -40% for the next 20 seconds."
+            name = "Limit Break"
+        elseif(isDruid(cid)) then
+            spell = "Divinity"
+            effect = "extra 20% reduction while losing 20% damage increase for the next 20 seconds."
+            name = "Divinity"
+        end
+        doPlayerLearnInstantSpell(cid, name)
+        local gz_str = "You have learned new spell: "..spell..". ("..effect..")."
+        doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, gz_str)
+                selfSay("Congratulations! You got talent point.", cid)
+                doGratz(cid)
+                selfSay("Congratulations warrior, you defeated 10 jungle cores! claimed the access to the dimensional portal. Stay aware of the announcements when they appear you will be notified.", cid)
+                selfSay("Notice: This zone can only be entered if soulset is fully equipped. There you can earn Titan Wrath EQ.", cid)
+                _state.isidle = true 
+            else
+                selfSay("you need to help me by killing 10 Jungle Cores.", cid)
+            end
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+
+    
+    <interact keywords="no">
+    <response>
+        <action name="script">
+        <![CDATA[     
+            selfSay("I knew you didn't have the balls.", cid)
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact> 
+
+    <interact keywords="bye" focus="0">
+    <response>
+    <action name="script">
+        <![CDATA[
+        selfSay("Bye.", cid)
+        _state.isidle = true 
+        ]]> 
+    </action>
+    </response>
+    </interact>
+    
+    </interaction>
+</npc>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Salem" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="133" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.summoner_outfit_npc_missions)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("You are saying that you would like to prove that you deserve to wear first addon. ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 4) then
+				if(getPlayerItemCount(cid, 5943) >= 1) then
+				doPlayerRemoveItem(cid, 5943, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.summoner_outfit_npc_missions, 5)
+                doPlayerAddOutfitId(cid, 6, 1)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned a talent point and unlocked first Summoner addon.", cid)
+				doGratz(cid)
+			else
+				selfSay("Bring me 1x Morgaroth heart (dropped by Morgaroth).", cid)
+			end
+			_state.isidle = true  
+			elseif(state == 5) then
+				selfSay(" I will grant you the right to wear the second addon. How about it? ({yes})", cid)	
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("You found wild desert rose?? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 100x blue pieces of cloth and 100x white pieces of cloth (dropped by warlock), and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.summoner_outfit_npc_missions, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 5912) >= 100 and getPlayerItemCount(cid, 5909) >= 100) then
+				doPlayerRemoveItem(cid, 5912, 100)
+				doPlayerRemoveItem(cid, 5909, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.summoner_outfit_npc_missions, 2)
+				doCreatureSetStorage(cid, PlayerStorageKeys.summoner_outfit_unlock, 1)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned a talent point and unlocked Summoner outfit.", cid)
+				doGratz(cid)
+			else
+				selfSay("Bring me 100x blue pieces of cloth and 100x white pieces of cloth (dropped by warlock).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 1x Morgaroth heart (dropped by Morgaroth), and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.summoner_outfit_npc_missions, 4)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 1x wild desert rose (dropped by Furyosa).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.summoner_outfit_npc_missions, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 36455) >= 1) then
+				doPlayerRemoveItem(cid, 36455, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.summoner_outfit_npc_missions, 7)			
+				addAttributePoint(cid)
+				doPlayerAddOutfitId(cid, 6, 2)
+				selfSay("Congratulations! You've earned a talent point and You have unlocked second Summoner addon.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			else
+				selfSay("bring me 1x wild desert rose (dropped by Furyosa).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the items.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

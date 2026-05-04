@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Manta Ray" nameDescription="a manta ray" race="blood" experience="500000" evented = "25" skulled="2" looting="1" speed="1800">
+	<health now="2500000" max="2500000"/>
+	<look type="450" corpse="41162"/>
+	<targetchange interval="2000" chance="50"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="2600000"/>
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="lifedrain" interval="1000" radius="8" target="0" min="-7500" max="-10500">
+			<attribute key="areaEffect" value="watersplash" /> 
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="80"/>
+	<loot>		
+		<item id="15545" countmax="1" chance="5000" /> <!-- taming item --> 
+	</loot>
+</monster>

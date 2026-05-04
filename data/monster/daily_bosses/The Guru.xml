@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="The Guru" nameDescription="an The Guru" race="blood" experience="430000000" evented = "25" skulled="2" looting="1" speed="900" damagereduction="50" damagepenetration="50" manacost="0">
+	<health now="550000000" max="550000000"/>
+	<look type="2210"  corpse="41162"/>
+	<targetchange interval="3000" chance="50"/>
+	<strategy attack="130" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="95"/>
+		<flag runonhealth="0"/>
+	</flags>
+	 <script>
+		<event name="spawn_for_time"/>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+	</script>  
+	<attacks>
+		<attack name="melee" interval="2000" min="-69000" max="-85000"/>
+		<attack name="fire" interval="1000" chance="35" range="7" min="-72000" max="-93000">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="30" range="2" min="-75500" max="-95000">
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+		<attack name="death" interval="2000" chance="35" radius="1" range="4" min="-75000" max="-95000">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" range="7" min="-72000" max="-95000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="25" length="8" spread="0" min="79000" max="-92000">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+		<attack name="arcanum deathball" interval="2000" chance="40" min="-75000" max="-92000"/>
+	</attacks>
+	<defenses armor="80" defense="80">
+		<defense name="healing" interval="1000" chance="15" min="85000" max="120000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="50" />
+    <element earthPercent="50" />
+    <element energyPercent="50" />
+    <element deathPercent="50" />
+    <element physicalPercent="50" />
+    <element holyPercent="50" />
+    <element icePercent="50" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+	</loot>
+</monster>

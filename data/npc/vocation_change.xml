@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="ElGenadi" script="data/npc/scripts/vocation_change.lua" walkinterval="0" floorchange="0">
+    <health now="100" max="100"/>
+    <look type="145" head="133" body="133" legs="133" feet="133" addons="3"/>
+    <parameters>
+        <parameter key="message_greet" value="Hello |PLAYERNAME|! I can change your vocation if you say 'change vocation' for 3000 premium points." />
+        <parameter key="message_farewell" value="Farewell." />
+        <parameter key="message_walkaway" value="Come back if you change your mind." />
+    </parameters>
+</npc>

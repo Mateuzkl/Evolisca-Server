@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Night Phantom" nameDescription="a Night Phantom" race="fire" experience="3400000" evented = "8" speed="650" skulled="1" looting="1" manacost="0">
+	<health now="450000" max="450000"/>
+	<look type="1745" corpse="41162" />
+	<level min="3000" max="5000"/>
+	<targetchange interval="4000" chance="0" />
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-6000" max="-10000"/>
+		<attack name="physical" interval="2000" chance="38" range="7" target="1" min="-3000" max="-7000">
+			<attribute key="shootEffect" value="largerock"/>
+			<attribute key="areaEffect" value="groundshaker"/>
+		</attack>
+		<attack name="death" interval="2000" chance="30" target="1" range="7" radius="3" min="-7000" max="-14000">
+			<attribute key="areaEffect" value="mortarea" />
+			<attribute key="shootEffect" value="suddendeath" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="25" range="7" target="1" radius="4" min="-6500" max="-11500">
+			<attribute key="shootEffect" value="largerock"/>
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="34" range="7" radius="7" target="1" min="-6500" max="-11800">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+	</attacks>
+	<defenses armor="77" defense="77">
+		<defense name="healing" interval="2000" chance="9" min="1500" max="5000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="30"/>
+		<element icePercent="30"/>
+		<element firePercent="30"/>
+		<element physicalPercent="30"/>
+		<element holyPercent="30"/>
+		<element deathPercent="30"/>
+		<element earthPercent="30"/>
+	</elements>
+	<immunities>
+		<immunity invisible="1"/>
+		<immunity paralyze="1"/>
+	</immunities>
+		<loot>
+		<item id="2157" countmax="10" chance="5000"/><!-- gold coin -->
+		<item id="40407" countmax="5" chance="2000"/><!-- star coins -->
+		<item id="3983;2495;2469;7894;8888;2500;2472;8885;8884" countmax="1" chance="4000" /><!-- legs -->
+		<item id="5462;2644;11118;11240;2537;2514;2499" countmax="1" chance="3000" /><!-- great shield;demon shield;crystal boots -->
+	</loot>
+</monster>

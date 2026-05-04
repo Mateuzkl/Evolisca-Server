@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Ethershreck" nameDescription="a ethershreck" race="undead" experience="120000" evented = "25" skulled="2" looting="1" speed="500" manacost="0">
+<health now="300000" max="300000"/>
+<look type="351" corpse="41162"/>
+<targetchange interval="5000" chance="8"/>
+<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="27000"/>
+	</flags>
+	<script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="spawn_for_time"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-2200" max="-4200" poison="200"/>
+		<attack name="poisoncondition" interval="2000" chance="8" target="1" range="7" min="-2000" max="-3000">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" range="7" target="1" min="-1000" max="-2200">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="9" range="7" target="1" min="-2500" max="-4600">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="11" radius="4" min="-2500" max="-4900">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65">
+		<defense name="speed" interval="2000" chance="10" speedchange="2000" duration="15000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+		<immunity death="1"/>
+		<immunity earth="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I WILL FEAST ON YOUR SOUL!" yell="1"/>
+	</voices>
+</monster>

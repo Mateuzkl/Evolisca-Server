@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Hellflayer" nameDescription="a hellflayer" race="fire" experience="155000" speed="365" manacost="0" bosses="1">
+	<health now="155000" max="155000" />
+	<look type="243" corpse="6324" />
+	<targetchange interval="4000" chance="25"/>
+	<flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag staticattack="50"/>
+        <flag lightlevel="0"/>
+        <flag lightcolor="0"/>
+        <flag targetdistance="1"/>
+        <flag runonhealth="0"/>
+    </flags>
+	 <script>
+        <event name="register_events"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-2000" max="-5000" />
+		<attack name="firefield" interval="2000" chance="10" range="7" radius="3" target="0">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" target="0" length="8" spread="0" min="-2392" max="-4500">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="7" radius="3" target="0" min="-1960" max="-4330">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="62" defense="62"/>
+    <immunities>
+        <immunity fire="1"/>
+        <immunity lifedrain="1"/>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+    </immunities>
+    <loot>
+        <item id="2152" countmax="5" chance="25000"/><!-- platinum coin -->
+        <item id="6527" countmax="2" chance="8000"/><!-- token -->
+        <item id="2492" chance="1000"/><!-- dragon scale mail -->
+        <item id="2520" chance="500"/><!-- demon shield -->
+    </loot>
+</monster>

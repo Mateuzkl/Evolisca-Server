@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Elite Twisted Shaper" nameDescription="a elite twisted shaper" race="blood" experience="650000" evented = "8" speed="650" skulled="1" looting="1" manacost="0">
+	<health now="4000000" max="4000000"/>
+	<look type="932" head="133" body="133" legs="133" feet="133" corpse="41162"/>
+	<level min="2500" max="3000"/>
+	<targetchange interval="5000" chance="0"/>
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="0"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	 <script>
+		<event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-18000" max="-25000"/>
+		<attack name="energy strike" interval="2000" chance="40" min="-20000" max="-28000"/>
+		<attack name="manadrain" interval="2000" chance="25" range="7" min="-15000" max="-26000" />
+		<attack name="speed" interval="2000" chance="15" range="7" speedchange="-800" duration="30000">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="energy" interval="2000" chance="40" length="8" spread="0" min="-19000" max="-26000">
+			<attribute key="areaEffect" value="energyarea"/>
+		</attack>
+	</attacks>
+	<defenses armor="85" defense="85">
+		<defense name="healing" interval="2000" chance="15" min="8000" max="11000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="30"/>
+		<element firePercent="30"/>
+		<element physicalPercent="30"/>
+		<element deathPercent="30"/>
+		<element icePercent="30"/>
+		<element holyPercent="30"/>
+		<element earthPercent="30"/>
+	</elements>
+	<voices interval="2000" chance="7">
+		<voice sentence="Ti Jezz Kur Tar!"/>
+	</voices>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="25380" countmax="1" chance="50"/><!-- talent token -->
+		<item id="28036" countmax="1" chance="500"/><!-- heart of the mountains -->
+		<item id="3983;2495;2469;7894;8888;2500;2472;8885;8884" countmax="1" chance="4000" /><!-- legs -->
+		<item id="5462;2644;11118;11240;2537;2514;2499" countmax="1" chance="3000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="40407" chance="300"/><!-- star coins -->
+	</loot>
+</monster>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Dread Sniper" nameDescription="a Dread Sniper" race="fire" experience="3000" skulled="2" looting="1" speed="800">
+	<health now="100000" max="100000" />
+	<look type="1960" corpse="41162" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag ignorespawnboost="1"/>
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="1500" range="7" min="-6500" max="-9500">
+			<attribute key="shootEffect" value="arrow" />
+		</attack>
+		<attack name="fire" interval="2000" chance="45" radius="3" min="-6900" max="-9500">
+			<attribute key="areaEffect" value="fireattack"/>
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35" />
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+</monster>

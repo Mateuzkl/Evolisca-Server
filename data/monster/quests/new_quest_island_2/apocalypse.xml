@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Apocalypse" nameDescription="an apocalypse" race="fire" experience="160000" evented = "25" skulled="1" looting="1" speed="450">
+	<health now="155000" max="155000"/>
+	<look type="12" head="0" body="5" legs="15" feet="0" corpse="6324"/>
+	<targetchange interval="2000" chance="10"/>
+	<strategy attack="65" defense="5"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="3000"/>
+	</flags>
+	<script>
+        <event name="boss_tp_death"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" skill="200" attack="295" poison="500"/>
+		<attack name="lifedrain" interval="1000" chance="13" radius="8" target="0" min="-2000" max="-5000">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="speed" interval="1000" chance="12" radius="6" target="0" speedchange="-800" duration="40000">
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+		<attack name="strength" interval="1000" chance="12" radius="3" target="0">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+		<attack name="fire" interval="1000" chance="34" range="5" radius="7" target="1" min="-2000" max="-5500">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="manadrain" interval="1000" chance="7" length="0" spread="3" min="-1600" max="-3100">
+			<attribute key="areaEffect" value="energyarea"/>
+		</attack>
+		<attack name="physical" interval="1000" chance="7" length="8" spread="3" min="-900" max="-1800"/>
+		<attack name="energy" interval="1000" chance="9" length="8" spread="0" min="-900" max="-2500">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="poisoncondition" interval="1000" chance="10" length="0" spread="0" min="-1000" max="-2000">
+			<attribute key="areaEffect" value="greenspark"/>
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="15" length="8" spread="0" min="-1500" max="-3500">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="85" defense="85">
+		<defense name="healing" interval="1000" chance="15" min="600" max="1000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="healing" interval="1000" chance="25" min="200" max="300">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="speed" interval="1000" chance="8" speedchange="1901" duration="5000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity fire="1"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="BOW TO THE POWER OF THE RUTHLESS SEVEN!" yell="1"/>
+		<voice sentence="DESTRUCTION!" yell="1"/>
+		<voice sentence="CHAOS!" yell="1"/>
+		<voice sentence="DEATH TO ALL!" yell="1"/>
+	</voices>
+	<loot>
+		<item id="2152" countmax="10" chance="25000"/><!-- platinum coin -->
+        <item id="2470" chance="1000"/><!-- golden legs -->
+        <item id="2514" chance="500"/><!-- mastermind shield -->
+	</loot>
+</monster>

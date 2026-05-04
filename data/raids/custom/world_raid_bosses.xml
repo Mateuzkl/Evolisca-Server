@@ -1,0 +1,8 @@
+<raid>
+    <announce delay="0" type="Event" message="Black magic surrounds Evolisca!"/>
+    <announce delay="50000" type="Event" message="You can already feel the curse! Attackers coming from the sky!"/>
+    <announce delay="70000" type="Event" message="Curse is everywhere."/>
+    <areaspawn delay="70000" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7">
+        <monster name="Oblivion Warden" amount="200"/>
+    </areaspawn>
+</raid>

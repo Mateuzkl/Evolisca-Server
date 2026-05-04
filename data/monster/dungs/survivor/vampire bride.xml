@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Vampire Bride" nameDescription="a vampire bride" race="blood" experience="150000" skulled="1" dungeon="1" looting="1" speed="450" manacost="0">
+	<health now="45000" max="45000"/>
+	<look type="312"/>
+	<level min="600" max="600"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="80"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="dungeaon_mobs"/>
+        <event name="orb_bonus"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-950" max="-1600" />
+		<attack name="lifedrain" interval="3000" chance="15" target="1" range="1" min="-550" max="-1200">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" target="1" range="7" min="-950" max="-1850">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="4000" chance="5" target="1" range="7" min="-1060" max="-2100">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="hearts" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" target="1" range="7" min="-850" max="-1750">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="15" min="400" max="800">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<voices interval="4000" chance="100">
+		<voice sentence="Kneel before your Mistress!"/>
+		<voice sentence="Dead is the new alive."/>
+		<voice sentence="Come, let me kiss you, darling. Oh wait, I meant kill."/>
+		<voice sentence="Enjoy the pain - I know you love it."/>
+	</voices>
+</monster>

@@ -1,0 +1,919 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<weapons>
+	<!-- Rods -->
+		<!-- Terra Rod -->
+		<wand id="2181" level="26" mana="8" min="42" max="48" type="earth" event="function" value="default">
+			<vocation name="Druid"/>
+			<vocation id="6" showInDescription="0"/>
+		</wand>
+		<!-- Snakebite Rod -->
+		<wand id="2182" level="7" mana="2" min="8" max="18" type="earth" event="function" value="default">
+			<vocation name="Druid"/>
+			<vocation id="6" showInDescription="0"/>
+		</wand>
+		<!-- Hailstorm Rod -->
+		<wand id="2183" level="33" mana="13" min="55" max="75" type="ice" event="function" value="default">
+			<vocation name="Druid"/>
+			<vocation id="6" showInDescription="0"/>
+		</wand>
+		<!-- Necrotic Rod -->
+		<wand id="2185" level="19" mana="5" min="27" max="33" type="death" event="function" value="default">
+			<vocation name="Druid"/>
+			<vocation id="6" showInDescription="0"/>
+		</wand>
+		<!-- Moonlight Rod -->
+		<wand id="2186" level="13" mana="3" min="13" max="25" type="ice" event="function" value="default">
+			<vocation name="Druid"/>
+			<vocation id="6" showInDescription="0"/>
+		</wand>
+		<!-- Underworld Rod -->
+		<wand id="8910" level="42" mana="13" min="55" max="75" type="death" event="function" value="default">
+			<vocation name="Druid"/>
+			<vocation id="6" showInDescription="0"/>
+		</wand>
+		<!-- Northwind Rod -->
+		<wand id="8911" level="22" mana="5" min="27" max="33" type="ice" event="function" value="default">
+			<vocation name="Druid"/>
+			<vocation id="6" showInDescription="0"/>
+		</wand>
+		<!-- Springsprout Rod -->
+		<wand id="8912" level="37" mana="13" min="55" max="75" type="earth" event="function" value="default">
+			<vocation name="Druid"/>
+			<vocation id="6" showInDescription="0"/>
+		</wand>
+
+	<!-- Wands -->
+		<!-- Wand of Inferno -->
+		<wand id="2187" level="33" mana="13" min="55" max="75" type="fire" event="function" value="default">
+			<vocation name="Sorcerer"/>
+			<vocation id="5" showInDescription="0"/>
+		</wand>
+		<!-- Wand of Decay -->
+		<wand id="2188" level="19" mana="5" min="27" max="33" type="death" event="function" value="default">
+			<vocation name="Sorcerer"/>
+			<vocation id="5" showInDescription="0"/>
+		</wand>
+		<!-- Wand of Vortex -->
+		<!-- Wand of Dragonbreath -->
+		<wand id="2191" level="13" mana="3" min="13" max="25" type="fire" event="function" value="default">
+			<vocation name="Sorcerer"/>
+			<vocation id="5" showInDescription="0"/>
+		</wand>
+		<!-- Wand of Starmstorm -->
+		<wand id="8920" level="37" mana="13" min="55" max="75" type="energy" event="function" value="default">
+			<vocation name="Sorcerer"/>
+			<vocation id="5" showInDescription="0"/>
+		</wand>
+		<!-- Wand of Draconia -->
+		<wand id="8921" level="22" mana="5" min="27" max="33" type="fire" event="function" value="default">
+			<vocation name="Sorcerer"/>
+			<vocation id="5" showInDescription="0"/>
+		</wand>
+		<!-- Wand of Voodoo -->
+		<wand id="8922" level="42" mana="13" min="55" max="75" type="death" event="function" value="default">
+			<vocation name="Sorcerer"/>
+			<vocation id="5" showInDescription="0"/>
+		</wand>
+
+	<!-- Swords -->
+	<!-- dword for donator -->
+		<melee id="2390" level="8" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+	<!-- Rich sword -->
+		<melee id="40822" level="8" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Two Handed Sword -->
+		<melee id="2377" level="20" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Bright Sword -->
+		<melee id="2407" level="30" unproperly="1" event="function" value="default"/>
+		<!-- Broadsword -->
+		<melee id="2413" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Pharaoh Sword -->
+		<melee id="2446" level="45" unproperly="1" event="function" value="default"/>
+		<!-- Djinn Blade -->
+		<melee id="2451" level="35" unproperly="1" event="function" value="default"/>
+		<!-- Demonrage Sword -->
+		<melee id="7382" level="60" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Mystic Blade -->
+		<melee id="7384" level="60" unproperly="1" event="function" value="default"/>
+		<!-- Crimson Sword -->
+		<melee id="7385" level="20" unproperly="1" event="function" value="default"/>
+		<!-- Mercenary Sword -->
+		<melee id="7386" level="40" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Thaian Sword -->
+		<melee id="7391" level="50" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Dragon Slayer -->
+		<melee id="7402" level="45" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Assassin Dagger -->
+		<melee id="7404" level="40" unproperly="1" event="function" value="default"/>
+		<!-- Wyvern Fang -->
+		<melee id="7408" level="25" unproperly="1" event="function" value="default"/>
+		<!-- Bloody Edge -->
+		<melee id="7416" level="55" unproperly="1" event="function" value="default"/>
+		<!-- Runed Sword -->
+		<melee id="7417" level="65" unproperly="1" event="function" value="default"/>
+		<!-- Nightmare Blade -->
+		<melee id="7418" level="70" unproperly="1" event="function" value="default"/>
+		<!-- Crystal Sword -->
+		<melee id="7449" level="25" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Sais -->
+		<melee id="11306" level="50" unproperly="1" event="function" value="default"> 
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Zaoan Sword -->
+		<melee id="11307" level="55" unproperly="1" event="function" value="default"/> 
+		<!-- Twin Hooks -->
+		<melee id="11309" level="20" unproperly="1" event="function" value="default"> 
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Twiceslicer -->
+		<melee id="12613" level="58" unproperly="1" event="function" value="default"> 
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Blade of Corruption -->
+		<melee id="12649" level="82" unproperly="1" event="function" value="default"/>
+			<!-- Fire -->
+			<melee id="7745" level="50" unproperly="1" event="function" value="default"/>
+			<melee id="7746" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7747" level="35" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<melee id="7748" level="45" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Ice -->
+			<melee id="7763" event="function" value="default"/>
+			<melee id="7764" level="50" unproperly="1" event="function" value="default"/>
+			<melee id="7765" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7766" level="35" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<melee id="7767" level="45" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Earth -->
+			<melee id="7854" event="function" value="default"/>
+			<melee id="7855" level="50" unproperly="1" event="function" value="default"/>
+			<melee id="7856" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7857" level="35" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<melee id="7858" level="45" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Energy -->
+			<melee id="7869" event="function" value="default"/>
+			<melee id="7870" level="50" unproperly="1" event="function" value="default"/>
+			<melee id="7873" level="45" unproperly="1" event="function" value="default"/>
+			<melee id="7872" level="35" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+
+	<!-- Axes -->
+		<!-- Barbarian Axe -->
+		<melee id="2429" level="20" unproperly="1" event="function" value="default"/>
+		<!-- Obsidian Lance -->
+		<melee id="2425" level="20" unproperly="1" event="function" value="default"/>
+		<!-- Knight Axe -->
+		<melee id="2430" level="25" unproperly="1" event="function" value="default"/>
+		<!-- Dwarven Axe -->
+		<melee id="2435" level="20" unproperly="1" event="function" value="default"/>
+		<!-- Battle Axe -->
+		<melee id="2378" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Double Axe -->
+		<melee id="2387" level="25" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Halberd -->
+		<melee id="2381" level="25" unproperly="1" event="function" value="default"/>
+		<!-- Dragon Lance -->
+		<melee id="2414" level="60" unproperly="1" event="function" value="default"/>
+		<!-- Guardian Halberd -->
+		<melee id="2427" level="55" unproperly="1" event="function" value="default"/>
+		<!-- Naginata -->
+		<melee id="2426" level="25" unproperly="1" event="function" value="default"/>
+		<!-- Daramanian Waraxe -->
+		<melee id="2440" level="25" unproperly="1" event="function" value="default"/>
+		<!-- Ravager's Axe -->
+		<melee id="2443" level="70" unproperly="1" event="function" value="default"/>
+		<!-- Twin Axe -->
+		<melee id="2447" level="50" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Beastslayer Axe -->
+		<melee id="3962" level="30" unproperly="1" event="function" value="default"/>
+		<!-- Vile Axe -->
+		<melee id="7388" level="55" unproperly="1" event="function" value="default"/>
+		<!-- Heroic Axe -->
+		<melee id="7389" level="60" unproperly="1" event="function" value="default"/>
+		<!-- Ornamented Axe -->
+		<melee id="7411" level="50" unproperly="1" event="function" value="default"/>
+		<!-- Butcher's Axe -->
+		<melee id="7412" level="45" unproperly="1" event="function" value="default"/>
+		<!-- Titan Axe -->
+		<melee id="7413" level="40" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Dreaded Cleaver -->
+		<melee id="7419" level="40" unproperly="1" event="function" value="default"/>
+		<!-- Ravenwing -->
+		<melee id="7433" level="65" unproperly="1" event="function" value="default"/>
+		<!-- Angelic Axe -->
+		<melee id="7436" level="45" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Executioner -->
+		<melee id="7453" level="85" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Noble Axe -->
+		<!-- Drakinata -->
+		<melee id="11305" level="60" unproperly="1" event="function" value="default"/>
+		<!-- Zaoan Halberd -->
+		<melee id="11323" level="25" unproperly="1" event="function" value="default"/>
+			<!-- Fire -->
+			<melee id="7749" level="20" event="function" value="default"/>
+			<melee id="7750" level="25" unproperly="1" event="function" value="default"/>
+			<melee id="7751" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7752" level="35" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<melee id="7753" level="65" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Ice -->
+			<melee id="7768" level="20" event="function" value="default"/>
+			<melee id="7769" level="25" unproperly="1" event="function" value="default"/>
+			<melee id="7770" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7771" level="35" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<melee id="7772" level="65" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Earth -->
+			<melee id="7859" level="20" event="function" value="default"/>
+			<melee id="7860" level="25" unproperly="1" event="function" value="default"/>
+			<melee id="7861" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7862" level="35" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<melee id="7863" level="65" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Energy -->
+			<melee id="7874" level="20" event="function" value="default"/>
+			<melee id="7875" level="25" unproperly="1" event="function" value="default"/>
+			<melee id="7876" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7877" level="35" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<melee id="7878" level="65" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+
+	<!-- Clubs -->
+	<!-- rich club -->
+		<melee id="40823" level="8" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- War Hammer -->
+		<melee id="2391" level="50" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Clerical Mace -->
+		<melee id="2423" level="20" unproperly="1" event="function" value="default"/>
+		<!-- Silver Mace -->
+		<melee id="2424" level="45" unproperly="1" event="function" value="default"/>
+		<!-- Dragon Hammer -->
+		<melee id="2434" level="25" unproperly="1" event="function" value="default"/>
+		<!-- Light Mace -->
+		<melee id="2437" level="80" unproperly="1" event="function" value="default"/>
+		<!-- Crystal Mace -->
+		<melee id="2445" level="35" unproperly="1" event="function" value="default"/>
+		<!-- Mammoth Whopper -->
+		<melee id="7381" level="20" unproperly="1" event="function" value="default"/>
+		<!-- Brutetamer's Staff -->
+		<melee id="7379" level="25" unproperly="1" event="function" value="default"/>
+		<!-- Orcish Maul -->
+		<melee id="7392" level="35" unproperly="1" event="function" value="default"/>
+		<!-- Onyx Flail -->
+		<melee id="7421" level="65" unproperly="1" event="function" value="default"/>
+		<!-- Skullcrusher -->
+		<melee id="7423" level="85" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Taurus Mace -->
+		<melee id="7425" level="20" unproperly="1" event="function" value="default"/>
+		<!-- Bonebreaker -->
+		<melee id="7428" level="55" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Demonbone -->
+		<melee id="7431" level="80" unproperly="1" event="function" value="default"/>
+		<!-- Spiked Squelcher -->
+		<melee id="7452" level="30" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee>
+		<!-- Obsidian Truncheon -->
+		<melee id="8928" level="100" unproperly="1" event="function" value="default"/>
+		<!-- Drachaku -->
+		<melee id="11308" level="55" unproperly="1" event="function" value="default"> 
+			<vocation name="Knight"/>
+			<vocation id="8" showInDescription="0"/>
+		</melee> 
+			<!-- Fire -->
+			<melee id="7754" level="20" unproperly="1" event="function" value="default"/>
+			<melee id="7755" level="35" unproperly="1" event="function" value="default"/>
+			<melee id="7756" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7757" level="35" unproperly="1" event="function" value="default"/>
+			<melee id="7758" level="50" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Ice -->
+			<melee id="7773" level="20" unproperly="1" event="function" value="default"/>
+			<melee id="7775" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7776" level="35" unproperly="1" event="function" value="default"/>
+			<melee id="7777" level="50" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Earth -->
+			<melee id="7864" level="20" unproperly="1" event="function" value="default"/>
+			<melee id="7865" level="35" unproperly="1" event="function" value="default"/>
+			<melee id="7866" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7867" level="35" unproperly="1" event="function" value="default"/>
+			<melee id="7868" level="50" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+			<!-- Energy -->
+			<melee id="7879" level="20" unproperly="1" event="function" value="default"/>
+			<melee id="7880" level="35" unproperly="1" event="function" value="default"/>
+			<melee id="7881" level="60" unproperly="1" event="function" value="default"/>
+			<melee id="7882" level="35" unproperly="1" event="function" value="default"/>
+			<melee id="7883" level="50" unproperly="1" event="function" value="default">
+				<vocation name="Knight"/>
+				<vocation id="8" showInDescription="0"/>
+			</melee>
+
+	<!-- Bows and Crossbows -->
+		<!-- Silkweaver Bow -->
+		<distance id="8857" level="40" unproperly="1" event="function" value="default"> 
+			<vocation name="Paladin"/>
+			<vocation id="7" showInDescription="0"/>
+		</distance>
+
+	<!-- Ammunition -->
+		<!-- Small Stone -->
+		<distance id="1294" event="function" value="default"/>
+		<!-- Snow Ball -->
+		<distance id="2111" event="function" value="default"/>
+		<!-- Spear -->
+		<distance id="2389" event="function" value="default"/>
+		<!-- Throwing Star -->
+		<distance id="2399" event="function" value="default"/>
+		<!-- Throwing Knife -->
+		<distance id="2410" event="function" value="default"/>
+		<!-- Bolt -->
+		<distance id="2543" event="function" value="default"/>
+		<!-- Arrow -->
+		<distance id="2544" event="function" value="default"/>
+		<!-- Poison Arrow -->
+		<distance id="2545" event="script" value="poison_arrow.lua"/>
+		<!-- Burst Arrow -->
+		<distance id="2546" event="script" value="burst_arrow.lua"/>
+		<!-- Power Bolt -->
+		<distance id="2547" level="55" event="function" value="default"/>
+		<!-- Hunting Spear -->
+		<distance id="3965" level="20" event="function" value="default"/>
+		<!-- Infernal Bolt -->
+		<distance id="6529" level="110" event="function" value="default"/>
+		<!-- Piercing Bolt -->
+		<distance id="7363" level="30" event="function" value="default"/>
+		<!-- Sniper Arrow -->
+		<distance id="7364" level="20" event="function" value="default"/>
+		<!-- Onyx Arrow -->
+		<distance id="7365" level="40" event="function" value="default"/>
+		<!-- Viper Star -->
+		<distance id="7366" event="script" value="viper_star.lua"/>
+		<!-- Enchanted Spear -->
+		<distance id="7367" level="42" event="function" value="default"/>
+		<!-- Assassin Star -->
+		<distance id="7368" level="80" event="function" value="default"/>
+		<!-- Royal Spear -->
+		<distance id="7378" level="25" event="function" value="default"/>
+		<!-- Flash Arrow -->
+		<distance id="7838" type="energy" event="function" value="default"/>
+		<!-- Shiver Arrow -->
+		<distance id="7839" type="ice" event="function" value="default"/>
+		<!-- Flaming Arrow -->
+		<distance id="7840" type="fire" event="function" value="default"/>
+		<!-- Earth Arrow -->
+		<distance id="7850" type="earth" event="function" value="default"/>
+
+	<!-- Custom -->
+	<!-- Knight Weapons -->
+		<!-- Fire Sword -->
+		<melee id="2392" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- Fire Axe -->
+		<melee id="2432" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- Rich Axe -->
+		<melee id="40824" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- Skull Staff -->
+		<melee id="2436" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- blacksteel sword -->
+		<melee id="7406" level="80" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- relic sword {Loot}-->
+		<melee id="7383" level="120" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- sapphire hammer {Loot}-->
+		<melee id="7437" level="120" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- noble axe {Loot}-->
+		<melee id="7456" level="120" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- magic sword {quest}-->
+		<melee id="2400" level="200" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- stonecutter axe {quest}-->
+		<melee id="2431" level="200" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- thunder hammer {quest}-->
+		<melee id="2421" level="200" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- Avenger -->
+		<melee id="6528" level="300" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- impaler -->
+		<melee id="7435" level="300" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- chaos mace -->
+		<melee id="7427" level="300" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- the justice seeker -->
+		<melee id="7390" level="320" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- cranial basher -->
+		<melee id="7415" level="320" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- royal axe -->
+		<melee id="7434" level="320" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- the epiphany -->
+		<melee id="8931" level="420" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- dark trinity mace -->
+		<melee id="8927" level="420" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- solar axe -->
+		<melee id="8925" level="420" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- shiny blade -->
+		<melee id="18465" level="600" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- hellforged axe -->
+		<melee id="8924" level="600" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- abyss hammer -->
+		<melee id="7414" level="600" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- heavy mace -->
+		<melee id="2452" level="700" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- demonwing axe -->
+		<melee id="8926" level="700" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- emerald sword -->
+		<melee id="8930" level="700" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- the calamity -->
+		<melee id="8932" level="800" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- deepling axe -->
+		<melee id="15404" level="800" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- the stomper -->
+		<melee id="8929" level="800" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- violet Sword -->
+		<melee id="40907" level="1000" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- violet Axe -->
+		<melee id="40908" level="1000" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- violet Hammer -->
+		<melee id="40909" level="1000" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- umbral master slayer -->
+		<melee id="22403" level="1250" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- umbral master chopper -->
+		<melee id="22409" level="1250" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- umbral master mace -->
+		<melee id="22412" level="1250" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- red mithril sword -->
+		<melee id="25926" level="1500" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- red mithril Axe -->
+		<melee id="25934" level="1500" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- red mithril Hammer -->
+		<melee id="25942" level="1500" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- falcon battleaxe -->
+		<melee id="41466" level="1800" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+				<!-- falcon longsword -->
+		<melee id="41465" level="1800" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- falcon mace -->
+		<melee id="41467" level="1800" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+        <!-- Soulshade sword -->
+		<melee id="41398" level="2100" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+        <!-- Soulshade axe -->
+		<melee id="41397" level="2100" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+        <!-- Soulshade mace -->
+		<melee id="41396" level="2100" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- soulcutter -->
+		<melee id="38917" level="2000" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- soulbiter -->
+		<melee id="38919" level="2000" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- Soulmaimer -->
+		<melee id="38922" level="2000" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+        <!-- titan wrath sword -->
+		<melee id="41426" level="3500" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- titan wrath axe -->
+		<melee id="41436" level="3500" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+		<!-- titan wrath club -->
+		<melee id="41437" level="3500" unproperly="1" event="function" value="default">
+			<vocation name="Knight"/>
+			<vocation id="4;8;12" showInDescription="0"/>
+		</melee>
+
+	<!-- Paladin Weapons -->
+	<!-- bow for donator -->
+		<distance id="8858" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+	<!-- rich crossbow -->
+		<distance id="40848" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- Crossbow -->
+		<distance id="2455" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- the devileye -->
+		<distance id="8852" level="80" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- Modified Crossbow -->
+		<distance id="8849" level="120" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- Arbalest (quest)-->
+		<distance id="5803" level="200" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- royal crossbow {token shop}-->
+		<distance id="8851" level="300" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- the ironworker {quest}-->
+		<distance id="8853" level="420" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- crystal crossbow {token shop}-->
+		<distance id="18453" level="600" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- rift crossbow {loot}-->
+		<distance id="25523" level="700" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- cobra crossbow {quest}-->
+		<distance id="35228" level="800" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- chain bolter {quest}-->
+		<distance id="8850" level="1000" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- crossbow of destruction {loot}-->
+		<distance id="30691" level="1500" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- thorn spitter {quest}-->
+		<distance id="41469" level="1800" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+        <!-- Soulshade spitter-->
+		<distance id="41394" level="2100" unproperly="1" swing="true" event="function" value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		<!-- soulpiercer {end game set}-->
+		<distance id="38924" level="2000" unproperly="1" swing="true" event="function"  value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+        <!-- titan wrath bow-->
+		<distance id="41435" level="3500" unproperly="1" swing="true" event="function"  value="default">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</distance>
+		
+
+	<!-- Mage Weapons -->
+	<!-- wand for donator  -->
+		<wand id="7958" level="8" type="holy" event="function" value="default"> <!-- jester wand -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+	<!-- rich Wand -->
+		<wand id="40825" level="8" type="holy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- wand of vortex -->
+		<wand id="2190" level="8" type="energy" event="function" value="default">
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+	<!-- Wand of Cosmic Energy -->
+		<wand id="2189" level="80" type="energy" event="function" value="default">
+			<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- shimmer wand {token shop}--> 
+		<wand id="13880" level="120" type="ice" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- crystal wand {Quest} -->
+		<wand id="2184" level="120" type="holy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- wand of defiance {token shop}-->
+		<wand id="18390" level="300" type="fire" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- Ferumbras' staff {quest}-->
+		<wand id="25420" level="420" type="fire" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- blessed staff {token shop} -->
+		<wand id="7429" level="600" type="holy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- attunement staff {loot from bosses} -->
+		<wand id="7410" level="700" type="holy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- novice's arcane staff {quest}-->
+		<wand id="12327" level="820" type="holy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- lion wand {quest}-->
+		<wand id="38987" level="1000" type="holy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- wand of destruction {loot from bosses} -->
+		<wand id="30692" level="1500" type="energy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- falcon wand {loot from bosses} -->
+		<wand id="41470" level="1800" type="death" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+	<!-- Soulshade wand {end game set}-->
+		<wand id="41399" level="2100" type="energy" event="function" value="default">
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+		<!-- soultainter {end game set}-->
+		<wand id="38925" level="2000" type="energy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+<!-- titan wrath wand-->
+	<wand id="41434" level="3500" type="holy" event="function" value="default"> <!-- Snakebite Rod -->
+		<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+	</wand>
+
+	<!-- snowball for raid -->
+		<wand id="30758" range="6" mana="0" event="script" value="custom/raid/snowball.lua"/>
+</weapons>

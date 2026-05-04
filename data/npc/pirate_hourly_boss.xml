@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Diee" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="128" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.pirate_hourly_boss)
+			if(state == -1) then
+			selfSay("Hello, you want to fight tyrn boss? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1) then -- check task.
+			if(getPlayerItemCount(cid, 21399) >= 1) then
+				doPlayerRemoveItem(cid, 21399, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.pirate_hourly_boss, 2)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You got talent point and you can enter boss teleport.", cid)
+				doGratz(cid)
+			else
+				selfSay("You need to bring me 1x golden raid token (dropped by Captain Bloodbeard).", cid)
+			end
+			else
+			selfSay("You helped me before thank.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("You need to bring me 1x golden raid token (dropped by Captain Bloodbeard).", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.pirate_hourly_boss, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

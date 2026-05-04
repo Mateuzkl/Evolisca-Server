@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="The Tangled Pit" nameDescription="a dungeon boss" race="blood" experience="300000" skulled="1" evented = "25" dungeon="1" looting="1" speed="450" manacost="0">
+	<health now="400000" max="400000"/>
+	<level min="800" max="800"/>
+	<look type="2250" corpse="41162"/>
+	<targetchange interval="2000" chance="10"/>
+	<strategy attack="65" defense="5"/>
+	<levelconfig experience="250" health="100" damage="100" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1600" max="-3800"/>
+		<attack name="manadrain" interval="2000" chance="20" range="7" min="-1100" max="-1900">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="41" radius="8" target="0" min="-1300" max="-2000">
+			<attribute key="areaEffect" value="bluebubble"/>
+		</attack>
+		<attack name="earth" interval="2000" chance="10" range="1" min="-1300" max="-3100">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+		<attack name="speed" interval="2000" chance="13" radius="8" target="0" speedchange="-900" duration="30000">
+			<attribute key="areaEffect" value="rednote"/>
+		</attack>
+		<attack name="earth" interval="2000" chance="35" target="1" range="7" radius="3" min="-1500" max="-3500">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65">
+		<defense name="healing" interval="1000" chance="15" min="3000" max="6000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>>
+		<defense name="speed" interval="1000" chance="6" speedchange="1901" duration="7000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+
+	<voices interval="5000" chance="10">
+		<voice sentence="I AM verminor, LORD OF THIS WORLD ... AND YOU DARE FACE ME?!" yell="1"/>
+		<voice sentence="THE TRIANGLE OF TERROR WILL RISE!" yell="1"/>
+		<voice sentence="MY SEED IS FEAR AND MY HARVEST ARE YOUR SOULS!" yell="1"/>
+		<voice sentence="COME MY MINIONS ... LET US TEAR THIS WORLD APART!" yell="1"/>
+	</voices>
+	<loot>
+		<item id="2160" countmax="70" chance="35000"/><!-- crystal coin-->
+        <item id="2157" countmax="2" chance="4000"/><!-- GN -->
+        <item id="40407" countmax="3" chance="3000"/><!-- star coins -->
+        <item id="46288" countmax="1" chance="7000" warn="2"/><!-- Bumblebee mount -->
+        <item id="25376" countmax="2" chance="2000"/><!-- dungeon token -->
+        <item id="41120" countmax="1" chance="5000" warn="2"/><!-- wand of Yalaharian -->
+        <item id="41048"  countmax="1" chance="3000"/><!-- upgrade stone -->
+        <item id="42422"  countmax="1" chance="250"/><!-- dungeon exp potion -->
+        <item id="25380"  countmax="1" chance="2500"/><!-- talent token -->
+    </loot>
+</monster>

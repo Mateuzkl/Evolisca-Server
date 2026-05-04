@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Soulshatter Colossus" nameDescription="a soulshatter colossus" race="blood" experience="230000000" evented = "25" power = "10" skulled="2" looting="1" speed="900" damagereduction="50" damagepenetration="45" manacost="0">
+	<health now="990000000" max="990000000"/>
+	<look type="2353" corpse="41162"/>
+	<targetchange interval="4000" chance="100"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag ignorespawnboost="1"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag isBlocked="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	 <script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="world_bosses_death"/>
+	</script> 
+	<attacks>
+		<attack name="Ice Strike" interval="1000" min="-58000" max="-70000"/>
+		<attack name="ice" interval="1000" chance="45" radius="7" target="0" min="-65000" max="-88000">
+			<attribute key="shootEffect" value="ice"/>
+			<attribute key="areaEffect" value="iceattack"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="30" range="7" radius="8" min="-60000" max="-82000">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+		<attack name="physical" interval="2000" chance="25" range="7" radius="4" target="1" min="-40000" max="-85000">
+			<attribute key="shootEffect" value="explosion"/>
+			<attribute key="areaEffect" value="explosionarea"/>
+	 	</attack>
+		<attack name="ice" interval="2000" chance="35" radius="1" range="4" min="-70000" max="-85000">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>		
+		<attack name="gaz'haragoth iceball" interval="2000" chance="40" min="-65000" max="-88000"/>
+		<attack name="boss stun" interval="4000" chance="20"/>
+		<attack name="water_elemental_move" interval="3000" chance="50" range="7"/>
+		<attack name="remove walls" interval="2000" chance="30"/>
+	</attacks>
+	<defenses armor="80" defense="82">
+        <defense name="healing" interval="3000" chance="35" min="50000" max="80000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </defense>    
+    </defenses>
+	<elements>
+    <element firePercent="75" />
+    <element earthPercent="75" />
+    <element energyPercent="75" />
+    <element deathPercent="75" />
+    <element physicalPercent="75" />
+    <element holyPercent="75" />
+    <element icePercent="75" />
+  </elements>
+    <immunities>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+    </immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Power up!"/>
+	</voices>
+</monster>

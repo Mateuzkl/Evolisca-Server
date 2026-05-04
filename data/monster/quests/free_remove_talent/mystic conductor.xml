@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Mystic Conductor" nameDescription="a mystic conductor" race="blood" experience="5000000" evented = "25" skulled="2" looting="1" speed="700" manacost="0">
+	<health now="60000000" max="60000000"/>
+	<look type="2352" corpse="41162"/>
+	<targetchange interval="4000" chance="0"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag ignorespawnboost="1"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag isBlocked="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+       <event name="auto_loot"/>
+       <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-17000" max="-30000"/>
+		<attack name="fire" interval="2000" chance="35" range="7" target="1" min="-20000" max="-29000">
+			<attribute key="areaEffect" value="firearea"/>
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="30" range="7" radius="8" min="-22000" max="-30000">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="physical" interval="2000" chance="34" range="7" radius="8" target="1" min="-20000" max="-30000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="redspark"/>
+	 	</attack>
+		<attack name="death" interval="2000" chance="25" range="7" min="-25000" max="-35000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+        <attack name="lifedrain" interval="2000" chance="10" length="8" spread="3" min="-14000" max="-22000">
+            <attribute key="areaEffect" value="smallclouds"/>
+        </attack>
+		<attack name="mystic_conductor_fire_ball" interval="2000" chance="40" min="-20000" max="-30000"/>
+		<attack name="boss stun" interval="2000" chance="10"/>
+	</attacks>
+	<defenses armor="80" defense="82">
+        <defense name="healing" interval="3000" chance="35" min="50000" max="80000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </defense>    
+    </defenses>
+	<elements>
+    <element firePercent="40" />
+    <element earthPercent="40" />
+    <element energyPercent="40" />
+    <element deathPercent="40" />
+    <element physicalPercent="40" />
+    <element holyPercent="40" />
+    <element icePercent="40" />
+  </elements>
+    <immunities>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+    </immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Power up!"/>
+		<voice sentence="Shocked to meet you."/>
+		<voice sentence="You should be more positive!"/>
+	</voices>
+</monster>

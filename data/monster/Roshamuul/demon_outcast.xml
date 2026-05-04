@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Demon Outcast" nameDescription="a demon outcast" race="blood" experience="503841" evented = "8" speed="600" skulled="1" looting="1" manacost="0">
+	<health now="500000" max="500000" />
+	<look type="590" corpse="41162" />
+	<level min="2500" max="3000"/>
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-7000" max="-11000" />
+		<attack name="energy" interval="2000" chance="10" length="6" spread="0" target="1" min="-7000" max="-11000">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" length="8" spread="0" target="1" min="-7550" max="-12000">
+			<attribute key="areaEffect" value="yellowenergy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" radius="3" target="1" min="-6000" max="-12500">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="10" radius="4" target="0" min="-7580" max="-12150">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="49" defense="49">
+		<defense name="healing" interval="2000" chance="15" min="8000" max="13000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="5" />
+		<element deathPercent="5" />
+		<element energyPercent="5" />
+		<element icePercent="5" />
+		<element earthPercent="5" />
+		<element holyPercent="6" />
+	</elements>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Back in the evil business!" />
+		<voice sentence="This prison break will have casualties!" />
+		<voice sentence="At last someone to hurt" />
+		<voice sentence="No one will imprison me again!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="25380" countmax="1" chance="50"/><!-- talent token -->
+		<item id="3983;2495;2469;7894;8888;2500;2472;8885;8884" countmax="1" chance="3000" /><!-- legs -->
+		<item id="5462;2644;11118;11240;2537;2514;2499" countmax="1" chance="2000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="40407" chance="300"/><!-- star coins -->
+	</loot>
+</monster>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Horns of Doom" nameDescription="a Horns of Doom" race="blood" experience="5900000" dungeon="1" evented = "25" skulled="1" looting="1" speed="600"><!--dungeon, promoted-->
+	<health now="18500000" max="18500000"/>
+	<level min="4000" max="4000"/>
+	<look type="1736" head="133" body="133" legs="133" feet="133" addons="3" corpse="41162" />
+	<targetchange interval="4000" chance="20" />
+	<levelconfig experience="250" health="100" damage="50" speed="50"/>
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="0" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-9500" max="-15000" />
+		<attack name="death" interval="2000" chance="45" range="7" target="1" radius="6" min="-10800" max="-17900">
+      <attribute key="shootEffect" value="suddendeath"/>
+      <attribute key="areaEffect" value="mortarea"/>
+    </attack>
+    <attack name="ranged_stun_stone" interval="2000" chance="10" range="5"/>
+    <attack name="Death Strike" interval="1200" chance="45" min="-11000" max="-17800"/>
+	</attacks>
+	<defenses armor="80" defense="80">
+		<defense name="healing" interval="4000" chance="25" min="9000" max="15000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="45" />
+		<element earthPercent="45" />
+		<element icePercent="45" />
+		<element physicalPercent="45" />
+		<element energyPercent="45" />
+		<element deathPercent="45" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<loot>
+		<item id="2160" countmax="100" chance="100000"/><!-- crystal coin-->
+		<item id="2157" countmax="5" chance="100000"/><!-- GN -->
+        <item id="40407" countmax="10" chance="100000"/><!-- star coins -->
+        <item id="25376" countmax="8" chance="6000"/><!-- dungeon token -->
+        <item id="41048"  countmax="5" chance="7000"/><!-- upgrade stone -->
+        <item id="25380"  countmax="5" chance="4000"/><!-- talent token -->
+        <item id="42422"  countmax="1" chance="2000"/><!-- dungeon exp potion -->
+		<item id="36407;32014" chance="2000" warn="2"/><!--(wing + mount)-->
+	</loot>
+</monster>

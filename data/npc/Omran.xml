@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Sameh" script="daily_tasks.lua" walkinterval="2000" walkradius="1" floorchange="0">
+	<health max="150" now="150"/>
+	<look type="132" head="133" body="133" legs="133" feet="133" addons="3" mount="0"/>
+	<parameters>
+    	<parameter key="message_greet" value="Hello |PLAYERNAME|. I can give you a random daily task, just say {tasks}." />
+	</parameters>	
+</npc>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="penguin summoner" nameDescription="a penguin summoner" race="blood" experience="200000000" speed="0" manacost="0" skull="3">
+  <health now="7500000" max="7500000"/>
+  <look type="309" corpse="0"/>
+  <targetchange interval="2000" chance="50"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="0"/>
+    <flag staticattack="90"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <script>
+	<event name="pinguin_death"/>
+  <event name="RewardChestDeath"/>
+	</script>
+    <attacks>
+    <attack name="pinguin_attack" interval="100" chance="100"/>
+    </attacks>
+	<defenses armor="35" defense="40">
+		<defense name="pinguin_effects" interval="100" chance="100"/>
+		<defense name="healing" interval="1000" chance="25" min="5000" max="15000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+  <elements>
+        <element deathPercent="90"/>
+        <element physicalPercent="90"/>
+        <element energyPercent="90"/>
+        <element earthPercent="90"/>
+        <element holyPercent="90"/>
+        <element firePercent="90"/>
+        <element icePercent="90"/>
+    </elements>
+  <immunities>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="25">
+	<voice sentence="Credits to Multiplat."/>
+    <voice sentence="The Penguin Runner Shall Be Summoned!"/>
+    <voice sentence="I will cast my magic, I will summon the Penguin Runner!"/>
+	<voice sentence="The Penguin Runner will be here soon!"/>
+  </voices>
+</monster>

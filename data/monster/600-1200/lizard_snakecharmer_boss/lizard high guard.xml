@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Lizard High Guard" nameDescription="a lizard high guard" race="blood" experience="700000" evented = "25" skulled="2" looting="1" speed="450">
+    <health now="5000000" max="5000000"/>
+    <look type="337" corpse="41162"/>
+    <targetchange interval="5000" chance="25"/>
+    <strategy attack="100" defense="0"/>
+    <flags>
+        <flag summonable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="0" />
+        <flag convinceable="0" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="1" />
+        <flag targetdistance="1" />
+        <flag staticattack="80" />
+        <flag runonhealth="0" />
+    </flags>
+    <script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="spawn_for_time"/>
+    </script>
+    <attacks>
+        <attack name="melee" interval="1000" min="-7900" max="-9500"/>
+        <attack name="ice" interval="2000" chance="30" radius="3" target="0" min="-8500" max="-16000">
+            <attribute key="areaEffect" value="blackspark"/>
+        </attack>
+        <attack name="lifedrain" interval="2000" chance="45" range="5" min="-9000" max="-15000">
+            <attribute key="shootEffect" value="whirlwindaxe"/>
+        </attack>
+        <attack name="earth" interval="2000" chance="65" range="7" min="-7500" max="-15350">
+            <attribute key="shootEffect" value="smallearth" />
+            <attribute key="areaEffect" value="smallplants" />
+        </attack>
+        <attack name="lizard_boss_stun" interval="10000" chance="50"/>
+        <attack name="bleedcondition" interval="15000" chance="20" length="8" spread="3" min="-800" max="-2000">
+            <attribute key="shootEffect" value="whirlwindaxe"/>
+        </attack>
+    </attacks>
+    <defenses armor="85" defense="85">
+    	<defense name="healing" interval="2500" chance="20" min="10000" max="25000">
+    		<attribute key="areaEffect" value="blueshimmer"/>
+    	</defense>
+    </defenses>
+    <voices interval="5000" chance="9">
+        <voice sentence="Hizzzzzzz!"/>
+        <voice sentence="To armzzzz!"/>
+        <voice sentence="Engage zze aggrezzor!"/>
+    </voices>
+</monster>

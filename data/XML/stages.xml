@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<stages>
+	<world id="0" multiplier="1">
+		<stage minlevel="1" maxlevel="100" multiplier="40"></stage>
+		<stage minlevel="101" maxlevel="200" multiplier="15"></stage>
+		<stage minlevel="201" maxlevel="300" multiplier="8"></stage>				
+		<stage minlevel="301" maxlevel="400" multiplier="6"></stage>	
+		<stage minlevel="401" maxlevel="500" multiplier="4"></stage>
+		<stage minlevel="501" maxlevel="600" multiplier="3"></stage>		
+		<stage minlevel="601" maxlevel="700" multiplier="2"></stage>	
+		<stage minlevel="701" maxlevel="900" multiplier="1"></stage>
+		<stage minlevel="901" maxlevel="1000" multiplier="0.5"></stage>
+		<stage minlevel="1001" maxlevel="1500" multiplier="0.30"></stage>
+		<stage minlevel="1501" maxlevel="2000" multiplier="0.25"></stage>
+		<stage minlevel="2001" maxlevel="2500" multiplier="0.15"></stage>
+		<stage minlevel="2501" maxlevel="3000" multiplier="0.075"></stage>
+		<stage minlevel="3001" maxlevel="4000" multiplier="0.05"></stage>
+		<stage minlevel="4001" maxlevel="4750" multiplier="0.0325"></stage>
+		<stage minlevel="4751" maxlevel="5100" multiplier="0.015"></stage>
+		<stage minlevel="5101" multiplier="0.005"/>
+	</world>
+</stages>
+

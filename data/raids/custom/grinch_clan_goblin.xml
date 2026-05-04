@@ -1,0 +1,8 @@
+<raid>
+	<announce delay="0" type="Event" message="Goblins are going to invade the town!"/>
+	<announce delay="50000" type="Event" message="Defend your town against goblins using strange mallet and get great rewards!"/>
+	<announce delay="70000" type="Event" message="Goblins everywhere in the town!"/>
+	<areaspawn delay="70000" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7">
+		<monster name="Grinch Clan Goblin" amount="100"/>
+	</areaspawn>
+</raid>

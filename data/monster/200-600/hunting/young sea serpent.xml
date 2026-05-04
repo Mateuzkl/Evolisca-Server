@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Young Sea Serpent" nameDescription="a young sea serpent" race="blood" experience="11750" speed="350" evented = "2" skulled="1" looting="1" manacost="390">
+	<health now="12000" max="12000"/>
+	<level min="180" max="230"/>
+	<look type="317" head="0" body="0" legs="0" feet="0" corpse="41162"/>
+	<targetchange interval="2000" chance="50"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag staticattack="85"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="0"/>
+		<flag runonhealth="300"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-700" max="-900"/>
+		<attack name="earth" interval="1000" chance="5" length="9" spread="3" min="-50" max="-450">
+			<attribute key="areaEffect" value="bigplants"/>
+		</attack>
+		<attack name="ice" interval="1000" chance="7" length="9" spread="3" min="-100" max="-500">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack>
+		<attack name="drowncondition" interval="1000" chance="8" radius="4" target="1" max="-100">
+			<attribute key="areaEffect" value="bluebubble"/>
+		</attack>
+	</attacks>
+	<defenses armor="20" defense="20">
+		<defense name="healing" interval="1000" chance="25" min="220" max="400">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity ice="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+		<immunity drown="1"/>
+	</immunities>
+	<voices interval="3000" chance="20">
+		<voice sentence="CHHHRRRR"/>
+		<voice sentence="HISSSS"/>
+	</voices>
+	<elements>
+		<element firePercent="30"/>
+		<element energyPercent="-10"/>
+		<element physicalPercent="-15"/>
+		<element deathPercent="-10"/>
+	</elements>
+		<loot>
+		<item id="2148" countmax="90" chance="31000"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="31000"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="31000"/><!-- gold coin -->
+		<item id="2672" countmax="3" chance="35000"/><!-- dragon ham -->
+		<item id="2195" chance="800"/><!-- bots of haste -->
+		<item id="7903" chance="400"/><!-- terra hood -->
+		<item id="7886" chance="200"/><!-- terra boots -->
+		<item id="2536" chance="200"/><!-- medusa shield -->
+		<item id="7885" chance="100"/><!-- terra legs -->
+		<item id="7884" chance="20"/><!-- terra armor -->
+	</loot>
+</monster>

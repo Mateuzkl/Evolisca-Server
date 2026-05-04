@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Xhioylong" walkinterval="5000" floorchange="0" walkable="0">
+    <health now="100" max="100"/>
+    <look type="1161" head="19" body="38" legs="76" feet="0" addons="3"/>
+ 
+    <interaction talkradius="4" idletime="30">
+    
+    <interact keywords="hi" focus="1">
+    <keywords>hello</keywords>
+    <response>
+        <action name="script">
+            <![CDATA[
+            local state = getCreatureStorage(cid, PlayerStorageKeys.xhioylong_mission)
+            if(state <= 0) then 
+                selfSay("Hello Great Warrior! Are you willing to fulfill my missions to access the Underground unholy ruins? ({yes}/{no})", cid)
+                _state.topic = 1
+            elseif(state == 1 or state == 2) then
+                selfSay("Have you completed killing 5000 Shenlong? ({yes}/{no})", cid)
+                _state.topic = 2
+            elseif(state == 3) then
+                selfSay("Do you have moonstones, star coins and gold nuggets? ({yes})", cid)
+                _state.topic = 3    
+            elseif(state == 4) then
+                selfSay("Do you have the Thorn set with 800 star coins and 1200 gold nuggets? ({yes})", cid)
+                _state.topic = 4
+            elseif(state == 5) then
+                selfSay("You are interested? ({yes})", cid)         
+                _state.topic = 5
+            elseif(state == 6) then
+                selfSay("Have you completed killing 10 Demon Visco? ({yes}/{no})", cid)
+                _state.topic = 6
+            elseif(state == 7) then
+                selfSay("Now it's time for an extremely challenging mission. Are you ready to begin? ({yes}/{no})", cid)
+                _state.topic = 7
+            elseif(state == 8) then
+                selfSay("Have you completed killing 10 Meghanada? ({yes}/{no})", cid)
+                _state.topic = 8
+            elseif(state == 9) then
+                selfSay("Now it's time for the final mission. Are you ready? ({yes}/{no})", cid)
+                _state.topic = 9
+            elseif(state == 10) then
+                selfSay("Have you gathered all the items I asked for? ({yes}/{no})", cid)
+                _state.topic = 10
+            else
+                selfSay("Got nothing to say.", cid)
+                _state.isidle = true
+            end
+            ]]> 
+        </action>
+    </response>
+    </interact>
+    
+    <interact keywords="yes" topic="1">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            selfSay("Nice to hear that now kill 5000 Shenlong, I will reward you for your effort.", cid)
+            doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 1)   
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+    
+    <interact keywords="yes" topic="2">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            if(getCreatureStorage(cid, PlayerStorageKeys.xhioylong_mission) >= 2) then
+                doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 3)
+                addAttributePoint(cid)
+                doGratz(cid)
+                selfSay("Congratulations! a talent point.", cid)
+            else
+                selfSay("You need to kill 5000 Shenlong.", cid)
+            end
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+    
+    <interact keywords="yes" topic="3">
+    <response>
+        <action name="script">
+        <![CDATA[  
+            doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 4)
+            selfSay("you need to bring me 20x moonstones, 800 star coins and 1200 gold nuggets.", cid)
+            _state.isidle = true
+        ]]> 
+        </action>
+    </response>
+    </interact>
+    
+
+    <interact keywords="yes" topic="4">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            if(getPlayerItemCount(cid, 37606) >= 20 and getPlayerItemCount(cid, 2157) >= 1200 and getPlayerItemCount(cid, 40407) >= 800) then
+                doPlayerRemoveItem(cid, 37606, 20)
+                doPlayerRemoveItem(cid, 2157, 1200)
+                doPlayerRemoveItem(cid, 40407, 800)
+                doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 5)           
+                addAttributePoint(cid)
+                selfSay("Congratulations! You got talent point.", cid)
+                doGratz(cid)
+                _state.isidle = true 
+            else
+                selfSay("you need to bring me 20x moonstones, 800 star coins and 1200 gold nuggets.", cid)
+            end
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+    
+
+    
+    <interact keywords="yes" topic="5">
+    <response>
+        <action name="script">
+        <![CDATA[  
+            selfSay("Excellent! Now, you need to help me by killing 10 Demon Visco.", cid)
+            doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 6)
+            _state.isidle = true
+        ]]> 
+        </action>
+    </response>
+    </interact>
+
+    <interact keywords="yes" topic="6">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            if(getCreatureStorage(cid, PlayerStorageKeys.demon_visco_xhioylong_npc_count) >= 10) then
+                doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 7)           
+                addAttributePoint(cid)
+                selfSay("Congratulations! You got talent point.", cid)
+                doGratz(cid)
+                _state.isidle = true 
+            else
+                selfSay("you need to help me by killing 10 Demon Visco.", cid)
+            end
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+
+     <interact keywords="yes" topic="7">
+    <response>
+        <action name="script">
+        <![CDATA[  
+            selfSay("Excellent! Now, you need to help me by killing 10 Meghanada.", cid)
+            doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 8)
+            _state.isidle = true
+        ]]> 
+        </action>
+    </response>
+    </interact>
+
+    <interact keywords="yes" topic="8">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            if(getCreatureStorage(cid, PlayerStorageKeys.xhioylong_meghanada_count) >= 10) then
+                doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 9)           
+                addAttributePoint(cid)
+                selfSay("Congratulations! You got talent point.", cid)
+                doGratz(cid)
+                _state.isidle = true 
+            else
+                selfSay("you need to help me by killing 10 Meghanada.", cid)
+            end
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+
+    <interact keywords="yes" topic="9">
+    <response>
+        <action name="script">
+        <![CDATA[  
+            selfSay("Excellent!bring me 10x outfit dolls, 10x wings dolls, 10x mount dolls.", cid)
+            doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 10)
+            _state.isidle = true
+        ]]> 
+        </action>
+    </response>
+    </interact>
+
+    <interact keywords="yes" topic="10">
+    <response>
+        <action name="script">
+        <![CDATA[ 
+            if(getPlayerItemCount(cid, 41060) >= 10 and getPlayerItemCount(cid, 42139) >= 10 and getPlayerItemCount(cid, 41298) >= 10) then
+                doPlayerRemoveItem(cid, 41060, 10)
+                doPlayerRemoveItem(cid, 42139, 10)
+                doPlayerRemoveItem(cid, 41298, 10)
+                doCreatureSetStorage(cid, PlayerStorageKeys.xhioylong_mission, 11)           
+                addAttributePoint(cid)
+                addAttributePoint(cid)
+                addAttributePoint(cid)
+                selfSay("Congratulations! You got 3 talent point and you have now gained access to the underground unholy ruins.", cid)
+                doGratz(cid)
+                _state.isidle = true 
+            else
+                selfSay("you need to bring me bring me 10x outfit dolls, 10x wings dolls, 10x mount dolls.", cid)
+            end
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact>
+
+
+    
+    <interact keywords="no">
+    <response>
+        <action name="script">
+        <![CDATA[     
+            selfSay("I knew you didn't have the balls.", cid)
+            _state.isidle = true 
+        ]]> 
+        </action>
+    </response>
+    </interact> 
+
+    <interact keywords="bye" focus="0">
+    <response>
+    <action name="script">
+        <![CDATA[
+        selfSay("Bye.", cid)
+        _state.isidle = true 
+        ]]> 
+    </action>
+    </response>
+    </interact>
+    
+    </interaction>
+</npc>

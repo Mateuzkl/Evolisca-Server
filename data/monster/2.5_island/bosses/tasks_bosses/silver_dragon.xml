@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Silver Dragon" nameDescription="a silver dragon" race="fire" experience="1500000" evented = "25" damagereduction="20" dungeon="1" skulled="1" looting="1" speed="980">
+	<health now="12000000" max="12000000" />
+	<look type="2358" corpse="41162" />
+	<level min="3000" max="3000"/>
+	<targetchange interval="4000" chance="0" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	 <script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-15000" max="-18000"/>
+		<attack name="fear" interval="4000" chance="15" radius="4" target="0" success="35" duration="5000">
+			<attribute key="areaEffect" value="rednote"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="30" range="7" radius="4" target="1" min="-18000" max="-22000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" length="8" spread="3" min="-15000" max="-19000">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="25" range="7" target="1" radius="4" min="-15000" max="-22000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="60">
+		<defense name="healing" interval="1000" chance="15" min="50000" max="90000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="10"/>
+		<element icePercent="10"/>
+		<element firePercent="10"/>
+		<element physicalPercent="10"/>
+		<element holyPercent="10"/>
+		<element deathPercent="10"/>
+		<element earthPercent="10"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+      <item id="2157" countmax="5" chance="85000"/><!-- crystal coins -->
+      <item id="2160" countmax="90" chance="99000"/><!-- meat -->
+      <item id="7385" countmax="1" chance="2000"/><!-- crimson sword -->
+      <item id="8888;2500;2472;8885;8884" chance="30000" /><!-- armors -->
+		<item id="3983;2495;2469;7894" chance="22000" /><!-- legs -->
+		<item id="5462;2644;11118;11240" chance="12000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="2537;2514;2499" chance="10000" /><!-- shields amd helmet -->
+		<item id="40407" countmax="5" chance="15000"/><!-- star coins -->
+		<item id="41592;41108;40905" countmax="1" chance="1500"/><!-- soulset token evolisca coin  copper tokens-->
+		<item id="41490;41489;41488" countmax="1" chance="2500"/><!-- life serums -->
+		<item id="25380" countmax="2" chance="100000"/><!-- talent token -->
+ <item id="12647;40860;40951;24684;41022;40851;13529;41241;41197;40852;41046;41048;28663;27730;30692;30691;25926;25934;25942" countmax="1" chance="100000" /><!-- dolls and new items -->  
+    </loot>
+</monster>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Actors Power" nameDescription="the actors power" race="undead" experience="25000000" skulled="2" looting="1" speed="450">
+	<health now="3500000" max="3500000"/>
+	<look type="1752" head="0" body="0" legs="0" feet="0" corpse="41162"/>
+	<targetchange interval="2000" chance="50"/>
+	<strategy attack="85" defense="15"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="800"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1500" min="-5000" max="-9000"/>
+		<attack name="physical" interval="1500" chance="25" range="7" min="-7500" max="-11000">
+			<attribute key="shootEffect" value="onyxarrow"/>
+		</attack>
+		<attack name="fire" interval="1500" chance="30" range="7" radius="2" target="1" min="-6000" max="-10000">
+			<attribute key="shootEffect" value="holy"/>
+			<attribute key="areaEffect" value="holyarea"/>
+		</attack>
+		<attack name="lifedrain" interval="1500" chance="15" length="5" spread="0" min="-2000" max="-4000">
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+		<attack name="physical" interval="1500" chance="45" range="7" min="-6500" max="-13000">
+			<attribute key="shootEffect" value="spear"/>
+		</attack>
+		<attack name="holy" interval="1500" chance="35" radius="3" target="0" min="-5500" max="-15000">
+			<attribute key="areaEffect" value="holydamage"/>
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65"/>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="6000" chance="10">
+  		 <voice sentence="Its not your time yet!"/>
+   		 <voice sentence="Go back, Intruder!"/>
+	</voices>
+</monster>

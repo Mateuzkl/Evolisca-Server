@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Omrafir" nameDescription="the omrafir" race="fire" experience="100000000" speed="600" manacost="0" damagereduction="10" damagepenetration="15" evented = "25" skulled="2" looting="1">
+	<health now="99000000" max="99000000"/>
+	<look type="12" head="78" body="3" legs="79" feet="79" addons="0" corpse="41162"/>
+	<targetchange interval="4000" chance="10"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag staticattack="90"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+		<flag lootmessage="1"/>
+	</flags>
+	<script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="physical" interval="1000" min="-16000" max="-23000"/>
+		<attack name="omrafir wave" interval="2000" chance="25" min="-18000" max="-28000"/>
+		<attack name="omrafir beam" interval="2000" chance="25" min="-20000" max="-32000"/>
+		<attack name="fire" interval="2000" chance="15" length="10" spread="0" min="-18000" max="-30000">
+			<attribute key="areaEffect" value="fireattack"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" radius="3" target="0" min="-18000" max="-28000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="19" radius="4" target="0" min="-18000" max="-28000">
+			<attribute key="areaEffect" value="explosion"/>
+		</attack>
+		<attack name="fire" interval="1000" chance="50" radius="1" target="1" min="-20000" max="-28000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="fire"/>
+		</attack>
+		<attack name="firefield" interval="2000" chance="50" radius="3" target="1">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="fireattack"/>
+		</attack>
+		<attack name="boss stun" interval="1000" chance="10"/>
+	</attacks>
+	<defenses armor="65" defense="77">
+		<defense name="healing" interval="2000" chance="10" min="35000" max="55000">
+			<attribute key="areaEffect" value="redspark"/>
+		</defense>
+		<defense name="omrafir summon" interval="2000" chance="60"/>
+		<defense name="omrafir healing" interval="2000" chance="35"/>
+	</defenses>
+	<elements>
+		<element earthPercent="2"/>
+		<element deathPercent="2"/>
+		<element icePercent="2"/>
+		<element energyPercent="2"/>
+		<element holyPercent="2"/>
+		<element physicalPercent="2"/>
+		<element firePercent="35"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="2000" chance="5">
+		<voice sentence="FIRST I'LL OBLITERATE YOU THEN I BURN THIS PRISON DOWN!!"/>
+		<voice sentence="I'M TOO HOT FOR YOU TO HANDLE!" yell="1"/>
+		<voice sentence="FREEDOM FOR PRINCESS" yell="1"/>
+		<voice sentence="THE POWER OF HIS INTERNAL FIRE RENEWS OMRAFIR!" yell="1"/>
+		<voice sentence="I WILL RULE WHEN THE NEW ORDER IS ESTABLISHED!" yell="1"/>
+	</voices>
+	<loot>
+		<item id="37434" countmax="1" chance="25000" />
+	</loot>
+</monster>

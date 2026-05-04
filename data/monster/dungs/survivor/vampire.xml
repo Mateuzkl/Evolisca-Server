@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Vampire" nameDescription="a vampire" race="blood" experience="150000" speed="450" skulled="1" dungeon="1" looting="1" manacost="0">
+	<health now="45000" max="45000"/>
+	<look type="68"/>
+	<level min="600" max="600"/>
+<targetchange interval="4000" chance="10" />
+<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="dungeaon_mobs"/>
+        <event name="orb_bonus"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-750" max="-1300" />
+		<attack name="lifedrain" interval="2000" chance="20" target="1" range="1" min="-800" max="-1600">
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" range="1" target="1" speedchange="-400" duration="60000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="45">
+		<defense name="speed" interval="2000" chance="15" speedchange="300" duration="3000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="healing" interval="2000" chance="15" min="300" max="600" />
+	</defenses>
+	<voices interval="5000" chance="100">
+		<voice sentence="BLOOD!" yell="1"/>
+		<voice sentence="Let me kiss your neck."/>
+		<voice sentence="I smell warm blood."/>
+		<voice sentence="I call you, my bats! Come!"/>
+	</voices>
+</monster>

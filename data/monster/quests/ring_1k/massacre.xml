@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Massacre" nameDescription="the massacre" race="blood" experience="20000000" evented = "25" skulled="2" looting="1" speed="700">
+	<health now="30000000" max="30000000"/>
+	<look type="244" corpse="41162"/>
+	<targetchange interval="20000" chance="80"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="85"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="boss_1k_ring"/>
+         <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="physical" interval="2000" min="-22000" max="-30000"/>
+		<attack name="death" interval="1000" chance="35" length="10" spread="0" min="-15500" max="-30000">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="death" interval="1000" chance="40" radius="5" target="0" min="-17000" max="-25600">
+			<attribute key="areaEffect" value="mortarea"/>
+			<attribute key="shootEffect" value="death"/>
+		</attack>
+		<attack name="earth" interval="2000" chance="40" length="8" spread="0" min="-12000" max="-25850">
+			<attribute key="areaEffect" value="smallplants"/>
+		</attack>
+		<attack name="ice" interval="1000" chance="35" target="0" radius="6" min="12000" max="-25430">
+			<attribute key="areaEffect" value="icetornado"/>
+		</attack>
+		<attack name="drunk" interval="2000" chance="35" radius="6" target="0">
+			<attribute key="areaEffect" value="purplenote"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="40" radius="4" target="0" min="-19500" max="-25500">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65">
+		<defense name="healing" interval="5000" chance="35" min="10000" max="20000">
+			<attribute key="areaEffect" value="greenshimmer"/>
+		</defense>		
+	</defenses>
+  	<immunities>
+    	<immunity lifedrain="1"/>
+    	<immunity paralyze="1"/>
+    	<immunity outfit="1"/>
+    	<immunity drunk="1"/>
+    	<immunity invisible="1"/>
+  	</immunities>	   
+</monster>

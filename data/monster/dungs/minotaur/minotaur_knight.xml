@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Minotaur Crusader" nameDescription="an minotaur crusader" race="blood" experience="2500000" dungeon="1" skulled="1" looting="1" speed="650"><!--dungeon, promoted-->
+	<health now="3500000" max="3500000"/>
+	<look type="1734" head="133" body="133" legs="133" feet="133" corpse="0" />
+	<level min="4000" max="4000"/>
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-3000" max="-5500"/>
+		<attack name="physical" interval="2000" chance="45" radius="2" target="1" min="-3000" max="-5500">
+            <attribute key="shootEffect" value="largerock" />
+            <attribute key="areaEffect" value="stones" />
+        </attack>
+		<attack name="Advanced Power Throw" interval="2000" chance="40" min="-3000" max="-5500"/>
+	</attacks>
+	<defenses armor="33" defense="33">
+		<defense name="healing" interval="3000" chance="20" min="45" max="60">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="invisible" interval="2000" chance="10" duration="3000">
+			<attribute key="areaEffect" value="yellowbubble" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="60" />
+		<element earthPercent="60" />
+		<element icePercent="60" />
+		<element energyPercent="60" />
+		<element deathPercent="60" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kirll Karrrl!"/>
+		<voice sentence="Kaplar!"/>
+	</voices>
+	<loot>
+
+	</loot>
+</monster>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Eldritchbane" nameDescription="eldritchbane" race="undead" experience="20000000" evented = "25" skulled="2" looting="1" speed="700">
+	<health now="10000000" max="10000000" />
+	<look type="2085" corpse="41162" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="spawn_for_time"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-11000" max="-16000" poison="65" />
+		<attack name="lifedrain" interval="2000" chance="25" range="1" min="-13000" max="-18000" />
+		<attack name="energy" interval="2000" chance="40" range="7" min="-12000" max="-20000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="physical" interval="2000" chance="30" range="7" min="-15000" max="-20000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="speed" interval="2000" chance="12" radius="6" target="0" speedchange="-650" duration="60000">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="drunk" interval="2000" chance="8" range="7">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65">
+		<defense name="healing" interval="2000" chance="20" min="5000" max="8000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="It's a kind of magic." />
+		<voice sentence="Abrah Kadabrah!" />
+		<voice sentence="Nothing hidden in my wrappings." />
+		<voice sentence="It's not a trick, it's Rahemos." />
+		<voice sentence="Meet my friend from hell." />
+		<voice sentence="I will make you believe in magic." />
+	</voices>
+		<loot>
+		<item id="34821" countmax="1" chance="8000"/><!-- crunor's heart -->
+	</loot>
+</monster>

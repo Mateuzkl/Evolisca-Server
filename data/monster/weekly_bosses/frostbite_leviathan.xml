@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Frostbite Leviathan" nameDescription="the Frostbite Leviathan" race="venom" experience="900000000" speed="800" manacost="0" damagereduction="40" damagepenetration="30" evented = "25" looting="1">
+    <health now="900000000" max="900000000"/>
+    <look type="1741" corpse="41162"/>
+    <targetchange interval="20000" chance="30"/>
+    <strategy attack="100" defense="0"/>
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="1"/>
+        <flag targetdistance="1"/>
+        <flag staticattack="85"/>
+        <flag runonhealth="0"/>
+    </flags>
+    <script>
+        <event name="RewardChestDeath"/>
+        <event name="spawn_for_time"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+    <attacks>    
+        <attack name="melee" interval="2000" min="-85000" max="-96000"/>
+        <attack name="death" interval="1000" chance="35" radius="9" target="0" min="-85000" max="-115000">
+            <attribute key="areaEffect" value="mortarea"/>
+        </attack>
+        <attack name="ranged_stun_stone" interval="2000" chance="40" range="5"/>
+        <attack name="death" interval="1000" chance="35" radius="5" target="0" min="-85000" max="-115000">
+            <attribute key="areaEffect" value="mortarea"/>
+            <attribute key="shootEffect" value="death"/>
+        </attack>   
+        <attack name="drunk" interval="2000" chance="10" length="3" spread="2" duration="5000">
+            <attribute key="areaEffect" value="rednote" />
+        </attack> 
+        <attack name="fire" interval="2000" chance="50" length="8" spread="3" min="-85000" max="-115000">
+            <attribute key="shootEffect" value="fire"/>
+            <attribute key="areaEffect" value="firearea"/>
+        </attack>
+        <attack name="fire" interval="2000" chance="30" range="7" radius="7" target="1" min="-88000" max="-115000">
+            <attribute key="shootEffect" value="fire"/>
+            <attribute key="areaEffect" value="firearea"/>
+        </attack>
+        <attack name="manadrain" interval="1000" chance="25" radius="4" target="0" min="-83000" max="-150000">
+            <attribute key="areaEffect" value="energyarea"/>
+        </attack>
+        <attack name="poisoncondition" interval="2000" chance="35" length="0" spread="0" min="-5280" max="-6850">
+            <attribute key="areaEffect" value="greenspark"/>
+        </attack>
+        <attack name="lifedrain" interval="1000" chance="30" radius="14" target="0" min="-85000" max="-115000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </attack>
+        <attack name="frostbite leviathan death" interval="2000" chance="20"/>
+        <attack name="gaz'haragoth iceball" interval="2000" chance="24" min="-85000" max="-118000"/>
+        <attack name="frostbite_leviathan_tp" interval="5000" chance="25"/>
+    </attacks>
+    <defenses armor="200" defense="200">
+        <defense name="healing" interval="5000" chance="35" min="400000" max="600000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </defense>
+        <defense name="speed" interval="1000" chance="8" speedchange="1901" duration="5000">
+            <attribute key="areaEffect" value="redshimmer"/>
+        </defense>
+    
+    </defenses>
+
+    <elements>
+        <element earthPercent="85"/>
+        <element icePercent="85"/>
+        <element firePercent="85"/>
+        <element energyPercent="85"/>
+        <element physicalPercent="85"/>
+        <element deathPercent="85"/>
+        <element holyPercent="85"/>
+    </elements>
+
+    <immunities>
+        <immunity lifedrain="1"/>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+    </immunities>    
+    <loot>
+    </loot>
+</monster>

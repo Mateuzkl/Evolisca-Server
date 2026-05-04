@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Sabry" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="143" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.hunter_outfit_npc_missions)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("You are saying that you would like to prove that you deserve to wear such a hooded cloak. ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't killed 600 Wailing Widow.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.hunter_outfit_npc_missions, 5)
+				addAttributePoint(cid)
+				doPlayerAddExp(cid, 3000000)
+				doPlayerAddOutfitId(cid, 2, 1)
+				selfSay("Congratulations! You've earned 3,000,000 experience points, talent point and unlocked first hunter addon.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay(" I will grant you the right to wear the sniper gloves accessory. How about it? ({yes})", cid)	
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("You found sniper gloves?? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 100x green pieces of cloth (dropped by Bog Raider), and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.hunter_outfit_npc_missions, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 5910) >= 100) then
+				doPlayerRemoveItem(cid, 5910, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.hunter_outfit_npc_missions, 2)
+				doCreatureSetStorage(cid, PlayerStorageKeys.hunter_outfit_unlock, 1)
+				addAttributePoint(cid)
+				doPlayerAddExp(cid, 200000)
+				selfSay("Congratulations! You've earned 200,000 experience points, a talent point and unlocked Hunter outfit.", cid)
+				doGratz(cid)
+			else
+				selfSay("You need to bring me 100x green pieces of cloth (dropped by Bog Raider).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.hunter_outfit_npc_missions, 3)
+			selfSay("Kill 600 of Wailing Widows, be careful on yourself.", cid)
+			registerCreatureEvent(cid, "wailing_widow")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+	<keywords>next</keywords>
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 1x Sniper Gloves (dropped by The Old Widow).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.hunter_outfit_npc_missions, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 5875) >= 1) then
+				doPlayerRemoveItem(cid, 5875, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.hunter_outfit_npc_missions, 7)			
+				addAttributePoint(cid)
+				doPlayerAddExp(cid, 250000)
+				doPlayerAddOutfitId(cid, 2, 2)
+				selfSay("Congratulations! You've earned 900,000 experience points, a talent point and You have unlocked second hunter addon.", cid)
+				doGratz(cid)
+				doPlayerAddExp(cid, 900000)
+				_state.isidle = true 
+			else
+				selfSay("bring me 1x Sniper Gloves (dropped by The Old Widow).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the items.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

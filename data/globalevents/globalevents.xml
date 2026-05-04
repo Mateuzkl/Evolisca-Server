@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<globalevents>
+	<!-- Server Events -->
+	<globalevent name="run_daily" interval="60000" event="script" value="daily_boss_spawn.lua"/>
+	<globalevent name="bosses_event_1" time="22:00:00" event="script" value="specialbossevent.lua"/>
+	<globalevent name="penguins_event_1" time="21:00:00" event="script" value="penguins_event.lua"/>
+	<globalevent name="penguins_event_2" time="02:00:00" event="script" value="penguins_event.lua"/>
+	<globalevent name="lms_event_1" time="14:00:00" event="script" value="lms_events.lua"/>
+	<globalevent name="lms_event_2" time="01:00:00" event="script" value="lms_events.lua"/>
+	<globalevent name="Big_Foot_1" time="16:00:00" event="script" value="big_foot_event.lua"/>
+	<globalevent name="Big_Foot_2" time="03:00:00" event="script" value="big_foot_event.lua"/>
+	<globalevent name="EVENT1" time="18:00:00" event="script" value="bomberman.lua"/>
+	<globalevent name="EVENT2" time="06:00:00" event="script" value="bomberman.lua"/>
+	<globalevent name="auto_announcements" interval="1000000" event="script" value="auto_announcements.lua"/>
+	<globalevent name="newBosses" interval="40000" event="script" value="bossesSummon.lua"/>
+	<globalevent name="oldBosses" interval="5000" event="script" value="bossesSummonNormal.lua"/>
+	<globalevent name="save" interval="7220000" event="script" value="save.lua"/>
+	<!--<globalevent name="clean" interval="7200000" event="script" value="clean.lua"/>-->
+	<globalevent name="global_server_save" time="08:55" event="script" value="global_server_save.lua"/>	
+	<globalevent name="reset_online_storage" time="23:59:00" event="script" value="reset_online_storage.lua"/>	
+	<globalevent name="init" type="startup" event="script" value="init.lua"/>
+	<globalevent name="globalsave" type="globalsave" event="script" value="init.lua"/>
+	<globalevent name="record" type="record" event="script" value="record.lua"/>
+	<!--<globalevent name="attribute_point_effects" interval="60000" event="script" value="attribute_point_effects.lua"/>-->
+	<globalevent name="teleport_effects" interval="1500" event="script" value="teleport_effects.lua"/>
+
+	<!-- Examples -->
+	<!-- <globalevent name="timer_example" time="21:35:11" event="script" value="my_script.lua"/> -->
+</globalevents>

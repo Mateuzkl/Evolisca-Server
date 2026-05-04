@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Kingly Deer" nameDescription="a Kingly Deer" race="blood" experience="20000000" evented = "25" skulled="2" looting="1" speed="1200">
+	<health now="18000000" max="18000000" />
+	<look type="401" corpse="41162" />
+	<targetchange interval="2000" chance="3"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="1000000"/>
+	</flags>
+	<script>
+		<event name="first_boss_kill_talent"/>
+		<event name="auto_loot"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-11000" max="-16000" poison="65" />
+		<attack name="lifedrain" interval="2000" chance="25" range="1" min="-13000" max="-18000" />
+		<attack name="energy" interval="2000" chance="40" range="7" min="-12000" max="-20000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="physical" interval="2000" chance="30" range="7" min="-15000" max="-20000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="speed" interval="2000" chance="12" radius="6" target="0" speedchange="-650" duration="60000">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="drunk" interval="2000" chance="8" range="7">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65">
+		<defense name="healing" interval="2000" chance="20" min="5000" max="8000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="25"/>
+		<element icePercent="25"/>
+		<element firePercent="25"/>
+		<element physicalPercent="25"/>
+		<element holyPercent="25"/>
+		<element deathPercent="25"/>
+		<element earthPercent="25"/>
+	</elements>
+	<immunities>
+		<immunity invisible="1"/>
+		<immunity paralyze="1"/>
+	</immunities>
+	<loot>
+		<item id="13539" countmax="1" chance="100000"/><!-- gold coin -->
+	</loot>
+</monster>

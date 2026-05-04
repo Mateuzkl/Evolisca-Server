@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Abu Obaida" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="1210" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+
+		<interact keywords="hi" focus="1">
+			<keywords>hello</keywords> 
+			<response>
+				<action name="script">
+					<![CDATA[
+					local state = getCreatureStorage(cid, PlayerStorageKeys.npc_talent_2000)
+					if(state == -1) then --first task
+					selfSay("Welcome to the Kingdom of Tasks. From now on, you must listen to my words and execute all the tasks, Are you ready?! ({yes}/{no})", cid)
+					_state.topic = 1
+					elseif(state == 1 or state == 2) then -- already got first task
+					local killed1 = getCreatureStorage(cid,  PlayerStorageKeys.first_npc_talent_2000_mission_count)
+					if(killed1 >= 30000) then -- dont first task
+					doGratz(cid)
+					addAttributePoint(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 3)
+					selfSay("Congratulations, you have obtained talent point", cid)
+					_state.isidle = true 
+					else --not done
+					selfSay("You need to kill 30000 Mutated Viscos! Come back when you will finish. You have killed "..killed1.." already.", cid)
+					_state.isidle = true 
+					end
+-- ================================================================================================================================================================================
+					elseif(state == 3) then --he rejected next mission lasttime, but now came again prolly for it.
+					selfSay("You're back? In next mission I want you to kill 35000 Acid Hydras. Do you agree? ({yes}/{no})", cid)
+					_state.topic = 2
+					elseif(state == 4 or state == 5) then -- already took second mission, lets check
+					local killed2 = getCreatureStorage(cid,  PlayerStorageKeys.second_npc_talent_2000_mission_count)
+					if(killed2 >= 30000) then -- done second task
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 6)
+					doGratz(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained talent point", cid)
+					_state.isidle = true 
+					else --not done
+					selfSay("You need to kill 35000 Acid Hydras! Come back when you will finish. You have killed "..killed2.." already.", cid)
+					_state.isidle = true 
+					end
+-- ================================================================================================================================================================================			
+					elseif(state == 6) then	
+					selfSay("Thank you for reaching this stage. Are you ready for the next task? ({yes}/{no})", cid)
+					_state.topic = 3						
+					elseif(state == 7 or state == 8) then --finished(?) last mission
+					local killed3 = getCreatureStorage(cid,  PlayerStorageKeys.third_npc_talent_2000_mission_count)
+					if(killed3 >= 35000) then -- done second task
+					addAttributePoint(cid)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 9)
+					selfSay("Congratulations, you have obtained talent point", cid)
+					_state.isidle = true 
+					else --not done
+					selfSay("You need to kill 35000 Lost Souls! Come back when you will finish. You have killed "..killed3.." already.", cid)
+					_state.isidle = true 
+					end
+-- ================================================================================================================================================================================
+					elseif(state == 9) then
+					selfSay("I appreciate your efforts, but I need some things from you. Are you ready? ({yes}/{no})", cid)
+					_state.topic = 4
+					elseif(state == 10) then
+					selfSay("Did you find anything? ({yes}/{no})", cid)
+					_state.topic = 5
+-- ================================================================================================================================================================================
+					elseif(state == 11) then
+					selfSay("have you heard about Jungle Warrior boss? ({yes}/{no})", cid)
+					_state.topic = 6
+					elseif(state == 12) then
+					selfSay("Did you Killed all Primeval Chieftain? ({yes}/{no})", cid)
+					_state.topic = 7
+-- ================================================================================================================================================================================
+					elseif(state == 13) then
+					selfSay("WoW i know Jungle Warrior boss was hard mission. Are you ready for next mission? ({yes}/{no})", cid)
+					_state.topic = 8
+					elseif(state == 14) then
+					selfSay("Did you find anything? ({yes}/{no})", cid)
+					_state.topic = 9
+-- ================================================================================================================================================================================
+					elseif(state == 15) then
+					selfSay("You gonna proove this. I will give you a task-list, with names... You should kill those monsters, in special order. But, you shouldn't kill anyone else, except names in list. Are you ready? ({yes}/{no})", cid)
+					_state.topic = 10
+					elseif(state == 16) then
+					selfSay("Do you finshed my mission? ({yes}/{no})", cid)
+					_state.topic = 11
+-- ================================================================================================================================================================================
+					elseif(state == 17) then
+					selfSay("Lets play strength and speed Game. Are you ready? ({yes}/{no})", cid)
+					_state.topic = 12
+					elseif(state == 18) then
+					if getPlayerStorageValue(cid, PlayerStorageKeys.talent_2000_mission_timer) == 0 then
+					selfSay("Your time is over and task reset", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 17)
+					doCreatureSetStorage(cid, PlayerStorageKeys.talent_2000_mission_tuch_statu, 0)
+					_state.isidle = true
+					else
+					selfSay("Do you finshed my mission? ({yes}/{no})", cid)
+					_state.topic = 13
+					end
+-- ================================================================================================================================================================================
+					elseif(state == 19) then
+					selfSay("It's time to showcase strength. Are you ready to demonstrate your power? ({yes}/{no})", cid)
+					_state.topic = 14
+					elseif(state == 20) then
+					selfSay("Do you finshed my mission? ({yes}/{no})", cid)
+					_state.topic = 15
+-- ================================================================================================================================================================================
+                    elseif(state == 21) then
+					selfSay("Boogy is misbehaving and refusing to listen to me. Are you ready to assist in addressing this issue? ({yes}/{no})", cid)
+					_state.topic = 16
+					elseif(state == 22 or state == 23) then
+					selfSay("Do you killed 60000 Boogy? ({yes}/{no})", cid)
+					_state.topic = 17
+-- ================================================================================================================================================================================
+                    elseif(state == 24) then
+					selfSay("Are you ready for a task that is challenging for you but extremely important to me? ({yes}/{no})", cid)
+					_state.topic = 18
+					elseif(state == 25) then
+					selfSay("Do you finshed my task? ({yes}/{no})", cid)
+					_state.topic = 19
+-- ================================================================================================================================================================================
+                    elseif(state == 26) then
+					selfSay("At the moment, I'm in need of some financial assistance and coins. Do you happen to have any available? ({yes}/{no})", cid)
+					_state.topic = 20
+					elseif(state == 27) then
+					selfSay("Do you possess all the necessary requirements? ({yes}/{no})", cid)
+					_state.topic = 21
+-- ================================================================================================================================================================================
+                    elseif(state == 28) then
+					selfSay("Have you heard about Mystiq boss? ({yes}/{no})", cid)
+					_state.topic = 22
+					elseif(state == 29) then
+					selfSay("Do you possess all the necessary requirements? ({yes}/{no})", cid)
+					_state.topic = 23
+-- ================================================================================================================================================================================
+                    elseif(state == 31) then
+					selfSay("My son is very fatigued, and I need a lot of peacock feather fans to help him recover. Could you assist me in obtaining some? ({yes}/{no})", cid)
+					_state.topic = 24
+					elseif(state == 32) then
+					selfSay("Do you have all the necessary peacock feather fans? ({yes}/{no})", cid)
+					_state.topic = 25
+-- ================================================================================================================================================================================
+                    elseif(state == 33) then
+					selfSay("Are you ready for the challenging missions ahead? ({yes}/{no})", cid)
+					_state.topic = 26
+					elseif(state == 34) then
+					selfSay("Do you have all the necessary peacock feather fans? ({yes}/{no})", cid)
+					_state.topic = 27
+-- ================================================================================================================================================================================
+                    elseif(state == 35) then
+					selfSay("It's been a long time since I changed my outfit, and I need a new one. I want to use the same aura, wings, and shader as you. Also, I want to buy a car. Can you help me? ({yes}/{no})", cid)
+					_state.topic = 28
+					elseif(state == 36) then
+					selfSay("Do you have all the items I requested? ({yes}/{no})", cid)
+					_state.topic = 29
+-- ================================================================================================================================================================================
+                    elseif(state == 37) then
+					selfSay("In the last mission, I requested some outfits, mounts, and Shader dolls. Now I need a good set. Do you have the Thorn set? ({yes}/{no})", cid)
+					_state.topic = 30
+					elseif(state == 38) then
+					selfSay("Do you have all moonstones I requested? ({yes}/{no})", cid)
+					_state.topic = 31
+-- ================================================================================================================================================================================
+                    elseif(state == 39) then
+					selfSay("This mission might take some time to complete. Do you agree? ({yes}/{no})", cid)
+					_state.topic = 32
+					elseif(state == 40) then
+					selfSay("Do you have all fig leafs I requested? ({yes}/{no})", cid)
+					_state.topic = 33
+-- ================================================================================================================================================================================
+                    elseif(state == 41) then
+					selfSay("Now we're at the final mission. I know you'll miss me a lot, but that's life. Do you want to start the last mission? ({yes}/{no})", cid)
+					_state.topic = 34
+					elseif(state == 42 or state == 43) then
+					selfSay("Did you kill Crystal Spider boss? ({yes}/{no})", cid)
+					_state.topic = 35
+-- ================================================================================================================================================================================
+					else
+					selfSay("You have completed all my missions, and I've provided you with all the rewards. I don't have anything else to offer you at the moment?", cid)
+					_state.isidle = true
+					end
+					]]>
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="1">
+			<response>
+				<action name="script">
+					<![CDATA[     
+					selfSay("So, you need to kill  30000 Mutated Viscos. Come back when you will finish my task.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 1)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="no">
+			<response>
+				<action name="script">
+					<![CDATA[     
+					selfSay("Farewell then. Come back if you will change your mind!", cid)
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="2">
+			<response>
+				<action name="script">
+					<![CDATA[     
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 4)
+					selfSay("Okay! kill 35000 Acid Hydras. I will be waiting here.", cid)
+					registerCreatureEvent(cid, "hunter_0")
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="3">
+			<response>
+				<action name="script">
+					<![CDATA[     
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 7)
+					selfSay("Okay! kill 35000 Lost Souls. I will be waiting here.", cid)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+		<interact keywords="yes" topic="4">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					selfSay("I am in need of making some repairs in the house, so I would like some financial assistance from you (3000 gold nuggets and 2000 star coins).", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 10)	
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="5">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 2157) >= 3000 and getPlayerItemCount(cid, 40407) >= 2000) then
+					doPlayerRemoveItem(cid, 2157, 3000)
+					doPlayerRemoveItem(cid, 40407, 2000)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 11)			
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 2 talent point.", cid)
+					doGratz(cid)
+					_state.isidle = true 
+					else
+					selfSay("I asked you to help me and give 3000 gold nuggets and 2000 star coins.", cid)
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+		<interact keywords="yes" topic="6">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					selfSay("Nice, Your task kill 15 from Jungle Warrior boss (Primeval Chieftain).", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 12)	
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+		<interact keywords="yes" topic="7">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getCreatureStorage(cid, PlayerStorageKeys.primeval_chieftain_2000_mission) >= 1) then
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 13)			
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained talent point.", cid)
+					doGratz(cid)
+					_state.isidle = true 
+					else
+					local boss_kill_check = getCreatureStorage(cid, PlayerStorageKeys.four_npc_talent_2000_mission_count)
+					selfSay("You need to kill 15 Primeval Chieftain! Come back when you will finish. You have killed "..boss_kill_check.." already.", cid)
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+		<interact keywords="yes" topic="8">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					selfSay("Nice, bring me 500x ectoplasmic sushi and 500x draken sulphur (dropped by Draken Warmaster).", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 14)	
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+		<interact keywords="yes" topic="9">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 12614) >= 500 and getPlayerItemCount(cid, 12637) >= 500) then
+					doPlayerRemoveItem(cid, 12637, 500)
+					doPlayerRemoveItem(cid, 12614, 500)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 15)			
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained talent point.", cid)
+					doGratz(cid)
+					_state.isidle = true 
+					else
+					selfSay("bring me 500x ectoplasmic sushi and 500x draken sulphur (dropped by Draken Warmaster).", cid)
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+		<interact keywords="yes" topic="10">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("You need to kill those monsters in order: 1 Infectanus, 1 Blackbeard the Ruthless, 1 Cerberus, 1 Demon Visco and 1 Shenlong Lord. Remember, that you need to kill only those monsters, in this order, else task will be restarted!", cid)			
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 16)
+					doCreatureSetStorage(cid, PlayerStorageKeys.talent_2000_mission_monsters, 1)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="11">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					local count = getCreatureStorage(cid, PlayerStorageKeys.talent_2000_mission_monsters)
+					if(count == 6) then --done
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 17)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 2 talent point.", cid)
+					else
+					local tasks = {[1] = {"Infectanus"}, [2] = {"Blackbeard the Ruthless"}, [3] = {"Cerberus"}, [4] = {"Demon Visco"}, [5] = {"Shenlong Lord"}}					
+					selfSay("How is your task list? I see that your next target is still alive. When are you going to kill that "..tasks[count][1].."?", cid)					
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+        <interact keywords="yes" topic="12">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("Now is the time for strength and speed. You have five minutes to touch the magical plant in the mission and return to me again the magical plant located in Jungle Warrior spawn.!", cid)			
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 18)
+					doPlayerSetStorageValue(cid, PlayerStorageKeys.talent_2000_mission_timer, math.floor(os.time() + 300))
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="13">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					local touch_statue = getCreatureStorage(cid, PlayerStorageKeys.talent_2000_mission_tuch_statu)
+					if(touch_statue >= 1) then --done
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 19)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained talent point.", cid)
+					else				
+					selfSay("You still have time to accomplish the required task. Make use of the time and complete the mission", cid)	
+					doPlayerSetStorageValue(cid, PlayerStorageKeys.talent_2000_mission_timer, math.floor(os.time() + 300))				
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="14">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("kill 1250 bosses, you have killed "..getCreatureStorage(cid, 678705).." bosses.!", cid)			
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 20)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="15">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					local bosses_count = getCreatureStorage(cid, 678705)
+					if(bosses_count >= 1250) then --done
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 21)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained talent point.", cid)
+					else				
+					selfSay("kill 1250 bosses,you have killed "..getCreatureStorage(cid, 678705).." bosses.!", cid)					
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+        <interact keywords="yes" topic="16">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("So, you need to kill 60000 Boogy. Come back when you will finish my task.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 22)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="17">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					local boogy_count = getCreatureStorage(cid, PlayerStorageKeys.boogy_npc_talent_2000_mission_count)
+					if(boogy_count >= 60000) then --done
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 24)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 2 talent point.", cid)
+					else				
+					selfSay("kill  60000 Boogy,you have killed "..getCreatureStorage(cid, PlayerStorageKeys.boogy_npc_talent_2000_mission_count).." boogy.!", cid)					
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		 <interact keywords="yes" topic="18">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("I'm having trouble storing enough water for drinking, so I need your help to find an empty cask. This will allow me to save water for myself and my children. You can find the cask in the Sot Quest.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 25)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="19">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 38752) >= 1) then
+					doPlayerRemoveItem(cid, 38752, 1)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 26)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained talent point.", cid)
+					else				
+					selfSay("I'm having trouble storing enough water for drinking, so I need your help to find an empty cask. This will allow me to save water for myself and my children. You can find the cask in the Sot Quest.!", cid)					
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+		<interact keywords="yes" topic="20">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("Now, I need money to buy things for my children, and I'm planning to leave Evolisca to purchase a new house in another city. I want to gather the funds I need, which amounts to 5000 star coins and 8000 gold nuggets. As a fair reward for your assistance, I'm offering 5 talent points.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 27)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="21">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 2157) >= 8000 and getPlayerItemCount(cid, 40407) >= 5000) then
+					doPlayerRemoveItem(cid, 2157, 8000)
+					doPlayerRemoveItem(cid, 40407, 5000)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 28)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 5 talent point.", cid)
+					else				
+					selfSay("I need money to buy things for my children, and I'm planning to purchase a new house. I want to gather the funds I need, which amounts to 5000 star coins and 8000 gold nuggets. As a fair reward for your assistance, I'm offering 5 talent points.!", cid)					
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="22">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("I require three Life Serums from the Mystiq boss: one red, one yellow, and one blue. Retrieve them for me, and I'll reward you generously.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 29)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="23">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 41490) >= 1 and getPlayerItemCount(cid, 41489) >= 1 and getPlayerItemCount(cid, 41488) >= 1) then
+					doPlayerRemoveItem(cid, 41490, 1)
+					doPlayerRemoveItem(cid, 41489, 1)
+					doPlayerRemoveItem(cid, 41488, 1)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 31)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 3 talent point.", cid)
+					else				
+					selfSay("I require three Life Serums from the Mystiq boss: one red, one yellow, and one blue. Retrieve them for me, and I'll reward you generously.", cid)						
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+
+		<interact keywords="yes" topic="24">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("So, I require 800 peacock feather fans (dropped by Rorc). Once you return with them, I'll reward you generously..", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 32)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="25">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 24631) >= 800) then
+					doPlayerRemoveItem(cid, 24631, 800)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 33)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 2 talent point.", cid)
+					else				
+					selfSay("I require 800 peacock feather fans (dropped by Rorc). Once you return with them.!", cid)						
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="26">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("Have you heard about the Arcanum boss? I know it's very strong. However, I'm determined to obtain 10 vials of Hatred so I can reward you.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 34)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="27">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 38762) >= 10) then
+					doPlayerRemoveItem(cid, 38762, 10)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 35)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 3 talent point.", cid)
+					else				
+					selfSay("I've heard about the Arcanum boss, and I know it's very strong. However, I'm determined to obtain 10 vials of Hatred so I can reward you.!", cid)						
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="28">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("Nice, i need 15 {outfit doll - mounts doll - wings doll - shader doll- aura doll - birds doll} and 3000 star coin and i will reward you good.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 36)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="29">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 41060) >= 15 and getPlayerItemCount(cid, 42139) >= 15 and getPlayerItemCount(cid, 41298) >= 15 and getPlayerItemCount(cid, 41294) >= 15 and getPlayerItemCount(cid, 36510) >= 15 and getPlayerItemCount(cid, 41273) >= 15 and getPlayerItemCount(cid, 40407) >= 3000) then
+					doPlayerRemoveItem(cid, 41060, 15)
+					doPlayerRemoveItem(cid, 42139, 15)
+					doPlayerRemoveItem(cid, 41298, 15)
+					doPlayerRemoveItem(cid, 41294, 15)
+					doPlayerRemoveItem(cid, 36510, 15)
+					doPlayerRemoveItem(cid, 41273, 15)
+					doPlayerRemoveItem(cid, 40407, 3000)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 37)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 7 talent point.", cid)
+					else				
+					selfSay("i need 15 {outfit doll - mounts doll - wings doll - shader doll- aura doll - birds doll} and 3000 star coin .!", cid)						
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="30">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("Nice, i need 15x moonstone.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 38)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="31">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 37606) >= 15) then
+					doPlayerRemoveItem(cid, 37606, 15)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 39)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 2 talent point.", cid)
+					else				
+					selfSay("i need 15x moonstone.", cid)					
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="32">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("Nice, i need 5 fig leafs(dropped by Blizzard).", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 40)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="33">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getPlayerItemCount(cid, 29043) >= 5) then
+					doPlayerRemoveItem(cid, 29043, 5)
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 41)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 3 talent point.", cid)
+					else				
+					selfSay("i need 5 fig leafs(dropped by Blizzard), come back when you have.", cid)					
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="34">
+			<response>
+				<action name="script">
+					<![CDATA[  
+					selfSay("The Crystal Spider has a boss, but to summon this boss, you need to show your power by killing the spiders until the boss appears.", cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 42)
+					_state.isidle = true
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+		<interact keywords="yes" topic="35">
+			<response>
+				<action name="script">
+					<![CDATA[ 
+					if(getCreatureStorage(cid, PlayerStorageKeys.crystarax_boss) == 1) then
+					doGratz(cid)
+					doCreatureSetStorage(cid, PlayerStorageKeys.npc_talent_2000, 44)
+					doCreatureSetStorage(cid, PlayerStorageKeys.crystarax_boss, 2)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					addAttributePoint(cid)
+					selfSay("Congratulations, you have obtained 3 talent point.", cid)
+					else				
+					selfSay("You need to kill the Crystal Spider boss to receive your reward.", cid)					
+					end
+					_state.isidle = true 
+					]]> 
+				</action>
+			</response>
+		</interact>
+
+	</interaction>
+</npc>

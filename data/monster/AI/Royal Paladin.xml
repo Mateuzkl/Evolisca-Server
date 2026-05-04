@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Royal Paladin" nameDescription="a Royal Paladin" race="blood" experience="0" speed="830" promoted="0" evented="11">
+	<health now="4800" max="4800"/>
+	<look type="278" corpse="6080"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="30"/>
+	</flags>
+	<script> 
+  <event name="last_bastion"/>
+</script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-750" max="-1300" range="4">
+			<attribute key="shootEffect" value="smallstone"/>
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="40">		
+	</defenses>	
+			<immunities>
+    <immunity invisible="1" />
+    <immunity paralyze="1" />
+  </immunities>
+	<elements>
+		<element energyPercent="22" />
+		<element holyPercent="22" />
+		<element icePercent="22" />
+		<element earthPercent="22" />
+		<element firePercent="22"/>
+		<element deathPercent="22" />
+		<element physicalPercent="28"/>
+	</elements>
+</monster>

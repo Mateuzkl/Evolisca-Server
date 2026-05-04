@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Crystarax" nameDescription="an Crystarax" race="blood" experience="110000000" evented = "25" skulled="2" looting="1" speed="800" damagereduction="20" damagepenetration="35" manacost="0">
+	<health now="100000000" max="100000000"/>
+	<look type="1685" corpse="41162"/>
+	<targetchange interval="3000" chance="50"/>
+	<strategy attack="130" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="95"/>
+		<flag runonhealth="0"/>
+	</flags>
+	 <script>
+	 	<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+	</script> 
+	<attacks>
+		<attack name="Ice Strike" interval="1000" range="7" min="-45000" max="-60000"/>
+		<attack name="ice" interval="1500" chance="45" radius="7" target="0" min="-55000" max="-80000">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		 <attack name="gaz'haragoth iceball" interval="1500" chance="32" min="-45000" max="-70000"/>
+		 <attack name="ranged_stun_stone" interval="1500" chance="40" range="5"/>
+		<attack name="physical" interval="1500" chance="20" radius="7" target="0" min="-49000" max="-62000">
+			<attribute key="shootEffect" value="explosion"/>
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+		<attack name="ranged_stun_stone" interval="2000" chance="30" range="7"/>
+	</attacks> 
+	<defenses armor="50" defense="60">
+		<defense name="healing" interval="1000" chance="30" min="300000" max="500000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<elements>
+        <element earthPercent="50"/>
+        <element icePercent="50"/>
+        <element firePercent="50"/>
+        <element energyPercent="50"/>
+        <element physicalPercent="50"/>
+        <element deathPercent="50"/>
+        <element holyPercent="50"/>
+    </elements>
+	<loot>
+      <item id="2157" countmax="5" chance="85000"/><!-- crystal coins -->
+      <item id="2160" countmax="90" chance="99000"/><!-- meat -->  
+    </loot>
+</monster>
+

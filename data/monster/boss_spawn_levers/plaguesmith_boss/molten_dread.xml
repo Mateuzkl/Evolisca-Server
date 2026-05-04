@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Molten Dread" nameDescription="a Molten Dread" race="undead" experience="20000000" evented = "25" skulled="2" looting="1" speed="700">
+	<health now="13000000" max="13000000" />
+	<look type="247" corpse="41162"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-13000" max="-18000"/>
+		<attack name="energy" interval="2000" chance="40" range="7" min="-15000" max="-20000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="earth" interval="2000" chance="30" target="1" radius="4" range="4" min="-13000" max="-18000">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="25" range="7" min="-11000" max="-20000" />
+		<attack name="death" interval="2000" chance="35" range="7" radius="7" target="1" min="-13000" max="-21000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="80">
+		<defense name="healing" interval="1000" chance="25" min="10000" max="14000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="30" />
+    <element earthPercent="30" />
+    <element energyPercent="30" />
+    <element deathPercent="30" />
+    <element physicalPercent="30" />
+    <element holyPercent="30" />
+    <element icePercent="30" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+		<item id="2148" countmax="80" chance="40500"/><!-- gold coin -->
+		<item id="2148" countmax="70" chance="40500"/><!-- gold coin -->
+		<item id="2148" countmax="69" chance="40500"/><!-- gold coin -->
+		<item id="2498;2516;2466;2470" countmax="1" chance="1500"/><!-- royal helmet dragon shield golden armor golden legs-->
+		<item id="7884;2536;2195;2487;2519;2491;2488;2492" countmax="1" chance="2000"/><!-- terra mantle medusa shield boots of haste crown armor crown shield crown helmet crown legs dragon scale mail-->
+		<item id="40407" countmax="1" chance="25"/><!-- star coins -->
+		<item id="24169" countmax="1" chance="3000"/><!-- seacrest scales -->
+	</loot>
+</monster>

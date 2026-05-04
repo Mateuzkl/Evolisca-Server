@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Korok" nameDescription="Korok, the shepherd" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="128" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction range="3" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					selfSay("Hello there! I'm just watching the Panda... ({Panda})", cid)
+					_state.topic = 1
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="Panda" topic="1">
+    	<response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Have just few Panda left, those nasty wolfs are watching me... ({offer})", cid)
+		_state.topic = 2
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="offer" topic="2">
+    	<response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Hmm... I could sell you one, for like 50 star coins? Would you agree? ({yes}/{no})", cid)
+		_state.topic = 3
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="3">
+    	<response>
+	<action name="script">
+	<![CDATA[   
+		local summons = getCreatureSummons(cid)
+		print(#summons)
+		if(#summons >= 1) then
+			selfSay("I see you already has a pet. Doubt you will handle another one, sorry.", cid)
+		else
+			if(getPlayerItemCount(cid, 40407) >= 50) then
+				local ret = doSummonMonster(cid, "Panda")
+				selfSay("Okay, take this one. Take care about her.", cid)
+				_state.isidle = true 				
+			else
+				selfSay("Come back with star coins then.", cid)
+				_state.isidle = true 
+			end
+		end
+	
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    	<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("As you wish... Good bye.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+	
+	</interaction>
+</npc>

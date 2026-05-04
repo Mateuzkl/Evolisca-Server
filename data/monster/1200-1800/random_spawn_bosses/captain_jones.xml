@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Captain Jones" nameDescription="a captain jones" race="undead" experience="20000000" evented = "25" skulled="2" looting="1" speed="700">
+	<health now="10000000" max="10000000" />
+	<look type="196" corpse="41162" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="spawn_for_time"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1200" min="-11000" max="-20000" poison="40" />
+		<attack name="lifedrain" interval="2000" chance="15" radius="1" target="0" min="-15000" max="-21080">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="gaz'haragoth iceball" interval="2000" chance="24" min="-15000" max="-21000"/>
+		<attack name="physical" interval="2000" chance="30" range="7" min="-15000" max="-20000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" range="7" radius="3" target="1" min="-15000" max="-19065">
+			<attribute key="areaEffect" value="rednote" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65">
+		<defense name="healing" interval="2000" chance="20" min="5000" max="8000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="30" />
+		<element energyPercent="30" />
+		<element icePercent="30" />
+		<element earthPercent="30" />
+		<element holyPercent="30" />
+		<element deathPercent="30" />
+		<element physicalPercent="30" />
+	</elements>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity lifedrain="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Yooh Ho Hooh Ho!" />
+		<voice sentence="Hell is waiting for You!" />
+		<voice sentence="It's alive!" />
+		<voice sentence="The curse! Aww the curse!" />
+		<voice sentence="You will not get my treasure!" />
+	</voices>
+	<loot>
+		<item id="34068" countmax="1" chance="60000" /><!-- ectoplasmic shield -->
+	</loot>
+</monster>

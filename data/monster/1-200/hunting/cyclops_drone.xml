@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Cyclops Drone" nameDescription="a cyclops drone" race="blood" experience="2500" skulled="1" evented = "1" looting="1" speed="300" manacost="695">
+	<health now="4000" max="4000"/>
+	<level min="75" max="110"/>
+	<look type="280" corpse="7847" />
+	<targetchange interval="2000" chance="5"/>
+	<strategy attack="70" defense="0"/>
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="1" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="2000" skill="80" attack="100"/>
+		<attack name="physical" interval="2000" chance="35" range="7" min="-100" max="-220">
+			<attribute key="shootEffect" value="largerock" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="25" />
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Fee! Fie! Foe! Fum!" />
+		<voice sentence="Luttl pest!" />
+		<voice sentence="Me makking you pulp!" />
+		<voice sentence="Humy tasy! Hum hum!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="69" chance="31000"/><!-- gold coin -->
+		<item id="2666" countmax="3" chance="12500"/><!-- meat -->
+		<item id="2671" countmax="1" chance="20000"/><!-- ham -->
+		<item id="2497;7895;2529;2656;2534" countmax="1" chance="1000"/><!-- crsuder helmet magic legs-->
+		<item id="2477" countmax="1" chance="500"/><!-- knight legs -->
+	</loot>
+</monster>

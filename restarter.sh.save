@@ -1,0 +1,9 @@
+þ#!/bin/bash
+
+# Enable core dumps (unlimited size)
+ulimit -c unlimited
+
+# Infinite loop to restart the server on crash
+while true; do
+    ./theforgottenserver
+done

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Lady bug" nameDescription="Lady bug" race="venom" experience="82000" looting="1" speed="950">
+	<health now="4000" max="4000" />
+	<look type="448" corpse="41155" />
+	<targetchange interval="5000" chance="0" />
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="0" />
+		<flag runonhealth="4000" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-400" max="-600"/>
+		<attack name="earth" interval="1500" chance="35" range="1" min="-300" max="-420">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" range="7" min="-250" max="-410">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="55" />
+	<immunities>
+		<immunity earth="0" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Nee pah!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="15546" countmax="1" chance="15000" /> <!-- taming item -->
+		<item id="6527" countmax="2" chance="5000"/><!-- raid token -->
+	</loot>
+</monster>

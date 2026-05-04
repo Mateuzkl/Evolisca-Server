@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shaders> 
+	<shader id="1" clientid="1" name="White Rage" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="2" clientid="2" name="Green Rage" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="3" clientid="3" name="Red Rage" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="4" clientid="4" name="Black Rage" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="5" clientid="5" name="sun" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="6" clientid="6" name="cosmos" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="7" clientid="7" name="blood" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="8" clientid="8" name="Night" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="9" clientid="9" name="Blue Galaxy" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="10" clientid="10" name="Retro" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="11" clientid="11" name="Galaxy Colors" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="12" clientid="12" name="Shimmering" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="13" clientid="13" name="Drunk" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="14" clientid="14" name="stars" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="15" clientid="15" name="gold" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="16" clientid="16" name="rainbow" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="17" clientid="17" name="static" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="18" clientid="18" name="purplesky" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="19" clientid="19" name="camouflage" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="20" clientid="20" name="ice" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="21" clientid="21" name="purpleneon" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="22" clientid="22" name="glitch" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="23" clientid="23" name="Galaxy" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="24" clientid="24" name="Circle Shine" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="25" clientid="25" name="Flaming" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="26" clientid="26" name="Charged Venom" premium="no" speed="20" /> <!-- from dungeon 2500-->
+	<shader id="27" clientid="27" name="Dark Energy" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="28" clientid="28" name="Vampiric Energy" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="29" clientid="29" name="Electric Phantom" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="30" clientid="30" name="Vampiric" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="31" clientid="31" name="Enterprise" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="32" clientid="32" name="Cinetic" premium="no" speed="20" /> <!-- from event token npc-->
+	<shader id="33" clientid="33" name="Grape Ozeus" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="34" clientid="34" name="Confused" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="35" clientid="35" name="Energizer" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="36" clientid="36" name="Dortmond" premium="no" speed="20" /> <!-- from Cosmetics npc and store-->
+	<shader id="37" clientid="37" name="Bloohs" premium="no" speed="20" /> <!-- from dungeon 3k-->
+</shaders>

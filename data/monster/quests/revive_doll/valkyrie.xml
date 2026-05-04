@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Valkyrie" nameDescription="a valkyrie" race="blood" experience="75000" power = "2" speed="850" manacost="450">
+	<health now="1600000" max="1600000" />
+	<look type="139" head="133" body="133" legs="133" feet="133" addons="4" corpse="41162" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="1" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="1" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<attacks>
+		 <attack name="melee" interval="1500" min="-15000" max="-22000"/>
+		<attack name="physical" interval="2000" range="7" min="-2000000" max="-2000000">
+			<attribute key="shootEffect" value="throwingstar"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="50" range="7" target="1" min="-15000" max="-19000" >
+			<attribute key="areaEffect" value="energyarea"/>
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="holy" interval="2000" chance="25" range="7" radius="3" target="0" min="-13000" max="-19000">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+		<attack name="holy" interval="2000" chance="30" length="8" spread="0" min="-15000" max="-18900">
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="80"/>
+	<elements>
+		<element physicalPercent="10"/>
+		<element firePercent="10"/>
+		<element icePercent="-10"/>
+		<element holyPercent="-10"/>
+		<element deathPercent="10"/>
+	</elements>
+	<immunities>
+      	<immunity lifedrain="1"/>
+      	<immunity paralyze="1"/>
+      	<immunity outfit="1"/>
+      	<immunity drunk="1"/>
+      	<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Another head for me!" />
+		<voice sentence="Head off!" />
+		<voice sentence="Your head will be mine!" />
+		<voice sentence="Stand still!" />
+		<voice sentence="One more head for me!" />
+	</voices>
+    <loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="12401" chance="7000"/><!-- bamboo stick -->
+		<item id="8888;2500;2472;8885;8884" chance="600" /><!-- armors -->
+		<item id="3983;2495;2469;7894" chance="500" /><!-- legs -->
+		<item id="5462;2644;11118;11240" chance="1200" /><!-- great shield;demon shield;crystal boots -->
+		<item id="2537;2514;2499" chance="710" /><!-- shields amd helmet -->
+		<item id="40407" chance="300"/><!-- star coins -->
+	</loot>
+</monster>

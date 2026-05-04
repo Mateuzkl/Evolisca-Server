@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Vampire Viscount" nameDescription="a vampire viscount" race="blood" experience="500000" speed="650">
+	<health now="550000" max="550000" />
+	<look type="555" corpse="" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-5500" max="-9000" />
+		<attack name="death" interval="2000" chance="15" radius="3" range="6" target="1" min="-4500" max="-9000">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="bleedcondition" interval="2000" chance="10" radius="6" min="-800" max="-1560">
+			<attribute key="areaEffect" value="bats" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="speed" interval="2000" chance="15" speedchange="300" duration="4000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="healing" interval="2000" chance="15" min="800" max="2000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="30" />
+    <element earthPercent="30" />
+    <element energyPercent="30" />
+    <element deathPercent="30" />
+    <element physicalPercent="30" />
+    <element holyPercent="30" />
+    <element icePercent="30" />
+  </elements>
+	<immunities>
+		<immunity invisible="1"/>
+		<immunity paralyze="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Prepare to BLEED!" />
+		<voice sentence="Don't struggle. We don't want to waste a drop of blood now, do we?" />
+		<voice sentence="Ah, refreshments have arrived!" />
+	</voices>
+	<loot>
+
+	</loot>
+</monster>

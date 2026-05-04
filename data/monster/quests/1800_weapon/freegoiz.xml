@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Freegoiz" nameDescription="Freegoiz" race="fire" experience="5000000" damagereduction="30" damagepenetration="30" evented = "25" skulled="2" looting="1" speed="900" manacost="0">
+	<health now="300000000" max="300000000" />
+	<look type="12" head="38" body="114" legs="0" feet="94" corpse="41162" />
+	<targetchange interval="5000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="boss_1800_weapon"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-29000" max="-48000"/>
+		<attack name="death" interval="1000" chance="15" radius="9" target="0" min="-28000" max="-43000">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="strength" interval="1000" chance="10" radius="5" target="0" min="-600" max="-1450">
+			<attribute key="areaEffect" value="blackspark" />
+		</attack>
+		<attack name="fire" interval="2000" chance="13" range="7" radius="7" target="1" min="-33000" max="-45000">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="manadrain" interval="1500" chance="10" radius="10" target="0" min="-26000" max="-47000">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="30" length="8" spread="0" min="-34000" max="-44800">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="poisoncondition" interval="5000" chance="18" length="0" spread="0" min="-800" max="-1000">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="25" radius="14" target="0" min="-26000" max="-38000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="188" defense="145">
+		<defense name="healing" interval="1000" chance="15" min="8000" max="11000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="8" speedchange="480" duration="6000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="BOW TO THE POWER OF THE RUTHLESS SEVEN!" yell="1" />
+		<voice sentence="DESTRUCTION!" yell="1" />
+		<voice sentence="CHAOS!" yell="1" />
+		<voice sentence="DEATH TO ALL!" yell="1" />
+	</voices>
+</monster>

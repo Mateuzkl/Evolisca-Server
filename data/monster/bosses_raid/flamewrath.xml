@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Flamewrath" nameDescription="flamewrath" race="fire" experience="500000000" speed="780" evented = "25" skulled="2" looting="1" damagereduction="20" damagepenetration="30" manacost="0">
+	<health now="400000000" max="400000000"/>
+	<look type="2015" corpse="41162"/>
+	<targetchange interval="2000" chance="10"/>
+	<strategy attack="65" defense="20"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="mechanics"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-45000" max="-55000"/>
+		<attack name="manadrain" interval="2000" chance="35" range="7" min="-38000" max="-52000">
+			<attribute key="shootEffect" value="energy"/>
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="35" range="7" radius="7" target="1" min="-45800" max="-58900">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="14" range="7" min="-45000" max="-58000">
+			<attribute key="shootEffect" value="energyball"/>
+			<attribute key="areaEffect" value="energyarea"/>
+		</attack>
+		<attack name="death" interval="1000" chance="11" length="8" spread="0" min="-45000" max="-56000">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" length="8" spread="0" min="-31000" max="-45850">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="80">
+		<defense name="healing" interval="1000" chance="15" min="15000" max="25000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="healing" interval="1000" chance="25" min="10000" max="18000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="30"/>
+		<element deathPercent="30"/>
+		<element icePercent="30"/>
+		<element energyPercent="30"/>
+		<element holyPercent="30"/>
+		<element physicalPercent="30"/>
+	</elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="COME HERE! FREE ITEMS FOR EVERYONE!" yell="1"/>
+		<voice sentence="BOW TO THE POWER OF THE RUTHLESS SEVEN!"/>
+		<voice sentence="Slay your friends and I will spare you!" yell="1"/>
+		<voice sentence="DON'T BE AFRAID! I AM COMING IN PEACE!" yell="1"/>
+	</voices>
+</monster>

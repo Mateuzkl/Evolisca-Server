@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Shaburak Lord" nameDescription="a shaburak lord" race="fire" experience="300000" dungeon="1" skulled="1" looting="1" speed="375">
+	<health now="110000" max="110000"/>
+	<look type="409" corpse="0"/>
+	<level min="1200" max="1200"/>
+	<targetchange interval="5000" chance="15"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1700" max="-2140"/>
+		<attack name="fire" interval="2000" chance="20" range="7" radius="6" target="0" min="-1700" max="-2140">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" target="0" length="4" spread="3" min="-1700" max="-3000">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" target="0" length="4" spread="0" min="-1300" max="-2140">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+		<attack name="speed" interval="2000" chance="10" radius="1" target="1" speedchange="-650" duration="15000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+
+		<defenses armor="65" defense="65">
+		<defense name="healing" interval="2000" chance="5" min="1100" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+</monster>

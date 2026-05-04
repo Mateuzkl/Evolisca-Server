@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Void Harbinger" nameDescription="a void harbinger" race="blood" experience="230000000" evented = "25" skulled="2" damagereduction="30" damagepenetration="30"  looting="1" speed="900" manacost="0">
+	<health now="160000000" max="160000000"/>
+	<look type="2309" corpse="41162"/>
+	<targetchange interval="4000" chance="0"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag ignorespawnboost="1"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="boss_tp_death"/>
+	</script> 
+	<attacks>
+		<attack name="melee" interval="1000" min="-48000" max="-63000"/>
+		<attack name="energy" interval="2000" chance="35" range="7" target="1" min="-48000" max="-63000">
+			<attribute key="areaEffect" value="energy"/>
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="30" range="7" radius="4" min="-40000" max="-59000">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="fire" interval="1500" chance="34" range="7" radius="7" target="1" min="-42000" max="-60000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="death" interval="2000" chance="25" range="7" min="-25000" max="-35000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+        <attack name="lifedrain" interval="2000" chance="10" length="8" spread="3" min="-14000" max="-22000">
+            <attribute key="areaEffect" value="smallclouds"/>
+        </attack>
+		<attack name="gaz'haragoth iceball" interval="2000" chance="24" min="-65000" max="-78000"/>
+		<attack name="boss stun" interval="2000" chance="10"/>
+	</attacks>
+	<defenses armor="80" defense="82">
+        <defense name="healing" interval="3000" chance="35" min="50000" max="80000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </defense>    
+    </defenses>
+	<elements>
+    <element firePercent="50" />
+    <element earthPercent="50" />
+    <element energyPercent="50" />
+    <element deathPercent="50" />
+    <element physicalPercent="50" />
+    <element holyPercent="50" />
+    <element icePercent="50" />
+  </elements>
+    <immunities>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+    </immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="You should be more positive!"/>
+	</voices>
+</monster>

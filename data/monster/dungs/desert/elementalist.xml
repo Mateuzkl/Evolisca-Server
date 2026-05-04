@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Elementalist" nameDescription="a elementalist" race="blood" experience="75000" speed="520" dungeon="1" skulled="1" looting="1" manacost="0">
+	<health now="13000" max="13000"/>
+	<look type="209"/>
+	<level min="200" max="200"/>
+	<targetchange interval="5000" chance="15"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="75"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-500" max="-1100"/>
+		<attack name="holy" interval="2000" chance="20" range="5" target="1" radius="2" min="-450" max="-1100">
+			<attribute key="shootEffect" value="holy"/>
+			<attribute key="areaEffect" value="holyarea"/>
+		</attack>
+	</attacks>
+	
+	<defenses armor="30" defense="30"/>
+	<elements>
+		<element firePercent="-10"/>
+		<element icePercent="-10"/>
+		<element earthPercent="-10"/>
+		<element deathPercent="-10"/>
+		<element energyPercent="-10"/>
+		<element physicalPercent="-10"/>
+		<element holyPercent="-10"/>
+	</elements>
+	<loot>
+
+	</loot>
+</monster>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Tarricon" nameDescription="a tarricon" race="blood" experience="8000" speed="600" skulled="2" looting="1" manacost="0">
+	<health now="150000" max="150000"/>
+	<look type="18" head="20" body="30" legs="40" feet="50" corpse="41162"/>
+	<targetchange interval="2000" chance="10"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="boss_summoner"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-1800" max="-3000"/>
+		<attack name="fire" interval="2000" chance="45" range="1" min="-1800" max="-3000"/>
+		<attack name="physical" interval="5000" chance="30" range="6" min="-800" max="-3500">
+			<attribute key="shootEffect" value="largerock"/>
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35"/>
+</monster>

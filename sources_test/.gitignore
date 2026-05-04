@@ -1,0 +1,11 @@
+/.deps
+/autom4te.cache
+/build
+/.idea
+*.o
+config.log
+config.status
+config.guess
+Makefile
+Makefile.in
+theforgottenserver

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Mythical Elf" walkinterval="3000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="1137" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.banshee_npc_check)
+			if(state <= 0) then 
+				selfSay("Hello, I hope you're well and prepared for my tasks. I have three tasks for you, each rewarding three talent points. If you're ready to start, say ({yes}).", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("Now that we've completed the first task, to continue, say ({yes}).", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't killed 750 Banshee.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				selfSay("Here's the reward I promised.", cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.banshee_npc_check, 5)
+				addAttributePoint(cid)
+				doPlayerAddExp(cid, 30000000)
+				doPlayerAddOutfitId(cid, 85, 1)
+				selfSay("Congratulations! You've earned 30,000,000 experience points,unlocked first Little Mythical Elf addon and a talent point.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("continue? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("I don't have much else to say except that you have completed all your tasks. Thank you, my friend.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Please bring to me 100x seacrest scales(dropped by Serpent Spawn).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.banshee_npc_check, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 24169) >= 100) then
+				doPlayerRemoveItem(cid, 24169, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.mythical_elf_outfit_unlock, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.banshee_npc_check, 2)			
+				addAttributePoint(cid)
+				selfSay("Congratulations! You unlocked Little Mythical Elf outfit and a talent point.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			else
+				selfSay("Please bring to me 100x seacrest scales(dropped by Serpent Spawn)", cid)
+			end
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+		
+	
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.banshee_npc_check, 3)
+			selfSay("You need to eliminate 750 Banshee, but you must be cautious as they are known for their cunning.", cid)
+			registerCreatureEvent(cid, "banshee_task")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+		selfSay("I'd like your assistance in collecting 100x hellspawn tail (dropped by hellspawn), 100x slime moulds (dropped by Servants), 100x necromantic robe (dropped by Necromancer).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.banshee_npc_check, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 11221) > 99 and getPlayerItemCount(cid, 13758) > 99 and getPlayerItemCount(cid, 12431) > 99) then
+				doPlayerRemoveItem(cid, 11221, 100)
+			    doPlayerRemoveItem(cid, 13758, 100)
+			    doPlayerRemoveItem(cid, 12431, 100)
+			    doPlayerAddOutfitId(cid, 85, 2)
+			    selfSay("Congratulations! You unlocked Little second Mythical Elf addon and a talent point.", cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.banshee_npc_check, 7)
+				addAttributePoint(cid)
+				doGratz(cid)
+			else
+				selfSay("You need to bring 100x hellspawn tail, 100x slime moulds, 100x necromantic robe.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

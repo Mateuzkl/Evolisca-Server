@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Acid Blob" nameDescription="an acid blob" race="venom" experience="14000" speed="850">
+	<health now="75000" max="75000" />
+	<look type="314" corpse="41162" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="85" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1500" min="-2500" max="-4400" />
+		<attack name="death" interval="2000" chance="10" range="7" min="-3000" max="-5200">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="earth" interval="2000" chance="15" length="5" spread="0" min="-3500" max="-5500">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="physical" interval="2000" chance="34" range="7" radius="4" target="1" min="-2500" max="-6000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="redspark"/>
+	 	</attack>
+	</attacks>
+	<defenses armor="1" defense="1" />
+	<elements>
+    <element firePercent="20" />
+    <element earthPercent="20" />
+    <element energyPercent="20" />
+    <element deathPercent="20" />
+    <element physicalPercent="20" />
+    <element holyPercent="20" />
+    <element icePercent="20" />
+  </elements>>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kzzchhh!" />
+	</voices>
+	<loot>
+	</loot>
+</monster>

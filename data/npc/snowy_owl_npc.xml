@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Burak" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="251" head="133" body="133" legs="133" feet="133" addons="3" mount="1105"/>
+	
+	<interaction talkradius="4" idletime="10">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.snowy_owl_missions)
+			if(state == -1) then
+			selfSay("Hello, Maybe you can help me? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1) then -- check task.
+			if(getPlayerItemCount(cid, 40407) >= 50 and getPlayerItemCount(cid, 21472) >= 1 and getPlayerItemCount(cid, 34821) >= 1) then
+			doPlayerRemoveItem(cid, 40407, 50)
+			doPlayerRemoveItem(cid, 21472, 1)
+			doPlayerRemoveItem(cid, 34821, 1)
+            doPlayerAddExp(cid, 100000000)
+            addAttributePoint(cid)
+            doPlayerAddMount(cid, 128)
+            doCreatureSetStorage(cid, PlayerStorageKeys.snowy_owl_missions, 2)
+			doGratz(cid)
+			selfSay("Congratulations! You've earned 100,000,000 experience points, a talent point and You have unlocked Snowy Owl mount..", cid)
+            selfSay("At last! Thank you!", cid)
+			_state.isidle = true 		
+				else
+			if(getPlayerItemCount(cid, 40407) < 50 or getPlayerItemCount(cid, 21472) < 1 or getPlayerItemCount(cid, 34821) < 1) then
+			selfSay("Then bring me 50 star coins, 1x frozen heart(dropped by Frostbite) and 1x crunor's heart(dropped by Eldritchbane). and come back to me.", cid)
+			_state.isidle = true 	                                      			
+					end
+				end
+			else
+			selfSay("You helped me before thank.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("Then bring me 50 star coins, 1x frozen heart(dropped by Frostbite) and 1x crunor's heart(dropped by Eldritchbane). and come back to me.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.snowy_owl_missions, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

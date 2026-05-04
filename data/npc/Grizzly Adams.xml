@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Grizzly Adams" script="data/npc/scripts/Grizzly Adams.lua" speechbubble="1" walkinterval="2000" floorchange="0">
+<health now="100" max="100"/>
+<look type="144" head="97" body="97" legs="94" feet="97" addons="3"/>
+	<parameters>
+		<parameter key="message_greet" value="Hello |PLAYERNAME|, here you can begin your tasks! Just say {tasks} to see the list of available tasks for you." />
+	</parameters>
+</npc>

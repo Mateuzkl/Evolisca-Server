@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Craft Man" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="151" head="114" body="94" legs="94" feet="114" addons="1"/>
+	
+	<interaction range="3" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local level = getPlayerLevel(cid)
+			if(level < 450) then
+				selfSay("I'm sorry, but you don't have a high enough level. The level requirement is 450.", cid)
+				_state.isidle = true
+				return true
+			end
+			local state = getCreatureStorage(cid, PlayerStorageKeys.craft_pick_npc)
+			if(state <= 0) then -- cant pass, offer, first time.
+				selfSay("Avast! Landlubber.... ({start})", cid)
+				_state.topic = 1
+			elseif(state == 1) then --check for wood
+				selfSay("Do you have all requirements for the quest? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then --check for wood
+				selfSay("So, you want to start the quest, matey? ({yes}/{no})", cid)
+				_state.topic = 5
+			else
+				selfSay("If you ever need to start the quest just let me know ye?!", cid)
+				_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="start" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("To initiate the collaboration, you would require my consent to grant you access, allowing you to begin the quest. In exchange for this access, you am prepared to provide my with your services. ({quest})", cid)
+			_state.topic = 2
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="quest" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Well, I could bring ye there if you do me a favor. I need lots of requirements, are ye up for gathering some while your there? ({yes}/{no})", cid)			
+			_state.topic = 3
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="3">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Yerr! if ye bring me {10 pieces of iron ore} , {10 pieces of fine sulphur} , {10 pieces of iced soil} and {10 pieces of mother soil} you'll be able to start the quest.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.craft_pick_npc, 1)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			if(getPlayerItemCount(cid, 8302) >= 10 and getPlayerItemCount(cid, 8305) >= 10 and getPlayerItemCount(cid, 5880) >= 10 and getPlayerItemCount(cid, 8301) >= 10) then
+				doPlayerRemoveItem(cid, 8302, 10)
+				doPlayerRemoveItem(cid, 8305, 10)
+				doPlayerRemoveItem(cid, 5880, 10)
+				doPlayerRemoveItem(cid, 8301, 10)
+				doCreatureSetStorage(cid, PlayerStorageKeys.craft_pick_npc, 2)
+				selfSay("You done a great job matey, speak to me whenever you want passage to start the quest", cid)
+			else
+				selfSay("You need to collect {10 pieces of iron ore} , {10 pieces of fine sulphur} , {10 pieces of iced soil} and {10 pieces of mother soil}.", cid)
+			end
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Arrr!", cid)
+			doTeleportThing(cid, {x = 1316, y = 613, z = 6})
+			doSendMagicEffect(thingPos(cid), CONST_ME_TELEPORT)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I hope you'll have wind in yer sails!", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye, matey.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

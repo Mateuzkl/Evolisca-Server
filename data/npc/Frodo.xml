@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Frodo" walkinterval="5000" speechbubble="2" floorchange="0">
+<health now="100" max="100"/>
+	<look type="128" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="3" idletime="90">
+
+		<itemlist listid="npc_items">
+		<item keywords="mushroom" name="mushroom" id="2789" buyprice="20"/>
+		<item keywords="light shovel" name="light shovel" id="5710" buyprice="30"/>
+		<item keywords="rope" name="rope" id="2120" buyprice="30"/>
+		<item keywords="machete" name="machete" id="2420" buyprice="50"/>
+		<item keywords="obsidian knife" name="obsidian knife" id="5908" buyprice="10000000"/>
+		<item keywords="eye key" name="eye key" id="33265" buyprice="8000000"/>	
+  	</itemlist>
+
+	<interact keywords= "hi" focus="1">
+	<keywords>hello</keywords> 	
+		<response>
+			<action name="script">
+				<![CDATA[
+				local info = {
+    npcName = "Frodo",
+    currencyId = 3031,
+    currencyValue = getPlayerBalance(cid) + getPlayerMoney(cid),
+    currencyName = getItemInfo(2148).name,
+    currencyNDName = "gold",
+    npcOutfit = {
+         type = getCreatureOutfit(getCreatureByName("Frodo")).lookType,
+         head = getCreatureOutfit(getCreatureByName("Frodo")).lookHead,
+         body = getCreatureOutfit(getCreatureByName("Frodo")).lookBody,
+         legs = getCreatureOutfit(getCreatureByName("Frodo")).lookLegs,
+         feet = getCreatureOutfit(getCreatureByName("Frodo")).lookFeet,
+         addons = getCreatureOutfit(getCreatureByName("Frodo")).lookAddons,
+         mount = getCreatureOutfit(getCreatureByName("Frodo")).lookMount
+    }
+}
+
+doSendPlayerExtendedOpcode(cid,230, json.encode({action = "NPCInfo", data = info}))
+					selfSay("Hello "..getCreatureName(cid)..". say {trade} to see what I got to offer!", cid)
+
+					if(isSorcerer(cid) or isDruid(cid)) then
+						_state.topic = 1
+					elseif(isKnight(cid)) then
+						_state.topic = 3
+					else
+						_state.topic = 2
+					end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="trade" topic="1">
+	<list>npc_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="trade" topic="2">
+	<list>npc_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="trade" topic="3">
+	<list>npc_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact event="onPlayerShopBuy">
+		<response>
+			<action name="price" value="|BUYPRICE|"/>
+			<action name="script">
+			<![CDATA[
+				if(canPay(cid, _state.amount * _state.price)) then
+					local count = 0
+					for count=0, _state.amount-1 do
+						local result = doPlayerAddItem(cid, _state.itemid, _state.subtype, 0)
+
+						if(not result) then
+							if(count == 0) then
+								selfSay("Sorry, but you don't have room to take it.", cid)
+								return
+							else
+								selfSay("I've sold some for you, but it seems you can't carry more than this. I won't take more money than necessary.", cid)
+								doPay(cid, count * _state.price)
+								return
+							end
+						end
+					end
+
+					doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "You have bought ".._state.amount.."x "..getItemNameById(_state.itemid).." for ".._state.price * _state.amount.." gold coins.")
+					local golden_account_price = _state.price * _state.amount - (((_state.price * _state.amount) *10)/100)
+					if isGoldenAccount(cid) then
+					doPay(cid, golden_account_price)
+					else
+					doPay(cid, _state.price * _state.amount)
+					end
+					local info = {
+                    currencyValue = getPlayerBalance(cid) + getPlayerMoney(cid)
+                     }
+					doSendPlayerExtendedOpcode(cid,230, json.encode({action = "CurrencyUpdate", data = info}))
+				else
+					selfSay("Sorry, you do not have enough gold.", cid)
+				end
+			]]>
+			</action>
+		</response>
+	</interact>
+
+	<interact keywords="no" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[  
+		selfSay("Well, was a pleasure talking to you. Come back if you change your mind", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact event="onPlayerShopClose" focus="0">
+		<response text="It was a pleasure to help you."/>
+	</interact>
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[  
+		selfSay("Good bye!", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

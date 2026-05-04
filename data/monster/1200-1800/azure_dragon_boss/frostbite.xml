@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Frostbite" nameDescription="frostbite" race="undead" experience="75000000" evented = "25" skulled="2" looting="1" speed="800">
+	<health now="15000000" max="15000000" />
+	<look type="1902" corpse="41162" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="spawn_for_time"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-15000" max="-22000"/>
+		<attack name="ice" interval="2000" chance="23" range="6" min="-18000" max="-32000">
+			<attribute key="shootEffect" value="ice"/>
+			<attribute key="areaEffect" value="iceattack"/>
+		</attack> 
+		<attack name="ice" interval="2000" chance="40" radius="4" target="0" min="-20000" max="-32000">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack>
+		<attack name="ice" interval="2000" chance="40" length="7" spread="3" min="-15000" max="-30000">
+			<attribute key="areaEffect" value="icetornado"/>
+		</attack>
+	</attacks>
+	<defenses armor="88" defense="88">
+		<defense name="speed" interval="2000" chance="10" speedchange="10000" duration="15000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>	
+	<voices interval="2000" chance="10">
+		<voice sentence="Screeech!"/>
+	</voices>
+	<loot>
+		<item id="21472" countmax="1" chance="8000"/><!-- frozen heart -->
+	</loot>
+</monster>
+

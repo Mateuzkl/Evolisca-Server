@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Novice of the Cult" nameDescription="a novice of the cult" race="blood" experience="1900000" dungeon="1" skulled="1" looting="1" speed="650"><!--dungeon, promoted-->
+	<health now="950000" max="950000"/>
+	<look type="133" head="133" body="133" legs="133" feet="133" corpse="0" />
+	<level min="3500" max="3500"/>
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-4000" max="-6005" poison="800" />
+		<attack name="lifedrain" interval="2000" chance="15" range="7" radius="1" target="1" min="-3600" max="-6080">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="15" defense="15">
+		<defense name="healing" interval="2000" chance="15" min="20" max="40">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="20" />
+		<element earthPercent="20" />
+		<element icePercent="20" />
+		<element physicalPercent="20" />
+		<element energyPercent="20" />
+		<element deathPercent="20" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Fear us!" />
+		<voice sentence="You will not tell anyone what you have seen!" />
+		<voice sentence="Your curiosity will be punished!" />
+	</voices>
+	<loot>
+	</loot>
+</monster>

@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Ise" nameDescription="an ise" race="blood" experience="160875" speed="400" manacost="0" skull="black" bosses="1">
+    <health now="165000" max="165000"/>
+    <look type="235" corpse="6068"/>
+    <targetchange interval="5000" chance="8"/>
+    <strategy attack="100" defense="0"/>
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="1"/>
+        <flag targetdistance="1"/>
+        <flag staticattack="90"/>
+        <flag runonhealth="0"/>
+        <flag lootmessage="1"/>
+    </flags>
+    <script>
+        <event name="register_events"/>
+    </script>
+    <attacks>
+	   <attack name="physical" interval="3000" range="5" min="-1700" max="-3500"/>
+        <attack name="lifedrain" interval="2200" chance="18" range="7" radius="6" target="1" min="-1200" max="-3500">
+            <attribute key="shootEffect" value="suddendeath"/>
+            <attribute key="areaEffect" value="sleep"/>
+        </attack>
+        <attack name="poisoncondition" interval="1900" chance="18" range="7" target="1" min="-1600" max="-4000">
+            <attribute key="shootEffect" value="poison"/>
+        <attribute key="areaEffect" value="poison"/>
+        </attack>
+        <attack name="death" interval="2500" chance="18" radius="10" target="0" min="-2000" max="-3600">
+            <attribute key="areaEffect" value="mortarea"/>
+        </attack>
+        <attack name="poisonfield" interval="3000" chance="13" range="7" radius="1" target="1">
+            <attribute key="shootEffect" value="energy"/>
+        </attack>
+    </attacks>
+    <defenses armor="16" defense="10">
+        <defense name="healing" interval="1000" chance="10" min="1000" max="4000">
+            <attribute key="areaEffect" value="blueshimmer"/>
+        </defense>
+    </defenses>
+    <immunities>
+    	<immunity fire="1"/>
+    	<immunity poison="1"/>
+        <immunity lifedrain="1"/>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+	</immunities>
+    <loot>
+        <item id="2160" countmax="20" chance="36500"/><!-- gold coin -->
+        <item id="40407" countmax="3" chance="350"/><!-- star coins -->
+        <item id="40407" countmax="3" chance="350"/><!-- star coins -->
+    </loot>
+</monster>

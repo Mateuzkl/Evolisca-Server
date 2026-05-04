@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Cataclysm Overlord" nameDescription="a cataclysm overlord" race="blood" experience="230000000" power = "10" evented = "25" skulled="2" looting="1" speed="900" damagereduction="50" damagepenetration="45" manacost="0">
+	<health now="990000000" max="990000000"/>
+	<look type="2354" corpse="41162"/>
+	<targetchange interval="4000" chance="100"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag ignorespawnboost="1"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag isBlocked="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="world_bosses_death"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1000" range="5" min="-60000" max="-78000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="earth" interval="2000" chance="25" radius="8" min="-55000" max="-87000">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="30" range="7" radius="4" min="-40000" max="-70000">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="physical" interval="2000" chance="45" range="7" radius="8" target="1" min="-58000" max="-78000">
+			<attribute key="shootEffect" value="explosion"/>
+			<attribute key="areaEffect" value="explosionarea"/>
+	 	</attack>
+		<attack name="death" interval="2000" chance="25" range="7" radius="8" min="-55000" max="-80000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+        <attack name="lifedrain" interval="2000" chance="10" length="8" spread="3" min="-14000" max="-22000">
+            <attribute key="areaEffect" value="smallclouds"/>
+        </attack>
+		<attack name="arcanum deathball" interval="2000" chance="40" min="-65000" max="-80000"/>
+		<attack name="boss stun" interval="2000" chance="10"/>
+		<attack name="remove walls" interval="2000" chance="30"/>
+		<attack name="water_elemental_move" interval="3000" chance="50" range="7"/>
+		<attack name="frostbite_leviathan_tp" interval="5000" chance="25"/>
+	</attacks>
+	<defenses armor="80" defense="82">
+        <defense name="healing" interval="3000" chance="35" min="50000" max="80000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </defense>    
+    </defenses>
+	<elements>
+    <element firePercent="75" />
+    <element earthPercent="75" />
+    <element energyPercent="75" />
+    <element deathPercent="75" />
+    <element physicalPercent="75" />
+    <element holyPercent="75" />
+    <element icePercent="75" />
+  </elements>
+    <immunities>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+    </immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Power up!"/>
+		<voice sentence="Shocked to meet you."/>
+		<voice sentence="You should be more positive!"/>
+	</voices>
+</monster>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Sharpshooter" nameDescription="a sharpshooter" race="blood" experience="0" damagereduction="71" power ="5" damagepenetration="20" speed="750">
+	<health now="50000" max="50000"/>
+	<mana now="70000" max="70000"/>
+	<look type="278" corpse="6080"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="30"/>
+	</flags>
+	<script>
+        <event name="last_bastion"/>
+    </script>
+	<attacks>
+		<attack name="physical" interval="500" min="-4000" max="-6000" range="4" target="1">
+			<attribute key="shootEffect" value="powerbolt"/>
+		</attack>
+		<attack name="Advanced Thunder Shuriken" interval="1000" min="-22000" max="-25000"/>
+	</attacks>
+	<defenses armor="90" defense="90">
+		<defense name="archer_healing" interval="1000"/>		
+	</defenses>	
+</monster>

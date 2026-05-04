@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Zushuka" nameDescription="zushuka" race="blood" experience="6000000" speed="400" manacost="0" damagereduction="15" damagepenetration="30" evented = "25" skulled="2" looting="1">
+	<health now="150000000" max="150000000"/>
+	<look type="2047" corpse="41162" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+        <flag rewardboss="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag staticattack="70" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+		<event name="special_boss_event"/>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+	</script>
+	<attacks>
+		<attack name="physical" interval="1000" min="-11000" max="-15000"/>
+		<attack name="death" interval="1500" chance="20" length="8" spread="0" min="10000" max="-20000">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="ice" interval="2500" chance="30" target="0" radius="4" min="-11000" max="-16000">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack>
+		<attack name="physical" interval="3500" chance="25" radius="5" target="1" min="-12000" max="-18000">
+			<attribute key="areaEffect" value="groundshaker"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="30" radius="6" target="1" min="-11000" max="-18000">
+			<attribute key="areaEffect" value="firearea"/>
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="55">
+		<defense name="healing" interval="10000" chance="50" min="400000" max="500000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>	
+		<defense name="speed" interval="1000" chance="4" speedchange="500" duration="7000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="50" />
+    <element earthPercent="50" />
+    <element energyPercent="50" />
+    <element deathPercent="50" />
+    <element physicalPercent="50" />
+    <element holyPercent="50" />
+    <element icePercent="50" />
+  </elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>		
+</monster>

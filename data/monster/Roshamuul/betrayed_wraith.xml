@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Betrayed Wraith" nameDescription="a betrayed wraith" race="undead" experience="503841" evented = "8" speed="600" skulled="1" looting="1" manacost="0">
+	<health now="500000" max="500000" />
+	<look type="233" corpse="41162" />
+	<level min="2500" max="3000"/>
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="300" />
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-7000" max="-10450" />
+		<attack name="speed" interval="2000" chance="20" range="7" target="1" speedchange="-600" duration="3000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+	</attacks>
+	<defenses armor="42" defense="42">
+		<defense name="healing" interval="2000" chance="30" min="10350" max="20600">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="460" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="5" />
+		<element holyPercent="5" />
+	</elements>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Rrrah!" />
+		<voice sentence="Gnarr!" />
+		<voice sentence="Tcharrr!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="25380" countmax="1" chance="50"/><!-- talent token -->
+		<item id="3983;2495;2469;7894;8888;2500;2472;8885;8884" countmax="1" chance="3000" /><!-- legs -->
+		<item id="5462;2644;11118;11240;2537;2514;2499" countmax="1" chance="2000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="40407" chance="300"/><!-- star coins -->
+	</loot>
+</monster>

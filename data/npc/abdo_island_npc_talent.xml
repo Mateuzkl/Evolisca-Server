@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Zithrox" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="2147" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you possess all the items or requirements I requested? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("If you're willing to proceed with me, kindly respond with ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				local count = getCreatureStorage(cid, PlayerStorageKeys.mercenary_abdo_npc_mission_count)
+				selfSay("You still haven't killed 3000 Mercenarys, you killed ".. count .."/3000.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 5)
+				addAttributePoint(cid)
+				selfSay("Congratulations, you have obtained talent point", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("Now, we're about to embark on more challenging missions. If you're prepared, please respond with  ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Do you possess all the items or requirements I requested? ({yes}/{no})", cid)
+				_state.topic = 9
+			elseif(state == 7) then
+				selfSay("Wow, we're getting really close to the end now. Are you ready to complete this journey with me? ({yes})", cid)			
+				_state.topic = 10
+			elseif(state == 8) then
+				selfSay("Do you possess all the items or requirements I requested? ({yes}/{no})", cid)
+				_state.topic = 11
+			elseif(state == 9) then
+				selfSay("Are you ready for the final mission? ({yes})", cid)			
+				_state.topic = 12
+			elseif(state == 10) then
+				selfSay("Do you possess all the items or requirements I requested? ({yes}/{no})", cid)
+				_state.topic = 13
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 500x metal toes (dropped by Malofur Mangrinder), and once you return.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 23569) >= 500) then
+				doPlayerRemoveItem(cid, 23569, 500)
+				doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 2)
+				addAttributePoint(cid)
+				selfSay("Congratulations, you have obtained talent point", cid)
+				doGratz(cid)
+			else
+				selfSay("You need to bring me 500x metal toes (dropped by Malofur Mangrinder).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 3)
+			selfSay("Kill 3000 of Mercenarys, be careful on yourself.", cid)
+			registerCreatureEvent(cid, "mercenarys")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 500x bonelord eyes (dropped by Braindeath) and 500x slimy leaf tentacles (dropped by Ogre Sage).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 5898) >= 500 and getPlayerItemCount(cid, 23568) >= 500) then
+				doPlayerRemoveItem(cid, 5898, 500)
+				doPlayerRemoveItem(cid, 23568, 500)
+				doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 7)			
+				addAttributePoint(cid)
+				selfSay("Congratulations, you have obtained talent point", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			else
+				selfSay("bring me 500x bonelord eyes (dropped by Braindeath) and 500x slimy leaf tentacles (dropped by Ogre Sage).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="10">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 1x mono detector (dropped by Cursed Ape).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 8)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="11">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 23563) >= 1) then
+				doPlayerRemoveItem(cid, 23563, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 9)			
+				addAttributePoint(cid)
+				selfSay("Congratulations, you have obtained talent point", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			else
+				selfSay("Then bring me 1x mono detector (dropped by Cursed Ape).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+
+<interact keywords="yes" topic="12">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("You need to bring me 4x music sheets and then return. You can find each music sheet in a different monster, and each monster has its own special sheet. (Malofur Mangrinder - Ogre Sage - Mercenary Ranger - Braindeath)", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 10)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="13">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 6087) >= 1 and getPlayerItemCount(cid, 6088) >= 1 and getPlayerItemCount(cid, 6089) >= 1 and getPlayerItemCount(cid, 6090) >= 1) then
+				doPlayerRemoveItem(cid, 6087, 1)
+				doPlayerRemoveItem(cid, 6088, 1)
+				doPlayerRemoveItem(cid, 6089, 1)
+				doPlayerRemoveItem(cid, 6090, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.abdo_abdo_npc_mission, 11)			
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			else
+			selfSay("You need to bring me 4x music sheets and then return. You can find each music sheet in a different monster, and each monster has its own special sheet. (Malofur Mangrinder - Ogre Sage - Mercenary Ranger - Braindeath)", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Wasem" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="133" head="133" body="133" legs="133" feet="133" addons="2"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.jungle_warrior_bonus_npc)
+			if(state <= 0) then
+			selfSay("Hello, Maybe you can help me? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1) then -- check task.
+			if(getPlayerItemCount(cid, 11261) >= 200 and getPlayerItemCount(cid, 11259) >= 500) then
+			doPlayerRemoveItem(cid, 11261, 200)
+			doPlayerRemoveItem(cid, 11259, 500)
+            doCreatureSetStorage(cid, PlayerStorageKeys.jungle_warrior_bonus_npc, 2)
+			doGratz(cid)
+
+			if getPlayerVocation(cid) == 4 or getPlayerVocation(cid) == 8 or getPlayerVocation(cid) == 12 then
+			local damage_increase = getPlayerStorageValue(cid, PlayerStorageKeys.increase_damage_npc)
+			setPlayerStorageValue(cid, PlayerStorageKeys.increase_damage_npc, damage_increase + 10)
+			selfSay("Congratulations! You've got 10% damage increase.", cid)
+			end
+
+
+			if getPlayerVocation(cid) == 1 or getPlayerVocation(cid) == 5 or getPlayerVocation(cid) == 9 or getPlayerVocation(cid) == 2 or getPlayerVocation(cid) == 6 or getPlayerVocation(cid) == 10 then
+			local damage_reduction = getPlayerStorageValue(cid, PlayerStorageKeys.reduction_damage_npc)
+		    setPlayerStorageValue(cid, PlayerStorageKeys.reduction_damage_npc, damage_reduction + 5)
+			selfSay("Congratulations! You've got 5% damage reduction.", cid)
+			end
+
+			if getPlayerVocation(cid) == 3 or getPlayerVocation(cid) == 7 or getPlayerVocation(cid) == 11 then
+			local attack_speed = getPlayerStorageValue(cid, PlayerStorageKeys.attack_speed_npc)
+			setPlayerStorageValue(cid, PlayerStorageKeys.attack_speed_npc, attack_speed + 10)
+			selfSay("Congratulations! You've got 10% attack speed.", cid)
+			end
+			_state.isidle = true 		
+				else
+			selfSay("I want to acquire a 200 twin sun charms(dropped by Kroazur ) and 500 Unity charms (dropped by Jungle Warrior).", cid)
+			_state.isidle = true 	                                      			
+				end
+			else
+			selfSay("You have completed all my missions, and I've provided you with all the rewards. I don't have anything else to offer you at the moment.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("I want to acquire a 200 twin sun charms(dropped by Kroazur ) and 500 Unity charms (dropped by Jungle Warrior). I look forward to your return with the items I desire.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.jungle_warrior_bonus_npc, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

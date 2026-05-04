@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Adriel" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="149" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction range="4" idletime="10">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			if getStorage(GlobalStorageKeys.endgame_amulet_item_storage) >= os.time() then
+			local time_left = timeString(getStorage(GlobalStorageKeys.endgame_amulet_item_storage) - os.time())	
+			_state.isidle = true 
+			return selfSay("Sorry, we have enough light right now. Please try again in "..time_left.." .", cid) 
+  end
+			local state = getCreatureStorage(cid, 678765)
+			if(state == -1) then
+				selfSay("Hi "..getCreatureName(cid)..", Wish to trade? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then -- check task.
+				if(getPlayerItemCount(cid, 2157) >= 350 and getPlayerItemCount(cid, 40407) >= 200) then          
+                     doPlayerAddItem(cid, 45694, 1, true)
+					doPlayerRemoveItem(cid, 2157, 350)
+					doPlayerRemoveItem(cid, 40407, 200)
+					doCreatureSetStorage(cid, 678765, -1)
+					selfSay("You have purchased the Moon Compass, which is essential to start the Light Quest. This compass provides a guiding light to help you see what you're doing. Without this light, monsters in the quest area will kill you in a single shot.", cid)
+					_state.isidle = true 		
+				else
+					if(getPlayerItemCount(cid, 2157) <= 350 or getPlayerItemCount(cid, 40407) <= 200) then
+						selfSay("Sorry. Come back when you have 350 gold nuggets and 200 star coins.", cid)
+						_state.isidle = true 	                                      			
+					end
+				end
+			else
+				selfSay("Hi "..getCreatureName(cid).."!", cid)
+				_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+          selfSay("I offer you a one hour of quest light, The price is 350 ({gold nuggets}) and 200 ({star coins}). Well?({yes}/{no})", cid)                   
+			_state.topic = 2
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Ok, Say ({hi}) if you got them.", cid)
+			 doCreatureSetStorage(cid, 678765, 1)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Ok.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Good bye then!", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="alchemy" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Alchemy coins are gods work in my opinion.", cid)
+                selfSay("Get some, spend some... You only live once..", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

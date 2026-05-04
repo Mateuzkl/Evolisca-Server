@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Silent Fang" nameDescription="Silent Fang" race="undead" experience="230000000" evented = "25" power = "10" skulled="2" power = "10" looting="1" speed="800" damagereduction="20" damagepenetration="30" manacost="0">
+	<health now="85000000" max="85000000"/>
+	<look type="1739" corpse="41162"/>
+	<targetchange interval="4000" chance="10"/>
+	<strategy attack="1900" defense="500"/>
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+	</script> 
+	<attacks>
+		<attack name="death" interval="1000" range="5" min="-35000" max="-46000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="25" range="7" min="-35000" max="-56000" />
+		 <attack name="physical" interval="2000" chance="35" range="7" target="1" radius="8" min="-38000" max="-55000">
+            <attribute key="shootEffect" value="largerock"/>
+            <attribute key="areaEffect" value="stones"/>
+        </attack> 
+        <attack name="ice" interval="1000" chance="45" radius="7" target="0" min="-30000" max="-50000">
+			<attribute key="shootEffect" value="ice"/>
+			<attribute key="areaEffect" value="iceattack"/>
+		</attack>
+		<attack name="fire" interval="1500" chance="30" range="7" radius="8" target="1" min="-11000" max="-20000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="death" interval="2000" chance="35" range="7" radius="7" target="1" min="-38800" max="-59900">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="17" radius="6" target="0" speedchange="-500000" duration="6000">
+			<attribute key="areaEffect" value="smallplants"/>
+		</attack>
+	</attacks>   
+	<defenses armor="68" defense="75">
+		<defense name="healing" interval="1000" chance="15" min="8000" max="20000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="20"/>
+		<element icePercent="20"/>
+		<element firePercent="20"/>
+		<element energyPercent="20"/>
+		<element physicalPercent="20"/>
+		<element deathPercent="20"/>
+		<element holyPercent="20"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+</monster>

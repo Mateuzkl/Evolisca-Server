@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Paiz The Pauperizer" nameDescription="Paiz The Pauperizer" race="blood" evented = "25" experience="110000" dungeon="1" skulled="1" looting="1" speed="450" manacost="0">
+	<health now="230000" max="230000" />
+	<level min="600" max="600"/>
+	<levelconfig experience="250" health="100" damage="100" speed="50" />
+	<look type="362" corpse="41162" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-2500" max="-3500" />
+		<attack name="fire" interval="2000" chance="10" length="5" spread="3" min="-2500" max="-3500">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2000" chance="12" range="7" min="-2500" max="-4600">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="12" target="1" radius="4" range="4" min="-2200" max="-4600">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="soulfire" interval="2000" chance="10" />
+		<attack name="poisoncondition" interval="2000" chance="11" range="7" min="-1500" max="-2600">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="45">
+		<defense name="healing" interval="2000" chance="25" min="1500" max="3200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="5" />
+		<element physicalPercent="5" />
+		<element deathPercent="5" />
+		<element energyPercent="5" />
+	</elements>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="Hizzzzzz!" />
+		<voice sentence="For ze emperor!" />
+		<voice sentence="You will die zhouzandz deazhz!" />
+	</voices>
+	<loot>
+        <item id="2157" countmax="2" chance="30000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="12614" countmax="1" chance="100000" /><!-- draken sulphur -->
+        <item id="40407" countmax="3" chance="8000"/><!-- star coins -->
+        <item id="15546;5015" countmax="1" chance="1000"/><!-- four-leaf clovers (lady bug mount) -->
+        <item id="25380" countmax="1" chance="3000"/><!-- talent token -->   
+        <item id="11241" countmax="1" chance="8000"/> <!-- expedition backpack-->
+    </loot>
+</monster>

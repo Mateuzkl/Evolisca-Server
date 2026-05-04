@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Elara" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="128" head="14" body="54" legs="7" feet="4" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					selfSay("Hello "..getCreatureName(cid)..", I'm willing to help you get my legs, but I need you to kill this boss since I can't defeat him. are you ready?({yes}/{no})", cid)
+					_state.topic = 1
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		local level = getPlayerLevel(cid)
+		local first_boss = getCreatureStorage(cid, PlayerStorageKeys.dwarven_legs_boss_check) > 1
+		if(not first_boss) then
+			if(level < 200) then
+				selfSay("Sorry,Come back when you will be level 200 or higher.", cid)
+				_state.isidle = true
+				return true
+			end
+
+			selfSay("If you can defeat this boss, you'll be able to open the chest and retrieve my legs. Are you ready?({yes}/{no})", cid)
+			_state.topic = 2
+		else
+			selfSay("Sorry, you done this quest.", cid)
+			_state.isidle = true 
+		end
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<!-- No-->
+	<interact keywords="no">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Come back if you ready", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	
+	<!--Yes-->
+	<!--First boss-->
+	<interact keywords="yes" topic="2">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		local monster_there = false
+		local monster_id = nil
+		
+		local toPos = {x=847, y=819, z=10}
+		local boss_pos = {x=840, y=819, z=10}
+		local specs = getSpectators(toPos, 15, 15, false)	
+		if(specs == nil) then
+			monster_there = false
+		else
+			for _, pid in ipairs(specs) do
+				if(isMonster(pid) and (not getCreatureMaster(pid))) then
+					monster_there = true
+					monster_id = pid
+				end
+			end
+		end
+		if(monster_there) then
+		selfSay("Sorry, you need to kill the boss in room first to can start new raid.", cid)
+		_state.isidle = true 
+		elseif(not monster_there) then --tp and summon
+			doCreatureSetStorage(cid, PlayerStorageKeys.dwarven_legs_boss_check, 1)
+			doCreateMonster("snorlax", boss_pos)
+			local cid_pos = getThingPosition(cid)
+            local pid_pos = boss_pos
+           local positions = {{x = cid_pos.x + 1, y = cid_pos.y + 1, z = cid_pos.z}, {x = cid_pos.x + 1, y = cid_pos.y, z = cid_pos.z}, {x = cid_pos.x, y = cid_pos.y+1, z = cid_pos.z}, {x = cid_pos.x-1, y = cid_pos.y, z = cid_pos.z}, {x = cid_pos.x + 1, y = cid_pos.y-1, z = cid_pos.z}, {x = cid_pos.x - 1, y = cid_pos.y+1, z = cid_pos.z}, {x = cid_pos.x - 1, y = cid_pos.y - 1, z = cid_pos.z}, {x = cid_pos.x, y = cid_pos.y - 1, z = cid_pos.z}}
+          local effects = {83,84,85,86}
+    for i = 1, #positions do
+        doSendDistanceShoot(positions[i], pid_pos, effects[math.random(1,4)])
+    end
+		end	
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Shehab" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="2129" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.dark_light_outfit_mission)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you touched all pillars? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("If you are interested in proceeding with me, please say ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 4) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 6 
+			elseif(state == 5) then
+				selfSay("Do you ready to last mission? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("There are five different pillar scattered across the map. Your task is to search for and find each of them. Once you locate a pillar, simply touch it. After completing this action with all five statues, return to me.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.dark_light_outfit_mission, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+		local st_table = {678777, 678778, 678779, 678780,678781}
+			if(getStorageRange(cid, st_table)) then
+				doPlayerRemoveItem(cid, 6101, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.dark_light_outfit_mission, 2)
+				doCreatureSetStorage(cid, PlayerStorageKeys.dark_light_outfit_unlock, 1)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				selfSay("Huh, Good Job!", cid)
+				doPlayerAddExp(cid, 120000000)
+				selfSay("Congratulations! You've earned 120,000,000 experience points, talent point and unlocked darklight evoker outfit.", cid)
+				doGratz(cid)
+			else
+				selfSay("There are five different pillar scattered across the map. Your task is to search for and find each of them. Once you locate a pillar, simply touch it. After completing this action with all five statues, return to me.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.dark_light_outfit_mission, 4)
+			selfSay("Bring me 100x mould robes and 100x distorted hearts(dropped by vorathrax), and once you return, I will reward you for your effort.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="6">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 38977) >= 100 and getPlayerItemCount(cid, 38983) >= 100) then
+				doPlayerRemoveItem(cid, 38977, 100)
+				doPlayerRemoveItem(cid, 38983, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.dark_light_outfit_mission, 5)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You have unlocked first darklight evoker addon.", cid)
+				doPlayerAddOutfitId(cid, 68, 1)
+				doGratz(cid)
+			else
+			selfSay("Bring me 100x mould robes and 100x distorted hearts(dropped by vorathrax), and once you return, I will reward you for your effort.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 1x senkken doll(dropped by senkken), 1x power of energy ring(dropped by gloomfire), 100x energy coins(dropped by Tarrasque) and 1x damaged steel helmet (dropped by tyrn).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.dark_light_outfit_mission, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 40993) >= 1 and getPlayerItemCount(cid, 41402) >= 1 and getPlayerItemCount(cid, 41409) >= 100 and getPlayerItemCount(cid, 5924) >= 1) then
+				doPlayerRemoveItem(cid, 40993, 1)
+				doPlayerRemoveItem(cid, 41402, 1)
+				doPlayerRemoveItem(cid, 41409, 100)
+				doPlayerRemoveItem(cid, 5924, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.dark_light_outfit_mission, 7)			
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doGratz(cid)
+				selfSay("Congratulations! You have unlocked second darklight evoker addon.", cid)
+				doPlayerAddOutfitId(cid, 68, 2)
+				_state.isidle = true 
+			else
+		selfSay("Then bring me 1x senkken doll(dropped by senkken), 1x power of energy ring(dropped by gloomfire), 100x energy coins(dropped by Tarrasque) and 1x damaged steel helmet (dropped by tyrn).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

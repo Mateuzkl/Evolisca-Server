@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Tyrn" nameDescription="Tyrn" race="blood" experience="80000000" evented = "25" skulled="2" looting="1" speed="800" damagereduction="10" damagepenetration="10" manacost="0">
+    <health now="40000000" max="40000000"/>
+    <look type="562" corpse="41162"/>
+    <targetchange interval="2000" chance="50"/>
+    <strategy attack="70" defense="10"/>
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="1"/>
+        <flag staticattack="90"/>
+        <flag lightlevel="0"/>
+        <flag lightcolor="0"/>
+        <flag targetdistance="1"/>
+        <flag runonhealth="0"/>
+    </flags>
+    <script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="spawn_for_time"/>
+    </script>
+    
+    <attacks>
+        <attack name="melee" interval="1000" min="-28000" max="-33000"/>
+        <attack name="drunk" interval="2000" chance="8" radius="8" duration="25000">
+            <attribute key="areaEffect" value="yellownote"/>
+        </attack>
+        <attack name="energy" interval="2000" chance="33" range="7" target="1" min="-28000" max="-43000">
+            <attribute key="shootEffect" value="energyball"/>
+            <attribute key="areaEffect" value="energyarea"/>
+        </attack>
+        <attack name="energy" interval="2000" chance="12" range="7" target="1" radius="4" min="-25000" max="-40000">
+            <attribute key="shootEffect" value="explosion"/>
+            <attribute key="areaEffect" value="explosion"/>
+        </attack>
+    </attacks>
+    <defenses armor="58" defense="68">
+        <defense name="healing" interval="2000" chance="33" min="20000" max="30000">
+            <attribute key="areaEffect" value="blueshimmer"/>
+        </defense>
+    </defenses>
+  <elements>
+    <element firePercent="30" />
+    <element energyPercent="30" />
+    <element icePercent="30" />
+     <element earthPercent="30" />
+  </elements>
+    <immunities>
+        <immunity paralyze="1"/>
+        <immunity invisible="1"/>
+        <immunity lifedrain="1"/>
+    </immunities>
+    <voices interval="2000" chance="5">
+        <voice sentence="GRRR"/>
+        <voice sentence="GRROARR"/>
+    </voices>
+        <loot>
+        <item id="5924" countmax="1" chance="100000"/><!-- damaged steel helmet -->
+    </loot>
+</monster>

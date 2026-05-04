@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Hero" nameDescription="a hero" race="blood" experience="18750" skulled="1" looting="1" evented = "2" speed="268" manacost="0">
+	<health now="14000" max="14000"/>
+	<level min="240" max="300"/>
+	<look type="73" corpse="41162"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-600" max="-900"/>
+		<attack name="physical" interval="2000" chance="15" range="7" min="-400" max="-1000">
+			<attribute key="shootEffect" value="arrow"/>
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="healing" interval="2000" chance="20" min="600" max="1500">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="10" />
+    <element earthPercent="10" />
+    <element energyPercent="10" />
+    <element deathPercent="10" />
+    <element physicalPercent="10" />
+    <element holyPercent="10" />
+    <element icePercent="10" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Let's have a fight!"/>
+		<voice sentence="Welcome to my battleground."/>
+		<voice sentence="Have you seen princess Lumelia?"/>
+		<voice sentence="I will sing a tune at your grave."/>
+	</voices>
+	<loot>
+		<item id="2148" countmax="55" chance="42500"/><!-- gold coin -->
+		<item id="2148" countmax="45" chance="42500"/><!-- gold coin -->
+		<item id="2666" countmax="1" chance="2500"/><!-- meat -->
+		<item id="2498;2516;2466;2470" countmax="1" chance="1500"/><!-- royal helmet dragon shield golden armor golden legs-->
+		<item id="7884;2536;2195;2487;2519;2491;2488;2492" countmax="1" chance="2000"/><!-- terra mantle medusa shield boots of haste crown armor crown shield crown helmet crown legs dragon scale mail-->
+		<item id="40407" countmax="1" chance="25"/><!-- star coins -->
+	</loot>
+</monster>

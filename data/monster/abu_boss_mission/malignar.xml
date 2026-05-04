@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Malignar" nameDescription="a malignar" race="fire" experience="25000" skulled="2" looting="1" speed="900">
+	<health now="50000000" max="50000000" />
+	<look type="1679" corpse="41162" />
+	<targetchange interval="4000" chance="20" />
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="1000" range="7" min="-22000" max="-30000">
+			<attribute key="shootEffect" value="spear" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" range="7" radius="1" target="1" min="-28000" max="-38000">
+			<attribute key="shootEffect" value="explosion" />
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="physical" interval="1000" chance="40" range="7" min="-29000" max="-43000">
+			<attribute key="shootEffect" value="throwingknife" />
+		</attack>
+		<attack name="ranged_stun_stone" interval="2000" chance="20" range="5"/>
+		<attack name="physical" interval="2000" chance="14" range="7" target="1" min="30000" max="-42000">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="20" range="7" radius="6" target="0" min="-30000" max="-38000">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+	</attacks>
+	<defenses armor="44" defense="44">
+		<defense name="healing" interval="2000" chance="15" min="22000" max="33000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="320" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Give up!" />
+		<voice sentence="Hiyaa" />
+		<voice sentence="Plundeeeeer!" />
+	</voices>
+	<loot>
+		<item id="6101" countmax="1" chance="4000"/><!-- Ron the Ripper's sabre -->
+	</loot>
+</monster>

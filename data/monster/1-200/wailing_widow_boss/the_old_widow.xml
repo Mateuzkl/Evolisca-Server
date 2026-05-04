@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="The Old Widow" nameDescription="the old widow" race="blood" evented = "25" experience="60000" dungeon="1" skulled="1" looting="1" speed="400" manacost="0">
+    <health now="100000" max="100000"/>
+    <level min="200" max="200"/>
+    <look type="208" head="20" body="30" legs="40" feet="50" corpse="41162"/>
+    <targetchange interval="5000" chance="8"/>
+    <levelconfig experience="250" health="100" damage="50" speed="50" />
+    <strategy attack="100" defense="0"/>
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="1"/>
+        <flag targetdistance="1"/>
+        <flag staticattack="90"/>
+        <flag runonhealth="0"/>
+        <flag lootmessage="1"/>
+    </flags>
+    <script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+    <attacks>
+        <attack name="melee" interval="1500" min="-500" max="-900"/>
+        <attack name="poison" interval="2000" chance="15" range="5" min="-450" max="-1100">
+            <attribute key="shootEffect" value="poison"/>
+            <attribute key="areaEffect" value="poison"/>
+        </attack>
+        <attack name="speed" interval="2000" chance="20" range="5" speedchange="-850" duration="25000">
+            <attribute key="shootEffect" value="poison"/>
+            <attribute key="areaEffect" value="poison"/>
+        </attack>
+        <attack name="poisonfield" interval="2000" chance="10" range="5" radius="4" target="1">
+            <attribute key="shootEffect" value="poison"/>
+        </attack>
+    </attacks>
+    <defenses armor="30" defense="35">
+        <defense name="healing" interval="2000" chance="17" min="800" max="1500">
+            <attribute key="areaEffect" value="blueshimmer"/>
+        </defense>
+        <defense name="speed" interval="2000" chance="8" speedchange="345" duration="6000">
+            <attribute key="areaEffect" value="redshimmer"/>
+        </defense>
+    </defenses>
+    <immunities>
+        <immunity lifedrain="1"/>
+        <immunity paralyze="1"/>
+        <immunity poison="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+    </immunities>
+    <loot>
+        <item id="2160" countmax="30" chance="66000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="40407" countmax="2" chance="5000"/><!-- star coins -->
+        <item id="13307;6553;5875" countmax="1" chance="2500"/> <!-- sweet smelling bait-->   
+    </loot>
+</monster>

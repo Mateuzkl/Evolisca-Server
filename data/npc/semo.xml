@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Semo" floorchange="0" walkinterval="5000">
+<health now="100" max="100" /> 
+<look type="156" head="133" body="133" legs="133" feet="133" addons="3"/>
+<interaction talkradius="4" idletime="10">
+
+	<interact keywords="hi" focus="1">
+    <response>
+	<action name="script">
+	<![CDATA[     
+	local state = getCreatureStorage(cid, PlayerStorageKeys.ghost_blade_missions_check)
+	if(state == 1 and getPlayerItemCount(cid, 23548) >= 1) then
+		selfSay("Wow, that's nice! Now I can leave this cave and be free. I'll go back to my brother and be thankful for him.", cid)
+		doPlayerRemoveItem(cid, 23548, 1)
+		doGratz(cid)
+		addAttributePoint(cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.ghost_blade_missions_check, 2)	
+		_state.isidle = true
+	elseif(state > 1) then
+		selfSay("Thx bro for sword!", cid)	
+		_state.isidle = true
+	else
+		selfSay("Hello traveler! I'm the hunter, exploring this fortress for now, good luck.", cid)
+		_state.isidle = true
+	end
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="taskasasdsdedededxsdeede" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			doCreatureSetStorage(cid, 15149, 2)
+			selfSay("Oh, Carl told you to find me? Great that you want to join our brotherhood. Return back to him, here is your passphrase: 'brunhilda'.", cid)			
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>	
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+</interaction>
+</npc> 

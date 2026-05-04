@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Viktor" walkinterval="2000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="251" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					local state = getCreatureStorage(cid, PlayerStorageKeys.frost_dragon_npc)
+					if(state == 2) then
+						selfSay("I have nothing more to say except thank you, my hero. You have helped me before.", cid)
+						_state.isidle = true
+					end
+						if(state == -1) then
+							selfSay("Hello "..getCreatureName(cid).." Are you ready to help me acquire some shards? ({ready})", cid)
+							_state.topic = 1
+						elseif(state == 1) then
+							selfSay("You got all needed shards? ({yes}/{no})", cid)
+							_state.topic = 3
+						end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="ready" topic="1">
+	<keywords>ready</keywords>
+		<response>
+			<action name="script">
+			<![CDATA[     
+				selfSay("I require some shards for the upcoming ritual. Can you obtain them for me? ({yes}/{no})", cid)
+				_state.topic = 2
+			]]> 
+			</action>
+		</response>
+	</interact>
+		
+	<interact keywords="yes" topic="2">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Great, bring me 100x shards.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.frost_dragon_npc, 1)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="3">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			if(getPlayerItemCount(cid, 7290) >= 100) then
+				doPlayerRemoveItem(cid, 7290, 100)
+				doPlayerAddExp(cid, 3500000)
+				addAttributePoint(cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.frost_dragon_npc, 2)
+				selfSay("Congratulations! You've earned 3,500,000 experience points and a talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("Our deal is for {100x shards}, no less. Come back when you've obtained them.", cid)
+			end
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="no">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Ohhh, I guess you dont want the talent point, comne back if you change your mind.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+		
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Bye!", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>
+
+
+
+
+
+
+

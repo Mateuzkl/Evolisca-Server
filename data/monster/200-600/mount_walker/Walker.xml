@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Walker" nameDescription="a walker" race="blood" experience="85000" skulled="1" looting="1" evented = "3" speed="650" manacost="0">
+	<health now="150000" max="150000"/>
+	<look type="606" corpse="41162"/>
+	<level min="640" max="700"/>
+	<targetchange interval="5000" chance="35"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="30"/>
+		<flag isBlocked="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1600" max="-2500"/>
+		<attack name="fire" interval="2000" chance="30" radius="3" min="-1300" max="-2600">
+			<attribute key="areaEffect" value="yellowenergy"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="35" range="7" min="-1100" max="-2300">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+        <attack name="fire" interval="2000" chance="17" length="8" spread="3" min="-1200" max="-2600">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="45">
+		<defense name="healing" interval="1000" chance="25" min="800" max="1500">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>	
+	  <loot>
+        <item id="2148" countmax="90" chance="43000"/><!-- gold coin -->
+        <item id="2148" countmax="75" chance="43000"/><!-- gold coin -->
+        <item id="2148" countmax="65" chance="43000"/><!-- gold coin -->
+        <item id="2498;2516;2466;2470" chance="8000"/><!-- royal helmet dragon shield golden armor golden legs-->
+        <item id="7884;2536;2195;2487" chance="10000"/><!-- terra mantle medusa shield boots of haste crown armor-->
+        <item id="2519;2491;2488;2492" chance="5000"/><!-- crown shield crown helmet crown legs dragon scale mail-->
+        <item id="40407" chance="100"/><!-- star coins -->
+    </loot>
+</monster>

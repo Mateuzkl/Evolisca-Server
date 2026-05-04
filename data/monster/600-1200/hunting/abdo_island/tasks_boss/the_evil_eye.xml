@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="The Evil Eye" nameDescription="the Evil Eye" race="blood" experience="600000" evented = "25" dungeon="1" skulled="1" looting="1" speed="850" manacost="0">
+	<health now="2000000" max="2000000" />
+	<look type="210" corpse="41162" />
+	<level min="1200" max="1200"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="physical" interval="1300" range="7" min="-4500" max="-6500">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="25" range="7" min="-3000" max="-6000">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+		<attack name="earth" interval="2000" chance="35" target="1" radius="4" range="4" min="-4500" max="-6000">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" range="7" min="-2200" max="-4000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="lizard_boss_stun" interval="10000" chance="50"/>
+		<attack name="lifedrain" interval="2000" chance="20" range="7" min="-4500" max="-6500">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="speed" interval="1000" chance="10" range="7" speedchange="-850" duration="20000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" range="7" min="-3000" max="-7000">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="6" length="8" spread="3" min="-3750" max="-5850">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="manadrain" interval="1000" chance="30" length="8" spread="3" min="-3150" max="-5250">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65">
+		<defense name="healing" interval="2000" chance="25" min="2000" max="5200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="Inferior creatures, bow before my power!" />
+	</voices>
+	<loot>
+      <item id="2157" countmax="5" chance="85000"/><!-- crystal coins -->
+      <item id="2160" countmax="90" chance="99000"/><!-- meat -->
+      <item id="8888;2500;2472;8885;8884" chance="30000" /><!-- armors -->
+		<item id="3983;2495;2469;7894" chance="22000" /><!-- legs -->
+		<item id="5462;2644;11118;11240" chance="12000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="2537;2514;2499" chance="10000" /><!-- shields amd helmet -->
+		<item id="40407" countmax="3" chance="7000"/><!-- star coins -->
+		<item id="26168" countmax="1" chance="1000"/><!-- spying eye -->
+		<item id="5898" countmax="1" chance="1000"/><!-- bonelord eyes -->
+		<item id="25380" countmax="2" chance="6000"/><!-- talent token -->
+ <item id="12647;40860;40951;24684;41022;40851;13529;41241;41197;40852;41046;41048;28663;27730" countmax="1" chance="50000" /><!-- dolls and new items -->  
+    </loot>
+</monster>

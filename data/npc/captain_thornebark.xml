@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Captain Thornebark" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="325" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.immue_npc_missions_check)
+			if(state <= 0) then 
+				selfSay("did you really want to help me? ({yes})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Did you retrieve my blue sphere? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("You've done a great job with me. Are you ready for your next mission? ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't obtained the permit to proceed to the next mission.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				selfSay("Truth be told. Great job.", cid)
+				doPlayerSaveEx(cid)	
+				doCreatureSetStorage(cid, PlayerStorageKeys.immue_npc_missions_check, 5)
+				doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "Congratulations! Now we can start last mission.")
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("my mission? To receive it you will have to fulfill my final task. And I warn you, it won't be easy, Do you ready??. ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Please retrieve my blue sphere back. You can find it as a reward from the Orb Bonus System in the Demon Hunt Ground.", cid)
+			doPlayerSendTextMessage(cid, MESSAGE_EVENT_ADVANCE, "You must retrieve my blue sphere. I understand that this mission is not easy; be cautious as the demon is exceptionally powerful.")
+			doCreatureSetStorage(cid, PlayerStorageKeys.immue_npc_missions_check, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 26197)) >= 1 then
+			doPlayerRemoveItem(cid, 26197, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.immue_npc_missions_check, 2)
+				selfSay("Huh, welcome to my Friends!", cid)
+				doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "Congratulations! You have you have retrieve my blue sphere.")
+				doGratz(cid)
+				doPlayerSaveEx(cid)
+			else
+				selfSay("You'll need to put in more effort to retrieve my blue sphere,You can find it as a reward from the Orb Bonus System in the Demon Hunt Ground.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.immue_npc_missions_check, 3)
+			selfSay("To advance to the next mission, you must obtain a permit from our dwarven statue located in the Arachnogar room.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Once again, I request that you retrieve my ancient watch, as it is a highly powerful item of mine.", cid)
+			doPlayerSendTextMessage(cid, MESSAGE_EVENT_ADVANCE, "You need to retrieve my ancient watch once more. Search for it in the Little Devil Hunt Ground, but be cautious, as there are guards you must eliminate before you can recover my ancient watch.")
+			doCreatureSetStorage(cid, PlayerStorageKeys.immue_npc_missions_check, 6)
+			doCreatureSetStorage(cid, PlayerStorageKeys.immue_npc_third_missions_wave, 0)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 27637) >= 1 and getCreatureStorage(cid, PlayerStorageKeys.immue_npc_missions_done) >= 1) then
+				doPlayerRemoveItem(cid, 27637, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.immue_npc_missions_check, 7)	
+				doCreatureSetStorage(cid, PlayerStorageKeys.immue_anhi_pass_check, 1)	
+				doPlayerSaveEx(cid)	
+				addAttributePoint(cid)
+				doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "Congratulations! Enjoy your new talent point, and now you can access the Anhi teleport.")
+				doGratz(cid)
+				selfSay("Looks like I did underestimate you in the end. Nice job.", cid)
+				_state.isidle = true 
+			else
+				selfSay("Don't lie to me!", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

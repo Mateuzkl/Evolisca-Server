@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Big Foot" nameDescription="a big foot" race="blood" experience="460" speed="800" manacost="0">
+  <health now="950" max="950"/>
+  <look type="110" head="20" body="30" legs="40" feet="50" corpse="6038"/>
+  <targetchange interval="2000" chance="50"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="0"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag staticattack="90"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+	<attack name="big_foot_spell" interval="500" target="1" range="1"/>
+   </attacks>
+  <defenses armor="20" defense="20">
+    <defense name="speed" interval="1000" chance="5" speedchange="350" duration="3000">
+      <attribute key="areaEffect" value="redshimmer"/>
+    </defense>
+  </defenses>
+	<immunities>
+		<immunity physical="1"/>
+		<immunity energy="1"/>
+		<immunity fire="1"/>
+		<immunity poison="1"/>
+		<immunity ice="1"/>
+		<immunity holy="1"/>
+		<immunity death="1"/>
+		<immunity drown="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="0"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Yooodelaaahooohooo!"/>
+    <voice sentence="Yooodelaaaheeeheee!"/>
+  </voices>
+</monster>

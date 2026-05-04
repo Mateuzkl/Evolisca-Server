@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="DeathWing" nameDescription="a DeathWing" race="undead" experience="5000000" speed="500" manacost="0" damagereduction="15" damagepenetration="25" evented = "25" skulled="2" looting="1">
+	<health now="80000000" max="80000000"/>
+	<strategy attack="100" defense="0"/>
+	<targetchange speed="4000" chance="25"/>
+	<look type="568" corpse="41162"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="special_boss_event"/>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+	</script>
+	<attacks>
+		<attack name="physical" interval="2000" min="-7000" max="-11000"/>
+		<attack name="poisoncondition" interval="3000" chance="50" target="1" range="7" min="-7000" max="-12000">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+		<attack name="lifedrain" interval="2500" chance="25" range="7" target="1" min="-6500" max="-10500">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="death" interval="2200" chance="30" range="7" target="1" min="-7000" max="-11500">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="holy" interval="3000" chance="25" radius="4" min="-4500" max="-8800">
+			<attribute key="shootEffect" value="smallholy"/>
+			<attribute key="areaEffect" value="holyarea"/>
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="35">
+		<defense name="healing" interval="10000" chance="50" min="300000" max="500000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>	
+		<defense name="speed" interval="2000" chance="10" speedchange="550" duration="5000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="50" />
+    <element earthPercent="50" />
+    <element energyPercent="50" />
+    <element deathPercent="50" />
+    <element physicalPercent="50" />
+    <element holyPercent="50" />
+    <element icePercent="50" />
+  </elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+</monster>

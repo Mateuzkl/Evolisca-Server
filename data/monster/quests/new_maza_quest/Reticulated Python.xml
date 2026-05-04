@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Reticulated Python" nameDescription="an Reticulated Python" race="blood" experience="75000" bosses="2" power = "2" speed="990" manacost="390">
+	<health now="200000" max="200000" />
+	<look type="1980" corpse="41162" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="1" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="1" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<attacks>
+		<attack name="fire" interval="2000" range="7" min="-2000" max="-4000">
+			<attribute key="shootEffect" value="flammingarrow" />
+		</attack>
+		<attack name="physical" interval="2000" min="-2000000" max="-2000000">
+			<attribute key="shootEffect" value="arrow" />
+		</attack>
+		<attack name="energy" interval="2000" chance="35" range="7" min="-2000" max="-4000">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+		<attack name="fire" interval="2000" chance="34" range="7" radius="7" target="1" min="-2000" max="-4000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="50" radius="6" target="0" speedchange="-1900" duration="60000">
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="80"/>
+	<elements>
+		<element energyPercent="60"/>
+		<element earthPercent="60"/>	
+		<element holyPercent="60"/>
+		<element deathPercent="60"/>
+		<element icePercent="60"/>
+		<element firePercent="60"/>
+	</elements>
+	<immunities>
+      	<immunity lifedrain="1"/>
+      	<immunity paralyze="1"/>
+      	<immunity outfit="1"/>
+      	<immunity drunk="1"/>
+      	<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Yeeee ha!" />
+		<voice sentence="Your head shall be mine!" />
+		<voice sentence="Your head will be mine!" />
+	</voices>
+    <loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+	</loot>
+</monster>

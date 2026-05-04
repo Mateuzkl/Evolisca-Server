@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Spectral Warlord" nameDescription="a Spectral Warlord" race="blood" experience="3000" skulled="2" looting="1" speed="800">
+	<health now="100000" max="100000" />
+	<look type="1873" corpse="41162"/>
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag ignorespawnboost="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-6000" max="-9000"/>
+		<attack name="Berserk" interval="2000" chance="30" min="-5500" max="-8500"/>
+		<attack name="physical" interval="2000" chance="20" range="7" min="-5000" max="-8500">
+			<attribute key="shootEffect" value="smallstone" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35" />
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+</monster>
+

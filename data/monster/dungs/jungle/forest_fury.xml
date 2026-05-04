@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Forest Fury" nameDescription="a forest fury" race="blood" experience="1000000" dungeon="1" skulled="1" looting="1" speed="550"><!--dungeon, promoted-->
+	<health now="600000" max="600000"/>
+	<look type="569" corpse="0"/>
+	<level min="2500" max="2500"/>
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="2" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-3000" max="-5000" />
+		<attack name="physical" interval="1500" chance="40" radius="4" target="1" range="7" min="-2500" max="-5000">
+			<attribute key="shootEffect" value="huntingspear" />
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="7" min="-3000" max="-5000">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="140"/>
+	<loot>
+
+	</loot>
+</monster>

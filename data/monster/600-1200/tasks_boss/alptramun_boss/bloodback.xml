@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Bloodback" nameDescription="a Bloodback" race="blood" experience="250000" evented = "25" dungeon="1" skulled="1" looting="1" speed="450">
+	<health now="450000" max="450000" />
+	<level min="850" max="850"/>
+	<look type="1039" corpse="41162" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<targetchange interval="2000" chance="11" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag isblockable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-2500" max="-4500"/>
+		<attack name="manadrain" interval="2000" chance="10" length="8" spread="0" min="-2200" max="-4000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="16" radius="4" target="0" min="-3000" max="-4500">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="physical" interval="2000" chance="30" range="7" min="-3500" max="-6000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="25" range="7"  min="-3000" max="-5000">
+			<attribute key="shootEffect" value="huntingspear" />
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="bleedcondition" interval="2000" chance="40" target="1" radius="4" min="-700" max="-900">
+			<attribute key="shootEffect" value="throwingknife" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60">
+		<defense name="healing" interval="2000" chance="15" min="2000" max="4000">
+			<attribute key="areaEffect" value="redspark" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="450" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Death!" />
+		<voice sentence="Come a little closer!" />
+		<voice sentence="The end is near!" />
+	</voices>
+	<loot>
+        <item id="2157" countmax="6" chance="30000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="40407" countmax="3" chance="8000"/><!-- star coins --> 
+        <item id="7385"  countmax="1" chance="1000"/><!-- crimson sword -->
+        <item id="25380" countmax="1" chance="4000"/><!-- talent token -->  
+        <item id="11241" countmax="1" chance="8000"/> <!-- expedition backpack-->
+        <item id="25380" countmax="1" chance="10000"/><!-- talent token -->
+    </loot>
+</monster>

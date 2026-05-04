@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Myra" walkinterval="5000" speechbubble="2" floorchange="0">
+	<health max="100" now="100"/>
+	<look type="140" head="114" body="20" legs="94" feet="0" addons="3" mount="0"/>
+	<interaction talkradius="4" idletime="30">
+	
+
+	<itemlist listid="online_items">
+		<item keywords="blood herb" name="blood herb" id="2798" buyprice="100"/>
+		<item keywords="talon" name="talon" id="2151" buyprice="100"/>
+		<item keywords="small diamond" name="small diamond" id="2145" buyprice="100"/>
+		<item keywords="small sapphire" name="small sapphire" id="2146" buyprice="100"/>
+		<item keywords="small amethyst" name="small amethyst" id="2150" buyprice="100"/>
+		<item keywords="small ruby" name="small ruby" id="2147" buyprice="100"/>		
+		<item keywords="small emerald" name="small emerald" id="2149" buyprice="100"/>	
+		<item keywords="box" name="box" id="1738" buyprice="10000"/>	
+		<item keywords="ice cube" name="ice cube" id="7441" buyprice="10000"/>
+		<item keywords="green cushioned chair" name="green cushioned chair" id="3902" buyprice="10000"/>
+          <item keywords="wooden chair" name="wooden chair" id="3903" buyprice="10000"/>
+          <item keywords="rocking chair" name="rocking chair" id="3904" buyprice="10000"/>
+          <item keywords="sofa chair" name="sofa chair" id="3905" buyprice="10000"/>
+          <item keywords="tusk chair" name="tusk chair" id="3906" buyprice="10000"/>
+          <item keywords="ivory chair" name="ivory chair" id="3907" buyprice="10000"/>
+          <item keywords="small table" name="small table" id="3908" buyprice="10000"/>
+          <item keywords="square table" name="square table" id="3910" buyprice="10000"/>
+          <item keywords="big table" name="big table" id="3911" buyprice="10000"/>
+          <item keywords="stone table" name="stone table" id="3912" buyprice="10000"/>
+          <item keywords="tusk table" name="tusk table" id="3913" buyprice="10000"/>
+          <item keywords="bamboo table" name="bamboo table" id="3914" buyprice="10000"/>
+          <item keywords="drawer" name="drawer" id="3915" buyprice="10000"/>
+          <item keywords="dresser" name="dresser" id="3916" buyprice="10000"/>
+          <item keywords="locker" name="locker" id="3917" buyprice="10000"/>
+          <item keywords="trough" name="trough" id="3918" buyprice="10000"/>
+          <item keywords="barrel" name="barrel" id="3919" buyprice="10000"/>
+          <item keywords="bamboo drawer" name="bamboo drawer" id="3921" buyprice="10000"/>
+          <item keywords="birdcage" name="birdcage" id="3922" buyprice="10000"/>
+          <item keywords="globe" name="globe" id="3923" buyprice="10000"/>
+          <item keywords="table lamp" name="table lamp" id="3924" buyprice="10000"/>
+          <item keywords="telescope" name="telescope" id="3925" buyprice="10000"/>
+          <item keywords="rocking horse" name="rocking horse" id="3926" buyprice="10000"/>
+          <item keywords="pendulum clock" name="pendulum clock" id="3927" buyprice="10000"/>
+          <item keywords="knight statue" name="knight statue" id="3928" buyprice="10000"/>
+          <item keywords="minotaur statue" name="minotaur statue" id="3929" buyprice="10000"/>
+          <item keywords="goblin statue" name="goblin statue" id="3930" buyprice="10000"/>
+          <item keywords="large amphora" name="large amphora" id="3931" buyprice="10000"/>
+          <item keywords="coal basin" name="coal basin" id="3932" buyprice="10000"/>
+          <item keywords="piano" name="piano" id="3933" buyprice="10000"/>
+<item keywords="harp" name="harp" id="3934" buyprice="10000"/>
+<item keywords="indoor plant" name="indoor plant" id="3937" buyprice="10000"/>
+<item keywords="monkey statue" name="monkey statue" id="5086" buyprice="10000"/>
+<item keywords="monkey statue" name="monkey statue" id="5087" buyprice="10000"/>
+<item keywords="monkey statue" name="monkey statue" id="5088" buyprice="10000"/>
+<item keywords="armor rack" name="armor rack" id="6114" buyprice="10000"/>
+<item keywords="weapon rack" name="weapon rack" id="6115" buyprice="10000"/>
+<item keywords="oven" name="oven" id="6372" buyprice="10000"/>
+<item keywords="bookcase" name="bookcase" id="6373" buyprice="10000"/>
+<item keywords="chimney" name="chimney" id="8692" buyprice="10000"/>
+<item keywords="blue tapestry" name="blue tapestry" id="1872" buyprice="10000"/>
+<item keywords="green tapestry" name="green tapestry" id="1860" buyprice="10000"/>
+<item keywords="orange tapestry" name="orange tapestry" id="1866" buyprice="10000"/>
+<item keywords="pink tapestry" name="pink tapestry" id="1857" buyprice="10000"/>
+<item keywords="red tapestry" name="red tapestry" id="1869" buyprice="10000"/>
+<item keywords="white tapestry" name="white tapestry" id="1880" buyprice="10000"/>
+<item keywords="yellow tapestry" name="yellow tapestry" id="1863" buyprice="10000"/>
+<item keywords="small purple pillow" name="small purple pillow" id="1678" buyprice="10000"/>
+<item keywords="small green pillow" name="small green pillow" id="1679" buyprice="10000"/>
+<item keywords="small red pillow" name="small red pillow" id="1680" buyprice="10000"/>
+<item keywords="small blue pillow" name="small blue pillow" id="1681" buyprice="10000"/>
+<item keywords="small orange pillow" name="small orange pillow" id="1683" buyprice="10000"/>
+<item keywords="small turquiose pillow" name="small turquiose pillow" id="1684" buyprice="10000"/>
+<item keywords="small white pillow" name="small white pillow" id="1685" buyprice="10000"/>
+<item keywords="heart pillow" name="heart pillow" id="1685" buyprice="10000"/>
+<item keywords="blue pillow" name="blue pillow" id="1686" buyprice="10000"/>
+<item keywords="red pillow" name="red pillow" id="1687" buyprice="10000"/>
+<item keywords="green pillow" name="green pillow" id="1688" buyprice="10000"/>
+<item keywords="yellow pillow" name="yellow pillow" id="1689" buyprice="10000"/>
+<item keywords="round blue pillow" name="round blue pillow" id="1690" buyprice="10000"/>
+<item keywords="round red pillow" name="round red pillow" id="1691" buyprice="10000"/>
+<item keywords="round purple pillow" name="round purple pillow" id="1692" buyprice="10000"/>
+<item keywords="round turquiose pillow" name="round turquiose pillow" id="1693" buyprice="10000"/>
+<item keywords="small white pillow" name="small white pillow" id="1685" buyprice="10000"/>
+<item keywords="heart pillow" name="heart pillow" id="1685" buyprice="10000"/>
+<item keywords="blue pillow" name="blue pillow" id="1686" buyprice="10000"/>
+<item keywords="red pillow" name="red pillow" id="1687" buyprice="10000"/>
+<item keywords="green pillow" name="green pillow" id="1688" buyprice="10000"/>
+<item keywords="yellow pillow" name="yellow pillow" id="1689" buyprice="10000"/>
+<item keywords="round blue pillow" name="round blue pillow" id="1690" buyprice="10000"/>
+<item keywords="round red pillow" name="round red pillow" id="1691" buyprice="10000"/>
+<item keywords="round purple pillow" name="round purple pillow" id="1692" buyprice="10000"/>
+<item keywords="round turquiose pillow" name="round turquiose pillow" id="1693" buyprice="10000"/>
+<item keywords="oval mirror" name="oval mirror" id="1845" buyprice="10000"/>
+<item keywords="round mirror" name="round mirror" id="1848" buyprice="10000"/>
+<item keywords="edged mirror" name="edged mirror" id="1851" buyprice="10000"/>
+<item keywords="green bed" name="green bed" id="7904" buyprice="10000"/>
+<item keywords="yellow bed" name="yellow bed" id="7905" buyprice="10000"/>
+<item keywords="red bed" name="red bed" id="7906" buyprice="10000"/>
+<item keywords="bed removal" name="bed removal" id="7907" buyprice="10000"/>
+
+  	</itemlist>
+
+	<interact keywords= "hi" focus="1">
+	<keywords>hello</keywords> 	
+		<response>
+			<action name="script">
+				<![CDATA[
+				local info = {
+    npcName = "Myra",
+    currencyId = 3031,
+    currencyValue = getPlayerBalance(cid) + getPlayerMoney(cid),
+    currencyName = getItemInfo(2148).name,
+    currencyNDName = "gold",
+    npcOutfit = {
+         type = getCreatureOutfit(getCreatureByName("Myra")).lookType,
+         head = getCreatureOutfit(getCreatureByName("Myra")).lookHead,
+         body = getCreatureOutfit(getCreatureByName("Myra")).lookBody,
+         legs = getCreatureOutfit(getCreatureByName("Myra")).lookLegs,
+         feet = getCreatureOutfit(getCreatureByName("Myra")).lookFeet,
+         addons = getCreatureOutfit(getCreatureByName("Myra")).lookAddons,
+         mount = getCreatureOutfit(getCreatureByName("Myra")).lookMount
+    }
+}
+
+doSendPlayerExtendedOpcode(cid,230, json.encode({action = "NPCInfo", data = info}))
+					selfSay("Hello. I sell decoration items like blood herbs, coconuts, talons, small diamonds, sapphires, amethysts, rubies, emeralds, ice cube, panda bear, teddy bear, burning Heart, chairs, tables, plants, containers, pillows, tapestries and more, just say {trade}.!", cid)
+
+					if(isSorcerer(cid) or isDruid(cid)) then
+						_state.topic = 1
+					elseif(isKnight(cid)) then
+						_state.topic = 3
+					else
+						_state.topic = 2
+					end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="trade" topic="1">
+	<list>online_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="trade" topic="2">
+	<list>online_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="trade" topic="3">
+	<list>online_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact event="onPlayerShopBuy">
+		<response>
+			<action name="price" value="|BUYPRICE|"/>
+			<action name="script">
+			<![CDATA[
+				if(canPay(cid, _state.amount * _state.price)) then
+					local count = 0
+					for count=0, _state.amount-1 do
+						local result = doPlayerAddItem(cid, _state.itemid, _state.subtype, 0)
+
+						if(not result) then
+							if(count == 0) then
+								selfSay("Sorry, but you don't have room to take it.", cid)
+								return
+							else
+								selfSay("I've sold some for you, but it seems you can't carry more than this. I won't take more money than necessary.", cid)
+								doPay(cid, count * _state.price)
+								return
+							end
+						end
+					end
+
+					doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "You have bought ".._state.amount.."x "..getItemNameById(_state.itemid).." for ".._state.price * _state.amount.." gold coins.")
+					local golden_account_price = _state.price * _state.amount - (((_state.price * _state.amount) *10)/100)
+					if isGoldenAccount(cid) then
+					doPay(cid, golden_account_price)
+					else
+					doPay(cid, _state.price * _state.amount)
+					end
+					local info = {
+                    currencyValue = getPlayerBalance(cid) + getPlayerMoney(cid)
+                     }
+					doSendPlayerExtendedOpcode(cid,230, json.encode({action = "CurrencyUpdate", data = info}))
+				else
+					selfSay("Sorry, you do not have enough gold.", cid)
+				end
+			]]>
+			</action>
+		</response>
+	</interact>
+
+	<interact keywords="no" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[  
+		selfSay("Well, was a pleasure talking to you. Come back if you change your mind", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact event="onPlayerShopClose" focus="0">
+		<response text="It was a pleasure to help you."/>
+	</interact>
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[  
+		selfSay("Good bye!", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

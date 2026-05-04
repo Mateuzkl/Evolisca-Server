@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Stonecracker" nameDescription="Stonecracker" race="blood" experience="160000" evented = "25" speed="450" dungeon="1" skulled="1" looting="1" manacost="0">
+	<health now="320000" max="320000" />
+	<level min="750" max="750"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<look type="55" corpse="41162" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-3000" max="-4500" />
+		<attack name="physical" interval="2000" chance="45" range="7" min="-4500" max="-8000">
+			<attribute key="shootEffect" value="largerock" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="speed" interval="2000" chance="10" speedchange="360" duration="4000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="healing" interval="2000" chance="10" min="1500" max="3500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="HUAHAHA!" />
+	</voices>
+	<loot>
+        <item id="2157" countmax="2" chance="30000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="5930" countmax="1" chance="100000" /><!-- behemoth claw --> 
+        <item id="40407" countmax="3" chance="8000"/><!-- star coins -->
+        <item id="7385" countmax="1" chance="2300"/><!-- crimson sword -->
+        <item id="15546" countmax="1" chance="1000"/><!-- four-leaf clovers (lady bug mount) -->
+        <item id="2385" countmax="1" chance="1000"/><!-- sabre (for pirate outfit) -->
+        <item id="25380" countmax="1" chance="3000"/><!-- talent token --> 
+        <item id="11241" countmax="1" chance="8000"/> <!-- expedition backpack-->
+
+    </loot>
+</monster>

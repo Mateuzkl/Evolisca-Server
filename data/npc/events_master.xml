@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Events Master" script="data/npc/scripts/Event_Master.lua" walkinterval="2000" floorchange="0">
+<health now="100" max="100"/>
+<look type="128" head="133" body="133" legs="133" feet="133" addons="3"/>
+<parameters>
+ <parameter key="message_greet" value="Hello |PLAYERNAME|.I am the Events Master. If you want to exchange your event tokens for items, please say {trade}. Is there anything else you desire?."/>
+        </parameters>
+</npc>

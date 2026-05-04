@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Azure Dragon" nameDescription="an azure dragon" race="undead" experience="65000" evented = "4" skulled="1" looting="1" speed="430">
+	<health now="85000" max="85000"/>
+	<level min="950" max="1020"/>
+	<look type="248" corpse="41162"/>
+	<targetchange speed="4000" chance="20"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag staticattack="85"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+		<flag respenpercent="15"/>
+	</flags>
+	<script>
+       <event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1500" max="-2300"/>
+		<attack name="ice" interval="1800" chance="60" range="6" min="-1300" max="-2500">
+			<attribute key="shootEffect" value="ice"/>
+			<attribute key="areaEffect" value="iceattack"/>
+		</attack> 
+		<attack name="ice" interval="2000" chance="40" radius="4" target="0" min="-1400" max="-2600">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack>
+		<attack name="ice" interval="2000" chance="40" length="7" spread="3" min="-1350" max="-2440">
+			<attribute key="areaEffect" value="icetornado"/>
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35">
+		<defense name="speed" interval="2000" chance="10" speedchange="700" duration="3000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>	
+	<voices interval="2000" chance="10">
+		<voice sentence="Screeech!"/>
+	</voices>
+   	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="4" chance="3500"/><!-- Platinum Coin -->
+		<item id="5741" chance="1200" /><!-- skull helmet -->
+		<item id="2645" chance="1325" /><!-- steel boots -->
+		<item id="11302" chance="600" /><!-- zaoan helmet -->
+		<item id="11301" chance="600" /><!-- zaoan armor -->
+		<item id="11304" chance="600" /><!-- zaoan legs -->
+		<item id="11303" chance="1550" /><!-- zaoan shoes -->
+		<item id="11356" chance="750" /><!-- Zaoan robe -->
+		<item id="11117" chance="450" /><!-- crystal boots -->
+		<item id="12607" chance="500" /><!-- elite draken mail -->
+		<item id="9931" chance="1351" /><!-- coconut shoes -->
+		<item id="8887" chance="450" /><!-- frozen plate -->
+		<item id="2520" chance="800" /><!-- demon shield --> 
+		<item id="8891" chance="1200" /><!-- paladin armor -->
+		<item id="2522" chance="500" /><!-- great shield -->
+		<item id="8889" chance="710" /><!-- skullcracker armor -->
+		<item id="40407" chance="25"/><!-- star coins -->
+	</loot>
+</monster>

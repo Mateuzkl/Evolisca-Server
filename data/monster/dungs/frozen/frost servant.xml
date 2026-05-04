@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Frost Servant" nameDescription="a dungeon monster" race="blood" experience="400000" dungeon="1" skulled="1" looting="1" speed="600"><!--dungeon, promoted-->
+	<health now="220000" max="220000"/>
+	<look type="554" corpse="0"/>
+	<level min="1500" max="1500"/>
+	<targetchange interval="5000" chance="15"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="75"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	
+	<attacks>
+		<attack name="melee" interval="2000" min="-2000" max="-4000"/>
+		<attack name="ice" interval="2000" chance="15" range="5" target="1" radius="2" min="-2000" max="-4000">
+			<attribute key="shootEffect" value="ice"/>
+			<attribute key="areaEffect" value="giantice"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="20" radius="2" target="1" min="-2700" max="-4100">
+            <attribute key="shootEffect" value="largerock" />
+            <attribute key="areaEffect" value="stones" />
+        </attack>
+		<attack name="bleedcondition" interval="2000" chance="10" radius="3" target="0" min="-2600" max="-4100">
+            <attribute key="areaEffect" value="giantice" />
+        </attack>
+	</attacks>
+	
+	<defenses armor="75" defense="80"/>
+	
+	<loot>
+
+	</loot>
+</monster>

@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Shetos" hidehealth="0" floorchange="0" walkinterval="0">
+<health now="100" max="100" /> 
+<look type="273" head="114" body="94" legs="114" feet="94" addons="3"/>
+<voices>
+<voice text="How about a magic trick?" interval2="380" margin="30" type="1"/>
+</voices>
+
+<interaction range="3" idletime="30">
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[    
+			local state = getCreatureStorage(cid, 678843)
+			if(state <= 0) then 
+					selfSay("Hello! It's time for fun. I will ask you to guess a number from 1 to 10, and you should choose the number that's on my mind. Do you want it? ({yes}/{no})", cid)
+					_state.topic = 2 
+				else
+					selfSay("Why so serious?", cid)
+					_state.isidle = true 					
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+		
+	<interact keywords="yes" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Lets play a game. I will think about a number between 1 and 10, if you will guess this number you won. Each try will cost you 500 star coins, and i will think about different number each time. Are you ready? ({yes}/{no})", cid)
+			_state.topic = 3
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="3">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		if(getPlayerItemCount(cid, 40407) >= 500) then
+		doPlayerRemoveItem(cid, 40407, 500)
+			local value = math.random(1,10)
+			doCreatureSetStorage(cid, 678844, value)
+			selfSay("Okay! I'm done, guess the number! ({1}/{2}/{3}/{4}/{5}/{6}/{7}/{8}/{9}/{10})", cid)
+			_state.topic = 4
+		else
+			selfSay("And where is the coins?!", cid)
+			_state.isidle = true 
+		end
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="1" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 1) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				 doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="2" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 2) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="3" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 3) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="4" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 4) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="5" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 5) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="6" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 6) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="7" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 7) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="8" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 8) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="9" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 9) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="10" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			local real = getCreatureStorage(cid, 678844)
+			if(tonumber(real) == 10) then
+				selfSay("Congratulations, you have obtained 2 talent point", cid)
+				doGratz(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 18516, 1, true) -- golem wrench
+				doCreatureSetStorage(cid, 678843, 1)
+				_state.isidle = true 
+			else
+				selfSay("Nooo! You were wrong! It's "..real..". Want to try once again? ({yes}/{no})", cid)
+				_state.topic = 3
+			end
+			 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="3">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Come on! This will be fun!", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("March, march, march, march!", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+</interaction>
+</npc> 

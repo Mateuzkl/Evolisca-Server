@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Crystal Wolf" nameDescription="a Crystal Wolf" race="blood" experience="20000000" evented = "25" skulled="2" looting="1" damagereduction="5" damagepenetration="5" speed="780">
+	<health now="15000000" max="15000000" />
+	<look type="390" corpse="41162" />
+	<targetchange interval="4000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="1" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	
+	<attacks>
+		<attack name="ice" interval="1500" range="5" target="1" min="-7000" max="-13000">
+            <attribute key="shootEffect" value="ice"/>
+            <attribute key="areaEffect" value="poff"/>
+        </attack>
+		<attack name="ice" interval="2000" chance="45" range="7" target="1" min="-7000" max="-13000">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="gaz'haragoth iceball" interval="2000" chance="40" min="-7000" max="-14000"/>
+		<attack name="physical" interval="2000" chance="15" radius="2" target="0" min="-8000" max="-15500">
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+		<attack name="ranged_stun_stone" interval="2000" chance="10" range="5"/>
+	</attacks> 
+	<defenses armor="55" defense="55">
+	<defense name="healing" interval="1000" chance="10" min="15000" max="20200">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		</defenses>
+	<elements>
+		<element firePercent="30"/>
+		<element deathPercent="30"/>
+		<element icePercent="30"/>
+		<element energyPercent="30"/>
+		<element holyPercent="30"/>
+		<element physicalPercent="30"/>
+	</elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	
+	<loot>
+		<item id="13536" countmax="1" chance="100000"/><!-- crystal coin-->
+	</loot>
+</monster>

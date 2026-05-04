@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Toxarion" nameDescription="a Toxarion" race="undead" experience="1100000" evented = "25" dungeon="1" skulled="1" looting="1" speed="680">
+	<health now="25000000" max="25000000" />
+	<look type="2427" corpse="41162" />
+	<level min="2500" max="2500"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<targetchange interval="5000" chance="20" />
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-18000" max="-25000" />
+		<attack name="physical" interval="2000" chance="20" range="7" min="-18000" max="-25000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" length="8" spread="0" min="-20000" max="-28000">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" length="7" spread="3" min="-16000" max="-27000">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="4" target="0" min="-24000" max="-26000">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60">
+		<defense name="healing" interval="2000" chance="15" min="15000" max="20000">
+			<attribute key="areaEffect" value="redspark" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="450" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+        <item id="2157" countmax="5" chance="85000"/><!-- crystal coins -->
+        <item id="2160" countmax="90" chance="99000"/><!-- meat -->
+        <item id="7385" countmax="1" chance="2000"/><!-- crimson sword -->
+        <item id="8888;2500;2472;8885;8884" chance="30000" /><!-- armors -->
+		<item id="3983;2495;2469;7894" chance="22000" /><!-- legs -->
+		<item id="5462;2644;11118;11240" chance="12000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="2537;2514;2499" chance="10000" /><!-- shields amd helmet -->
+		<item id="40407" countmax="5" chance="9000"/><!-- star coins -->
+		<item id="41060;36510;41298;41294;42139;41272" countmax="1" chance="60000"/> <!-- dolls (outfit_birds_wings_aura_mount_shader)-->
+		<item id="41592" countmax="1" chance="1200"/><!-- soulset token -->
+		<item id="22397;22396;28999;46139;46137;42183" countmax="1" chance="12000"/> <!-- for Cosmetics system (dream matter ** cluster of solaces ** fairy wings ** aura coin ** shader token ** birds coin)-->
+		<item id="36158" countmax="1" chance="2500"/><!-- horse figurine -->
+		<item id="25380" countmax="2" chance="100000"/><!-- talent token -->
+ <item id="41460;41461;41462;41463;41464;22424" countmax="1" chance="45000"/><!-- thorn set -->
+ <item id="12647;40860;40951;24684;41022;40851;13529;41241;41197;40852;41046;41048" countmax="1" chance="30000" /><!-- dolls and new items --> 
+
+    </loot>
+</monster>

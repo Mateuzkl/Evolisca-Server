@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wings> 
+	<wing id="1" clientid="1421" name="Ember Wings" premium="no" speed="20" /> 
+	<wing id="2" clientid="1647" name="Space Wings" premium="no" speed="20" /> 
+	<wing id="3" clientid="1462" name="Demonic Skull Wings" premium="no" speed="20" /> 
+	<wing id="4" clientid="1571" name="Spotted Wings" premium="no" speed="20" /> 
+	<wing id="5" clientid="1448" name="Fires Embrace Wings" premium="no" speed="20" />
+	<wing id="6" clientid="1449" name="Smokey Clouds Wings" premium="no" speed="20" />
+	<wing id="7" clientid="1570" name="Skeletal Wings" premium="no" speed="20" />
+	<wing id="8" clientid="1579" name="Archangel Wings" premium="no" speed="20" />
+	<wing id="9" clientid="1454" name="Shadow Hands Wings" premium="no" speed="20" />
+	<wing id="10" clientid="1563" name="Boned Dragon Wings" premium="no" speed="20" />
+	<wing id="11" clientid="1562" name="Feathered Wings" premium="no" speed="20" />
+	<wing id="12" clientid="1555" name="Charged Wings" premium="no" speed="20" />
+	<wing id="13" clientid="1566" name="Feather Tipped Fairy Wings" premium="no" speed="20" />
+	<wing id="14" clientid="1474" name="Blood Horns Wings" premium="no" speed="20" />
+	<wing id="15" clientid="1472" name="Enchanted Twig Wings" premium="no" speed="20" />
+	<wing id="16" clientid="1511" name="Hellcore Wings" premium="no" speed="20" />
+	<wing id="17" clientid="1525" name="Ancient Wings" premium="no" speed="20" />
+	<wing id="18" clientid="1500" name="Magma Wings" premium="no" speed="20" />
+	<wing id="19" clientid="1512" name="Butterfly Wings" premium="no" speed="20" />
+	<wing id="20" clientid="1524" name="Angel Wings" premium="no" speed="20" /> <!-- from npc Sara-->
+	<wing id="21" clientid="2154" name="Parrot Wings" premium="no" speed="20" /> <!-- from Mine dung-->
+	<wing id="22" clientid="1594" name="Red Diamond Wings" premium="no" speed="20" />
+	<wing id="23" clientid="1592" name="Energy Wings" premium="no" speed="20" />
+	<wing id="24" clientid="1588" name="Bora Wings" premium="no" speed="20" /> <!-- from event token npc-->
+	<wing id="25" clientid="1590" name="Green Crystal Wings" premium="no" speed="20" /> <!-- from dungeon 2500-->
+	<wing id="26" clientid="1540" name="Golden Wings" premium="no" speed="20" /> <!-- from store and doll-->
+	<wing id="27" clientid="1522" name="Menelaus blue Wings" premium="no" speed="20" /> <!-- from store-->
+	<wing id="28" clientid="1523" name="Chocolate Wings" premium="no" speed="20" /> <!-- from store-->
+	<wing id="29" clientid="1456" name="Rainbow Wings" premium="no" speed="20" /> <!-- from dung 3.5k-->
+	<wing id="30" clientid="1461" name="Electromagnetic Wings" premium="no" speed="20" /> <!-- from dungeon 3000-->
+	<wing id="31" clientid="1452" name="Electric Wings" premium="no" speed="20" />
+	<wing id="32" clientid="1601" name="Steel Wings" premium="no" speed="20" /> <!-- from dungeon npc for tokens-->
+</wings>

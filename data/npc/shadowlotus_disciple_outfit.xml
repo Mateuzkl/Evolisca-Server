@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Tailor" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="1919" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.shadowlotus_disciple_mission)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("If you are interested in proceeding with me, please say ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+			local count = getCreatureStorage(cid, PlayerStorageKeys.shadowlotus_disciple_task_kill_count)
+				selfSay("You still haven't killed 60000 barbarians, you have killed "..count.."", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.shadowlotus_disciple_mission, 5)
+				addAttributePoint(cid)
+				doPlayerAddOutfitId(cid, 64, 1)
+				selfSay("Congratulations! You got talent point and unlocked first Shadowlotus Disciple addon.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("You are interested? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 800x ice flower seedss (dropped by Crystal Spider), and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.shadowlotus_disciple_mission, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 15271) >= 800) then
+				doPlayerRemoveItem(cid, 15271, 800)
+				doCreatureSetStorage(cid, PlayerStorageKeys.shadowlotus_disciple_mission, 2)
+				doCreatureSetStorage(cid, PlayerStorageKeys.shadowlotus_disciple_outfit_unlock, 1)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 28663, 1)
+				doGratz(cid)
+				selfSay("Congratulations! You got present, a talent point and You have unlocked Shadowlotus Disciple outfit.", cid)
+			else
+				selfSay("You need to bring me 800x ice flower seedss (dropped by Crystal Spider).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.shadowlotus_disciple_mission, 3)
+			selfSay("Kill 60000 of barbarians, be careful on yourself.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Bring me 1x runic ice shield(dropped by Chillax) .", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.shadowlotus_disciple_mission, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 21697) >= 1) then
+				doPlayerRemoveItem(cid, 21697, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.shadowlotus_disciple_mission, 7)			
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You got 2 talent point and unlocked second Shadowlotus Disciple addon.", cid)
+				doGratz(cid)
+				doPlayerAddOutfitId(cid, 64, 2)
+				_state.isidle = true 
+			else
+				selfSay("Bring me 1x runic ice shield(dropped by Chillax).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

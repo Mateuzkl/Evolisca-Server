@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Ghemour" walkinterval="2000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="128" mount="522" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					local state = getCreatureStorage(cid, PlayerStorageKeys.steelbeak_mount_npc)
+						if(state == -1) then
+							selfSay("Hello "..getCreatureName(cid)..". I'm the local voodoomaster, i'm taming steelbeaks for the rituals. ({mount})", cid)
+							_state.topic = 1
+						elseif(state == 1) then
+							selfSay("You got all needed ingridients? ({yes}/{no})", cid)
+							_state.topic = 3
+						end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="mount" topic="1">
+		<response>
+			<action name="script">
+			<![CDATA[     
+				selfSay("I need some ingredients for the quest teleport. Can you get them for me? ({yes}/{no})", cid)				
+				_state.topic = 2
+			]]> 
+			</action>
+		</response>
+	</interact>
+		
+	<interact keywords="yes" topic="2">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Great, bring me 75 nail. You will need to kill alot of steelbeaks to get those. I will wait for you here...", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.steelbeak_mount_npc, 1)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="3">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			if(getPlayerItemCount(cid, 8309) >= 75) then
+				doPlayerRemoveItem(cid, 8309, 75)
+				doCreatureSetStorage(cid, PlayerStorageKeys.steelbeak_mount_npc, 2)
+				addAttributePoint(cid)
+				selfSay("Congratulations! Now you can enter Steelbeak mount quest.", cid)
+				doGratz(cid)
+			else
+				selfSay("Are you trying to trick me? We made a deal. 75 nail no more, no less. Come back when you got it.", cid)
+			end
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="no">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Ohhh, I guess you dont want the mount then, comne back if you change your mind.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+		
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Bye!", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>
+
+
+
+
+
+
+

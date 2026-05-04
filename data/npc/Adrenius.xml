@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Adrenius" script="data/npc/scripts/Dungeon_Master.lua" walkinterval="2000" floorchange="0">
+<health now="100" max="100"/>
+<look type="634" head="125" body="154" legs="155" feet="133" addons="3"/>
+<parameters>
+ <parameter key="message_greet" value="Hello |PLAYERNAME|.I am the Dungeon Master. Would you like to challenge my dungeon? Say {dungeon} or we can negotiate a trade using your dungeon tokens {trade}. Is there anything else you desire?."/>
+        </parameters>
+</npc>

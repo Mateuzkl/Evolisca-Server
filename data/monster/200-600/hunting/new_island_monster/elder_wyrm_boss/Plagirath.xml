@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Plagirath" nameDescription="a plagirath" race="blood" experience="160000" evented = "25" speed="450" dungeon="1" skulled="1" looting="1" manacost="0">
+	<health now="320000" max="320000" />
+	<look type="862" head="133" body="133" legs="133" feet="133" addons="3" corpse="41162" />
+	<level min="750" max="750"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="85" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-3000" max="-4500" />
+		<attack name="manadrain" interval="2000" chance="15" range="7" radius="4" min="-4000" max="-8800">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="10" length="8" spread="0" min="-4050" max="-8200">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="death" interval="2000" chance="20" range="7" min="-5000" max="-8524">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" target="0" length="8" spread="0" min="-5300" max="-8050">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="3000" max="6000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="5" />
+		<element deathPercent="5" />
+		<element holyPercent="5" />
+		<element firePercent="5" />
+		<element energyPercent="5" />
+		<element icePercent="5" />
+	</elements>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="BOOOOOOOMMM!!!!!" yell="1" />
+		<voice sentence="WITHER AND DIE" />
+		<voice sentence="DEATH AND DECAY" />
+		<voice sentence="I CAN SENSE YOUR BODIES ROOTING!" />
+	</voices>
+	<loot>
+        <item id="2157" countmax="2" chance="100000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="2160" countmax="30" chance="100000"/><!-- crystal coin -->
+        <item id="40407" countmax="3" chance="10000"/><!-- star coins -->
+        <item id="7385" countmax="1" chance="2300"/><!-- crimson sword -->
+        <item id="25380" countmax="1" chance="3000"/><!-- talent token --> 
+         <item id="11241" countmax="1" chance="8000"/> <!-- expedition backpack-->
+    </loot>
+</monster>

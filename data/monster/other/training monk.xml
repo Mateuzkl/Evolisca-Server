@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <monster name="Trainer" nameDescription="a Trainer" race="blood" evented="30" experience="0" speed="0" manacost="0">
+  <health now="99990000" max="99990000"/>
+  <look type="57" head="114" addons="3" body="94" legs="114" feet="114" corpse="3058"/>
+  <targetchange interval="60000" chance="0"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="1"/>
+    <flag canpushitems="1"/>
+    <flag staticattack="50"/>
+    <flag lightlevel="0"/>
+    <flag lightcolor="0"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2500" min="0" max="-1"/>
+  </attacks>
+  <defenses armor="0" defense="0">
+    <defense name="healing" interval="1000" chance="100" min="24000000" max="24000000"/>
+  </defenses>
+  <immunities>
+    <immunity invisible="1"/>
+  </immunities>
+  <loot>
+    <item id="2148" countmax="20" chance="100000"/><!-- gold coin -->
+    <item id="1949" chance="10000"/><!-- scroll -->
+    <item id="2467" chance="10000"/><!-- leather armor -->
+    <item id="2642" chance="6666"/><!-- sandals -->
+    <item id="1987" chance="100000"><!-- bag -->
+      <inside>
+        <item id="2044" chance="6666"/><!-- lamp -->
+        <item id="2689" countmax="3" chance="20000"/><!-- bread -->
+        <item id="2401" chance="3333"/><!-- staff -->
+        <item id="2166" chance="1428"/><!-- power ring -->
+      </inside>
+    </item>
+  </loot>
+</monster>

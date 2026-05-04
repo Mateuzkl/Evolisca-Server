@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Zaurash" nameDescription="a Zaurash" race="venom" experience="3500000" speed="950" manacost="0">
+	<health now="3000000" max="3000000"/>
+	<look type="238" corpse="" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="85" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-17000" max="-23000" poison="150" />
+		<attack name="earth" interval="2000" chance="20" range="7" min="-17000" max="-23000">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="15" target="0" radius="7" range="7" min="-2400" max="-4940">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" radius="3" target="0" min="-17000" max="-23000">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" length="8" spread="3" speedchange="-700" duration="15000">
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60">
+		<defense name="healing" interval="2000" chance="10" min="1280" max="2350">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="30" />
+    <element earthPercent="30" />
+    <element energyPercent="30" />
+    <element deathPercent="30" />
+    <element physicalPercent="30" />
+    <element holyPercent="30" />
+    <element icePercent="30" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Blubb" />
+		<voice sentence="Blubb Blubb" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="5899;12401;9967" countmax="1" chance="3000"/><!-- turtle shell and bamboo stick and glob of acid slimes -->
+		<item id="8888;2500;2472;8885;8884;3983;2495;2469;7894" countmax="1" chance="3000" /><!-- armors -->
+		<item id="5462;2644;11118;11240;2537;2514;2499" countmax="1" chance="2000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="25380" countmax="1" chance="10"/><!-- talent token -->
+		<item id="40407" countmax="1" chance="25"/><!-- star coins -->
+	</loot>
+</monster>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Gazer Spectre" nameDescription="a Gazer Spectre" race="blood" experience="1200000" speed="800">
+	<health now="750000" max="750000"/>
+	<look type="1119" head="133" body="133" legs="133" feet="133" corpse="" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+	<attack name="melee" interval="2000" min="-5500" max="-9000" />
+		<attack name="energy" interval="2000" chance="30" range="7" target="1" min="-5500" max="-10000" >
+			<attribute key="areaEffect" value="energyarea"/>
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="25" target="1" range="7" radius="3" min="-5500" max="-8500">
+			<attribute key="areaEffect" value="energyarea"/>		
+			<attribute key="shootEffect" value="energyball"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="40" length="8" spread="0" min="-6000" max="-11000">
+			<attribute key="areaEffect" value="energyarea"/>
+		</attack>
+	</attacks>
+	<defenses armor="68" defense="68"/>
+	<elements>
+		<element deathPercent="30"/>
+		<element holyPercent="30"/>
+		<element firePercent="30"/>
+		<element icePercent="30"/>
+		<element energyPercent="30"/>
+		<element earthPercent="30"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="Encounter the flames of destiny!" />
+		<voice sentence="Fire and destruction!" yell="1" />
+		<voice sentence="I will end your torment. Do not run, little mortal." />
+		<voice sentence="Join me, brothers, for a BLOODY FRENZY!" />
+	</voices>
+	<loot>
+
+	</loot>
+</monster>

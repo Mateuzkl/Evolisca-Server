@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Demodras" nameDescription="a demodras" race="blood" experience="45000" speed="350" evented = "25" manacost="0" dungeon="1" skulled="1" looting="1">
+	<health now="80000" max="80000"/>
+	<level min="160" max="160"/>
+	<look type="204" head="0" body="0" legs="0" feet="0" corpse="41162"/>
+	<targetchange interval="2000" chance="5"/>
+	 <levelconfig experience="250" health="100" damage="100" speed="50" />
+	<strategy attack="70" defense="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+		<flag lootmessage="1"/>
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+    <attack name="melee" interval="2000" min="-350" max="-800"/>
+		<attack name="fire" interval="2000" chance="20" range="5" radius="4" target="1" min="-400" max="-1000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" length="8" spread="3" min="-850" max="-1700">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="30">
+		<defense name="healing" interval="2000" chance="15" min="500" max="1100">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Dragon" interval="1000" chance="17" max="2"/>
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="ZCHHHHH" yell="1"/>
+		<voice sentence="I WILL SET THE WORLD IN FIRE!" yell="1"/>
+		<voice sentence="I WILL PROTECT MY BROOD!" yell="1"/>
+	</voices>
+	<loot>
+        <item id="2160" countmax="20" chance="85000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="40407" countmax="2" chance="5000"/><!-- star coins -->
+        <item id="5919;10020" countmax="1" chance="3000"/> <!-- red dragon claw-->   
+    </loot>
+</monster>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Emberflare" nameDescription="a emberflare" race="blood" experience="20000000" evented = "25" skulled="2" looting="1" damagereduction="5" damagepenetration="5" speed="780">
+	<health now="15000000" max="15000000" />
+	<look type="1152" corpse="41162" />
+	<targetchange interval="4000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-5000" max="-9000"/>
+		<attack name="lifedrain" interval="2000" chance="35" length="8" spread="0" min="-3000" max="-6000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="34" range="7" radius="7" target="1" min="-7000" max="-14000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" target="1" radius="4" min="-8000" max="-12000">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="energy strike" interval="2000" chance="10" range="1" min="-8000" max="-11000">
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="20" min="6500" max="9000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="invisible" interval="2000" chance="15" duration="4000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="30"/>
+		<element deathPercent="2"/>
+		<element icePercent="2"/>
+		<element energyPercent="2"/>
+		<element holyPercent="2"/>
+		<element physicalPercent="2"/>
+	</elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Munch munch munch!" />
+	</voices>
+</monster>

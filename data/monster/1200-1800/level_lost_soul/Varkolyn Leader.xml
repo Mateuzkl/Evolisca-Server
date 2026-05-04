@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Varkolyn Leader" nameDescription="Varkolyn Leader" race="fire" experience="100000000" speed="800" power = "10" damagereduction="10" damagepenetration="15" evented = "25" skulled="2" looting="1">
+	<health now="99000000" max="99000000"/>
+	<look type="2415"  corpse="41162" />
+	<targetchange interval="5000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	    <script>
+	    <event name="RewardChestDeath"/>
+	    <event name="mechanics"/>
+	    <event name="first_boss_kill_talent"/>
+  </script>
+		<attacks>
+		<attack name="melee" interval="1000" min="-22000" max="-30000" />
+		<attack name="ice" interval="2000" chance="45" range="7" radius="7" target="1" min="-22000" max="-35000">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="death" interval="2000" chance="13" length="8" spread="3" min="-22000" max="-39000">
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+		<attack name="death" interval="2000" chance="19" range="7" target="1" radius="6" min="-20000" max="-33000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="fire" interval="1000" chance="30" length="8" spread="0" min="-22000" max="-35000">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="1000" chance="35" length="8" spread="0" min="-21000" max="-30000">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="20" range="7" radius="5" target="0" min="-22000" max="-33000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="75">
+		<defense name="healing" interval="1000" chance="35" min="40000" max="60000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		    <defense name="speed" interval="4000" chance="80" speedchange="700" duration="6000">
+      <attribute key="areaEffect" value="redshimmer" />
+    </defense>
+	</defenses>
+  <elements>
+    <element firePercent="10" />
+    <element earthPercent="10" />
+    <element energyPercent="10" />
+    <element deathPercent="10" />
+    <element physicalPercent="10" />
+    <element holyPercent="10" />
+    <element icePercent="10" />
+  </elements>
+  <immunities>
+    <immunity paralyze="1" />
+    <immunity invisible="1" />
+  </immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="BOW TO THE POWER OF THE RUTHLESS SEVEN!" yell="1" />
+		<voice sentence="DESTRUCTION!" yell="1" />
+		<voice sentence="CHAOS!" yell="1" />
+		<voice sentence="DEATH TO ALL!" yell="1" />
+	</voices>
+</monster>

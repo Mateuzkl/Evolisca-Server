@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Seth" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="2190" addons="3"/>
+	<interaction talkradius="4" idletime="10">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.demon_outfit_missions_check)
+			if(state <= 0) then 
+				selfSay("Hello "..getCreatureName(cid).." do you want to start? ({yes})", cid)
+				_state.topic = 1
+				elseif(state == 1) then
+			    selfSay("Do you forget my task? ({yes})", cid)
+				_state.topic = 1
+			elseif(state == 2) then
+			    selfSay("You unlocked The Demon outfit. Are you ready for your next mission? ({yes})", cid)
+				addAttributePoint(cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.the_demon_outfit_unlock, 1)	
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You aren't brave enough to kill Dreadlord Azazel. Sorry for you.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				selfSay("Congratulations! You have unlocked first The Demon addon.", cid)
+				addAttributePoint(cid)
+				doPlayerAddOutfitId(cid, 87, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.demon_outfit_missions_check, 5)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("lets start the last mission? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you killed 3000 dark sorcerer? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Here in the demon's cave, they always say, be strong to become one of us. You have to prove your bravery by eating a rotten heart. You can obtain it from demons, but it appears to be very rare because demons always consume the hearts.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.demon_outfit_missions_check, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+	
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.demon_outfit_missions_check, 3)
+			selfSay("Now, you have to fight Dreadlord Azazel five times to prove your bravery to him.", cid)
+			registerCreatureEvent(cid, "dreadlord_azazel_boss")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("last thing kill 3000 Dark Sorcerer and come back to me", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.demon_outfit_missions_check, 6)
+			registerCreatureEvent(cid, "dark_sorcerer_mission")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getCreatureStorage(cid, PlayerStorageKeys.demon_outfit_dark_sorcerer_check) >= 1) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.demon_outfit_missions_check, 7)		
+				addAttributePoint(cid)
+				doPlayerAddOutfitId(cid, 87, 2)
+				doGratz(cid)
+				selfSay("Congratulations! You have unlocked second The Demon addon.", cid)
+				_state.isidle = true 
+			else
+				selfSay("You have to kill 3000 Dark Sorcerer,and you killed "..getCreatureStorage(cid, PlayerStorageKeys.demon_outfit_dark_sorcerer_count).."/3000.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

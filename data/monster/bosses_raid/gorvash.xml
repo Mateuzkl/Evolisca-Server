@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Gorvash" nameDescription="gorvash" race="fire" experience="3000000" speed="880" evented = "25" skulled="2" looting="1" damagereduction="20" damagepenetration="30" manacost="0">
+	<health now="800000000" max="800000000"/>
+	<look type="2110" corpse="41162"/>
+	<targetchange interval="2000" chance="10"/>
+	<strategy attack="65" defense="20"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="gorvash_level_gain"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-60000" max="-75000"/>
+		<attack name="manadrain" interval="2000" chance="35" range="7" min="-50000" max="-72000">
+			<attribute key="shootEffect" value="energy"/>
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="35" range="7" radius="7" target="1" min="-55800" max="-78900">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="14" range="7" min="-55000" max="-78000">
+			<attribute key="shootEffect" value="energyball"/>
+			<attribute key="areaEffect" value="energyarea"/>
+		</attack>
+		<attack name="death" interval="1000" chance="11" length="8" spread="0" min="-55000" max="-76000">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" length="8" spread="0" min="-51000" max="-75850">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="frostbite_leviathan_tp" interval="5000" chance="25"/>
+		<attack name="frostbite leviathan death" interval="2000" chance="20"/>
+        <attack name="gaz'haragoth iceball" interval="2000" chance="24" min="-85000" max="-118000"/>
+	</attacks>
+	<defenses armor="65" defense="80">
+		<defense name="healing" interval="1000" chance="15" min="15000" max="25000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="healing" interval="1000" chance="25" min="10000" max="18000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="60"/>
+		<element deathPercent="60"/>
+		<element icePercent="60"/>
+		<element energyPercent="60"/>
+		<element holyPercent="60"/>
+		<element physicalPercent="60"/>
+	</elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="COME HERE! FREE ITEMS FOR EVERYONE!" yell="1"/>
+		<voice sentence="BOW TO THE POWER OF THE RUTHLESS SEVEN!"/>
+		<voice sentence="Slay your friends and I will spare you!" yell="1"/>
+		<voice sentence="DON'T BE AFRAID! I AM COMING IN PEACE!" yell="1"/>
+	</voices>
+</monster>

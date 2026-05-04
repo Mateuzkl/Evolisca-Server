@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Golden Lords" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="1701" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.talent_npc_missions)
+			if(state <= 0) then 
+				selfSay("Do you want to be my hero? ({yes})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("Maybe you are not as useless as I thought. You are now part of our heros. Anything else? ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't killed 1000 Golden Lord.", cid)
+				registerCreatureEvent(cid, "golden_lord")
+				_state.isidle = true 
+			elseif(state == 4) then
+				selfSay("Truth be told. I didn't think I would ever see you again. You begin to impress me. Here's the reward I promised.", cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.talent_npc_missions, 5)
+				doPlayerAddOutfitId(cid, 77, 1)
+				addAttributePoint(cid)
+				doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "Congratulations! You have unlocked first Demon Lord addon.")
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("last mission? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Then bring me 100 perfect behemoth fangs, unholy bones, demonic essences and mind stones. Then I'll consider you worthy of bearing the Hero title.", cid)
+			doPlayerSendTextMessage(cid, MESSAGE_EVENT_ADVANCE, "[You need to collect 100 of perfect behemoth fangs(dropped by Behemoth), unholy bones(dropped by Undead Dragon), demonic essences(dropped by Grim Reaper) and mind stones(dropped by Lich).]")
+			doCreatureSetStorage(cid, PlayerStorageKeys.talent_npc_missions, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 5893) > 99 and getPlayerItemCount(cid, 11233) > 99 and getPlayerItemCount(cid, 6500) > 99 and getPlayerItemCount(cid, 2178) > 99) then
+				doPlayerRemoveItem(cid, 5893, 100)
+				doPlayerRemoveItem(cid, 11233, 100)
+				doPlayerRemoveItem(cid, 6500, 100)
+				doPlayerRemoveItem(cid, 2178, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.talent_npc_missions, 2)
+				doCreatureSetStorage(cid, PlayerStorageKeys.golden_outfit_unlock, 1)
+				addAttributePoint(cid)
+				selfSay("Huh, welcome to my Heros!", cid)
+				doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "Congratulations! You have unlocked Demon Lord outfit.")
+				doGratz(cid)
+			else
+				selfSay("You need to collect 100 of perfect behemoth fangs(dropped by Behemoth), unholy bones(dropped by Undead Dragon), demonic essences(dropped by Grim Reaper) and mind stones(dropped by Lich).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.talent_npc_missions, 3)
+			selfSay("Recently I noticed a strange behaviour among Golden Lords. They must be up to something. Kill 1000 of Golden Lords, that should put and end to whatever they are planning.", cid)
+			registerCreatureEvent(cid, "golden_lord")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 100 fiery hearts.", cid)
+			doPlayerSendTextMessage(cid, MESSAGE_EVENT_ADVANCE, "[You need to collect 100 of fiery hearts(dropped by Hellfire Fighter).]")
+			doCreatureSetStorage(cid, PlayerStorageKeys.talent_npc_missions, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 10553) >= 100) then
+				doPlayerRemoveItem(cid, 10553, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.talent_npc_missions, 7)			
+				addAttributePoint(cid)
+				doPlayerAddOutfitId(cid, 77, 2)
+				doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "Congratulations! You have unlocked second Demon Lord addon.")
+				doGratz(cid)
+				selfSay("Looks like I did underestimate you in the end. Nice job.", cid)
+				_state.isidle = true 
+			else
+				selfSay("You need to collect 100 of fiery hearts(dropped by Hellfire Fighter)", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

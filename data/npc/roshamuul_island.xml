@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Desoky" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="853" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.roshamuul_island_mission)
+			if(state == -1) then
+			selfSay("Hello, you want to leave us and go to roshamuul island? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1 or state == 2) then -- check task.
+			if(getCreatureStorage(cid, PlayerStorageKeys.roshamuul_island_mission) == 2 and getPlayerItemCount(cid, 2157) >= 1000 and getPlayerItemCount(cid, 40407) >= 1000) then
+            addAttributePoint(cid)
+            doPlayerAddItem(cid, 28663, 1)
+            doPlayerRemoveItem(cid, 2157, 1000)
+			doPlayerRemoveItem(cid, 40407, 1000)
+            doCreatureSetStorage(cid, PlayerStorageKeys.roshamuul_island_mission, 3)
+			doGratz(cid)
+			selfSay("Congratulations! You got present, a talent point and You have unlocked Roshamuul Island.", cid)
+            selfSay("At last! Thank you!", cid)
+			_state.isidle = true 		
+				else
+			selfSay("i told you to Show me your bravery by defeating 10 Blackbeard the Ruthless bosses , 1000x gold nuggets and 1000x star coins and return to claim your reward.", cid)
+			_state.isidle = true 	                                      			
+				end
+			else
+			selfSay("You helped me before thank.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("Show me your bravery by defeating 10 Blackbeard the Ruthless bosses, 1000x gold nuggets and 1000x star coins and return to claim your reward.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.roshamuul_island_mission, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

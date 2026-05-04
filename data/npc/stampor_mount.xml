@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Chondur" walkinterval="2000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="154" mount="378" head="34" body="24" legs="12" feet="12" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					local state = getCreatureStorage(cid, PlayerStorageKeys.stampor_mount_npc)
+					if(not canPlayerRideMount(cid, 11)) then
+						if(state == -1) then
+							selfSay("Hello "..getCreatureName(cid)..". I'm the local voodoomaster, i'm taming stampors for the rituals. ({mount})", cid)
+							_state.topic = 1
+						elseif(state == 1) then
+							selfSay("You got all needed ingridients? ({yes}/{no})", cid)
+							_state.topic = 3
+						end
+					else
+						selfSay("You have already unlocked this mount!", cid)
+						_state.isidle = true
+					end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="mount" topic="1">
+		<response>
+			<action name="script">
+			<![CDATA[     
+				selfSay("I can trade you a stampor... But i would like something from you, i need some ingredients for the next ritual. Can you get them for me? ({yes}/{no})", cid)				
+				_state.topic = 2
+			]]> 
+			</action>
+		</response>
+	</interact>
+		
+	<interact keywords="yes" topic="2">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Great, bring me 25 stampor horns, 25 stampor talons and 25 hollow stampor hoofs. You will need to kill alot of stampors to get those, you can find the stampors roaming the mountains. I will wait for you here...", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.stampor_mount_npc, 1)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="3">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			if(getPlayerItemCount(cid, 13299) >= 25 and getPlayerItemCount(cid, 13300) >= 25 and getPlayerItemCount(cid, 13301) >= 25) then
+				doPlayerRemoveItem(cid, 13299, 25)
+				doPlayerRemoveItem(cid, 13300, 25)
+				doPlayerRemoveItem(cid, 13301, 25)
+				doPlayerAddMount(cid, 11)
+				doPlayerAddExp(cid, 5000000)
+				doCreatureSetStorage(cid, PlayerStorageKeys.stampor_mount_npc, 2)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned 5,000,000 experience points and You have unlocked Stampor mount, thanks.", cid)
+				doGratz(cid)
+			else
+				selfSay("Are you trying to trick me? We made a deal. 25 stampor horns, 25 stampor talons and 25 hollow stampor hoofs no more, no less. Come back when you got it.", cid)
+			end
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="no">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Ohhh, I guess you dont want the mount then, comne back if you change your mind.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+		
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Bye!", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>
+
+
+
+
+
+
+

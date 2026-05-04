@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="penguin runner" nameDescription="a penguin runner" race="blood" experience="200000000" speed="750" manacost="0" skull="3">
+  <health now="30000000" max="30000000"/>
+  <look type="250" corpse="0"/>
+  <targetchange interval="2000" chance="50"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="0"/>
+    <flag staticattack="90"/>
+    <flag runonhealth="111111111"/>
+  </flags>
+  <script>
+	<event name="pinguin_death"/>
+  <event name="RewardChestDeath"/>
+	</script>
+	<defenses armor="50" defense="50">
+		<defense name="pinguin_runner" interval="500" chance="100"/>
+		<defense name="invisible" interval="5000" chance="50" duration="5000"> 
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+		<defense name="pinguin_teleport" interval="20000" chance="100"/>
+	</defenses>
+	<elements>
+        <element deathPercent="60"/>
+        <element physicalPercent="60"/>
+        <element energyPercent="60"/>
+        <element earthPercent="60"/>
+        <element holyPercent="60"/>
+        <element firePercent="60"/>
+        <element icePercent="60"/>
+    </elements>
+  <immunities>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="25">
+    <voice sentence="Catch me!"/>
+	<voice sentence="Run faaaaster!"/>
+	<voice sentence="Multiplat is my bro!"/>
+  </voices>
+</monster>

@@ -1,0 +1,8 @@
+<raid>
+	<announce delay="0" type="Event" message="Banshee from the dead lands have invaded the city of Evolisca!"/>
+	<announce delay="50000" type="Event" message="They are in the the city!"/>
+	<announce delay="70000" type="Event" message="The Banshee is here! Run for your lives!"/>
+	<areaspawn delay="70000" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7">
+	<monster name="Monster Raid" amount="300"/>
+	</areaspawn>
+</raid>

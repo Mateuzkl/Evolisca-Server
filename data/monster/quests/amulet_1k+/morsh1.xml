@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Morshabaal" nameDescription="a Morshabaal" race="fire" experience="150000000" speed="650" manacost="0" skull="black" bosses="1">
+	<health now="10000000" max="10000000"/>
+	<look type="1409" head="55" body="96" legs="54" feet="81"  corpse="6068"/>
+	<targetchange interval="20000" chance="80"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="85"/>
+		<flag runonhealth="0"/>
+		<flag lootmessage="1"/>
+	</flags>
+	<script>
+		<event name="boss_summoner"/>
+	</script>
+	<attacks>
+		<attack name="physical" interval="2000" min="-18000" max="-22000"/>
+		<attack name="energy" interval="1000" chance="25" length="8" spread="0" min="-16000" max="-20000">
+			<attribute key="areaEffect" value="purpleenergy"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="30" radius="4" target="0" min="-13000" max="-18000">
+			<attribute key="areaEffect" value="stun"/>
+		</attack>
+		<attack name="fire" interval="1000" chance="27" radius="5" target="1" min="-11000" max="-19000">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="20" radius="7" target="0" min="11000" max="-18000">
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+	</attacks>
+	<defenses armor="99" defense="99">
+		<defense name="healing" interval="5000" chance="35" min="10000" max="20000">
+			<attribute key="areaEffect" value="greenshimmer"/>
+		</defense>		
+	</defenses>
+  	<immunities>
+    	<immunity lifedrain="1"/>
+    	<immunity paralyze="1"/>
+    	<immunity outfit="1"/>
+    	<immunity drunk="1"/>
+    	<immunity invisible="1"/>
+  	</immunities>   
+</monster>

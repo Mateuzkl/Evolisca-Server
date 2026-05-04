@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Dolls Master" script="time_travel.lua" walkinterval="2000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="2219" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction range="3" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					local state = getCreatureStorage(cid, PlayerStorageKeys.dolls_npc_missions)
+					if(state == -1) then
+						selfSay("Hello, I'm here to offer you a deal: bring me some dolls, and I will chnage for some talents. Would you like to hear my offer? ({yes}/{no})", cid)
+						_state.topic = 1
+					elseif(state == 1) then
+						selfSay("Did you manage to collect all the dolls? ({yes}/{no})", cid)
+						_state.topic = 4
+                    elseif(state == 2) then
+						selfSay("Hello, my hero! Thank you, I'm really glad and proud of you.", cid)
+						_state.isidle = true
+					else
+						_state.isidle = true
+					end					
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+   	 <response>
+	<action name="script">
+	<![CDATA[     
+
+	selfSay("Nice to hear that! Now I need 11 dolls from you. You can check them in the room in the quest tp, they appear randomly in your world. You can also get them from the Room Challenge or win them in the lottery. There are 11 different dolls in total! Try to collect them all and come back to me. Please!", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.dolls_npc_missions, 1)
+		_state.isidle = true
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="4">
+   	 <response>
+	<action name="script">
+	<![CDATA[     
+		local dolls = getDollsAmount(cid)
+		if(dolls > 0) then
+			local needMore = 11 - dolls
+			if(needMore == 0) then --reward?
+				doRemoveDolls(cid)
+				selfSay("Thank you! I really appreciate your help. Now i rewared you 20 talent points Goodluck!", cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+                doCreatureSetStorage(cid, PlayerStorageKeys.dolls_npc_missions, 2)
+                doGratz(cid)
+			else
+				selfSay("You're still missing "..needMore.." dolls. Please collect the remaining dolls and come back!", cid)
+			end
+		else
+			selfSay("I'm sorry, but it looks like you don't have any dolls.", cid)
+		end
+
+		_state.isidle = true
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+
+	<interact keywords="no">
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Farewell...", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	
+	</interaction>
+</npc>

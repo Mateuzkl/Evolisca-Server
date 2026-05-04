@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Gladiator" nameDescription="a gladiator" race="blood" experience="165000" evented = "7" speed="620" skulled="1" looting="1" manacost="0">
+	<health now="200000" max="200000"/>
+	<look type="131" head="133" body="133" legs="133" feet="133" addons="3" corpse="41162" />
+	<level min="1500" max="1800"/>
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="1" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="0" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+	</script> 
+	<attacks>
+		<attack name="melee" interval="2000" min="-3000" max="-6000"/>
+		<attack name="Berserk" interval="2000" chance="30" min="-5000" max="-7000"/>
+		<attack name="physical" interval="2000" chance="20" range="7" min="-3000" max="-6000">
+			<attribute key="shootEffect" value="smallstone" />
+		</attack>
+	</attacks>
+	<defenses armor="86" defense="86"/>
+	<elements>
+		<element deathPercent="50"/>
+		<element holyPercent="50"/>
+		<element firePercent="50"/>
+		<element icePercent="50"/>
+		<element energyPercent="50"/>
+		<element earthPercent="50"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="8888;2500;2472;8885;8884;3983;2495;2469;7894" countmax="1" chance="3000" /><!-- armors -->
+		<item id="5462;2644;11118;11240;2537;2514;2499" countmax="1" chance="2000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="25380" countmax="1" chance="10"/><!-- talent token -->
+		<item id="40407" countmax="1" chance="25"/><!-- star coins -->
+	</loot>
+</monster>

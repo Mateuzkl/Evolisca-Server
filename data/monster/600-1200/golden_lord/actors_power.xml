@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Actors Power" nameDescription="the actors power" race="undead" experience="500000" evented = "25" skulled="2" looting="1" speed="650">
+	<health now="2500000" max="2500000"/>
+	<look type="1752" head="0" body="0" legs="0" feet="0" corpse="41162"/>
+	<targetchange interval="2000" chance="50"/>
+	<strategy attack="85" defense="15"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="spawn_for_time"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-5500" max="-7500"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-4500" max="-7000">
+			<attribute key="shootEffect" value="onyxarrow"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="25" range="7" radius="2" target="1" min="-3000" max="-6500">
+			<attribute key="shootEffect" value="holy"/>
+			<attribute key="areaEffect" value="holyarea"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" length="5" spread="0" min="-2000" max="-3600">
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-4000" max="-8000">
+			<attribute key="shootEffect" value="spear"/>
+		</attack>
+		<attack name="holy" interval="2000" chance="15" radius="3" target="0" min="-4000" max="-8500">
+			<attribute key="areaEffect" value="holydamage"/>
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65"/>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="6000" chance="10">
+  		 <voice sentence="Its not your time yet!"/>
+   		 <voice sentence="Go back, Intruder!"/>
+	</voices>
+</monster>

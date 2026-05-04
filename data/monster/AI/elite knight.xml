@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="elite knight" nameDescription="a elite knight" race="blood" speed="750" promoted="0" evented="12">
+	<health now="8500" max="8500"/>
+	<look type="145" corpse="6080"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+		<script> 
+  <event name="last_bastion"/>
+</script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-350" max="-600"/>
+
+	</attacks>
+	<defenses armor="70" defense="55">
+	</defenses>
+		<immunities>
+    <immunity invisible="1" />
+    <immunity paralyze="1" />
+  </immunities>
+	<elements>
+		<element energyPercent="30" />
+		<element holyPercent="30" />
+		<element icePercent="30" />
+		<element earthPercent="30" />
+		<element firePercent="30"/>
+		<element deathPercent="30" />
+		<element physicalPercent="40"/>
+	</elements>
+</monster>

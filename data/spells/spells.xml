@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spells>
+	<!-- INFO
+		spell classes: 0 = monster spells, 1 = support spells, 2 = single attack spells, 3 = aoe attack spells, 4 = wave/beam attack spells, 5 = healing spells, 6 = conjure spells, 7 = party spells
+		groups="id, exhaustion" - 1 = attack, 2 = heal, 3 = support, 4 = special
+		icon="icon number"
+		exhaustion="normal spell exhaustion"
+		descr="small description about the spell"
+		reborn="x" number of reborns
+	 -->
+	<!-- Runes -->
+		<!-- Attack Runes -->
+		<rune name="Poison Field" id="2285" allowfaruse="1" charges="1" lvl="1" maglv="0" exhaustion="1000" groups="1,1000" icon="26" blocktype="solid" event="script" value="attack/poison field.lua"/>
+		<rune name="Poison Bomb" id="2286" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="91" blocktype="solid" event="script" value="attack/poison bomb.lua"/>
+		<rune name="Poison Wall" id="2289" allowfaruse="1" charges="1" lvl="1" maglv="5" exhaustion="1000" groups="1,1000" icon="26" blocktype="solid" event="script" value="attack/poison wall.lua"/>
+		<rune name="Fire Field" id="2301" allowfaruse="1" charges="1" lvl="1" maglv="0" exhaustion="1000" groups="1,1000" icon="25" blocktype="solid" event="script" value="attack/fire field.lua"/>
+		<rune name="Firebomb" id="2305" allowfaruse="1" charges="1" lvl="1" maglv="5" exhaustion="1000" groups="1,1000" icon="17" blocktype="solid" event="script" value="attack/fire bomb.lua"/>
+		<rune name="Fire Wall" id="2303" allowfaruse="1" charges="1" lvl="1" maglv="6" exhaustion="1000" groups="1,1000" icon="25" blocktype="solid" event="script" value="attack/fire wall.lua"/>
+		<rune name="Soulfire" id="2308" allowfaruse="1" charges="1" lvl="1" maglv="7" exhaustion="1000" groups="1,1000" icon="50" needtarget="1" blocktype="solid" event="function" value="soulfire"/>
+		<rune name="Fireball" id="2302" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="15" needtarget="1" blocktype="solid" event="script" value="attack/fireball.lua"/>
+		<rune name="Great Fireball" id="2304" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="16" blocktype="solid" event="script" value="attack/great fireball.lua"/>
+		<rune name="Energy Field" id="2277" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="27" blocktype="solid" event="script" value="attack/energy field.lua"/>
+		<rune name="Energybomb" id="2262" allowfaruse="1" charges="1" lvl="1" maglv="10" exhaustion="1000" groups="1,1000" icon="55" blocktype="solid" event="script" value="attack/energy bomb.lua"/>
+		<rune name="Energy Wall" id="2279" allowfaruse="1" charges="1" lvl="1" maglv="9" exhaustion="1000" groups="1,1000" icon="33" blocktype="solid" event="script" value="attack/energy wall.lua"/>
+		<rune name="Light Magic Missile" id="2287" allowfaruse="1" charges="1" lvl="1" exhaustion="1000" groups="1,1000" icon="7" maglv="0" needtarget="1" blocktype="solid" event="script" value="attack/light magic missile.lua"/>
+		<rune name="Heavy Magic Missile" id="2311" allowfaruse="1" charges="1" lvl="1" exhaustion="1000" groups="1,1000" icon="8" maglv="3" needtarget="1" blocktype="solid" event="script" value="attack/heavy magic missile.lua"/>
+		<rune name="Explosion" id="2313" allowfaruse="1" charges="1" lvl="1" maglv="6" exhaustion="1000" groups="1,1000" icon="18" blocktype="solid" event="script" value="attack/explosion.lua"/>
+		<rune name="Sudden Death" id="2268" allowfaruse="1" charges="1" lvl="1" maglv="15" exhaustion="1000" groups="1,1000" icon="21" needtarget="1" blocktype="solid" event="script" value="attack/sudden death.lua"/>
+		<rune name="Icicle" id="2271" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="114" needtarget="1" event="script" value="attack/icicle.lua"/>
+		<rune name="Avalanche" id="2274" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="115" event="script" value="attack/avalanche.lua"/>
+		<rune name="Stone Shower" id="2288" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="116" event="script" value="attack/stone shower.lua"/>
+		<rune name="Thunderstorm" id="2315" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="117" event="script" value="attack/thunderstorm.lua"/>
+		<rune name="Stalagmite" id="2292" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="77" needtarget="1" event="script" value="attack/stalagmite.lua"/>
+		<rune name="Holy Missile" id="2295" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="1,1000" icon="130" needtarget="1" blocktype="solid" event="script" value="attack/holy missile.lua">
+			<vocation name="Paladin"/>
+			<vocation id="3;7;11" showInDescription="0"/>
+		</rune>
+		<!-- custom -->
+		<rune name="Super Sudden Death" id="2263" allowfaruse="1" charges="1" lvl="400" maglv="80" manapercent="1" exhaustion="1000" groups="1,1000" icon="130" needtarget="1" blocktype="solid" event="script" value="attack/custom/super sudden death.lua">
+			<vocation name="Sorcerer"/>
+			<vocation name="Druid"/>
+			<vocation id="1;5;9" showInDescription="0"/>
+			<vocation id="2;6;10" showInDescription="0"/>
+		</rune>
+
+
+		<!-- Support Runes -->
+		<rune name="Destroy Field" id="2261" allowfaruse="1" charges="1" lvl="1" maglv="3" exhaustion="1000" groups="3,1000" icon="30" aggressive="0" range="5" event="script" value="support/destroy field rune.lua"/>
+		<rune name="Magic Wall" id="2293" allowfaruse="1" charges="1" lvl="1" maglv="9" exhaustion="1000" groups="3,1000" icon="86" event="script" value="support/magic wall rune.lua"/>
+		<rune name="Wild Growth" id="2269" allowfaruse="1" charges="1" lvl="1" maglv="8" exhaustion="1000" groups="3,1000" icon="94" event="script" value="support/wild growth rune.lua">
+			<vocation name="Druid"/>
+			<vocation id="2;6;10" showInDescription="0"/>
+		</rune>
+		<rune name="Paralyze" id="2278" allowfaruse="1" charges="1" lvl="1" maglv="18" exhaustion="1000" groups="1,1000" icon="54" manapercent="10" needtarget="1" blocktype="solid" event="script" value="support/paralyze rune.lua">
+			<vocation name="Druid"/>
+			<vocation id="2;6;10" showInDescription="0"/>
+		</rune>
+
+	<!-- Spells -->
+	<instant name="Mana Burst" words="mana burst" lvl="1" manapercent="90" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" exhaustedGroup="support" icon="10" needlearn="0" event="script" value="support/custom/mana waste.lua"/>
+		<!-- Single Attack Spells -->
+		<!-- knight -->
+		<instant name="Inflict Wound" words="utori kor" lvl="40" mana="30" spellclass="2" range="1" needtarget="1" blockwalls="1" needweapon="1" exhaustion="30000" groups="1" icon="141" needlearn="0" event="script" value="attack/inflict wound.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Whirlwind Throw" words="exori hur" lvl="28" mana="32" spellclass="2" range="5" needtarget="1" blockwalls="1" needweapon="1" exhaustion="2000" groups="1" icon="107" needlearn="0" event="script" value="attack/knight/whirlwind throw.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+			<instant name="Brutal Strike" words="exori ico" lvl="16" mana="24" spellclass="2" range="1" needtarget="1" blockwalls="1" needweapon="1" exhaustion="2000" groups="1" icon="61" needlearn="0" event="script" value="attack/knight/brutal strike.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Super Whirlwind Throw" words="exori gran hur" lvl="300" mana="400" spellclass="2" range="3" needweapon="1" exhaustion="2000" groups="1" icon="62" needlearn="0" needtarget="1" event="script" value="attack/custom/knight/strike/300.lua"> 
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Annihilation" words="exori gran ico" lvl="700" mana="600" spellclass="2" range="5" needweapon="1" exhaustion="2000" groups="1" icon="62" needlearn="0" needtarget="1" event="script" value="attack/custom/knight/strike/700.lua">
+			<vocation id="8;12"/>
+		</instant>
+		<instant name="Ultra Annihilation" words="exori ultra ico" lvl="1300" spellclass="2" descr="There is 10% chance deal critical damage on cast." mana="1000" range="7" needtarget="1" exhaustion="2000" groups="1" icon="62" blockwalls="1" needlearn="0" event="script" value="attack/custom/knight/strike/1300.lua">
+		<vocation id="8;12"/>
+	</instant>
+	<instant name="Advanced Power Throw" words="Power Throw" lvl="1800" mana="1500" spellclass="2" range="7" needtarget="1" exhaustion="2000" groups="1" icon="62" blockwalls="1"  needlearn="0" event="script" value="attack/custom/knight/strike/1800.lua">
+		<vocation id="8;12"/>
+	</instant>
+
+	<!-- paladin -->
+			<instant name="Holy Flash" words="utori san" lvl="70" mana="30" spellclass="2" range="3" casterTargetOrDirection="1" blockwalls="1" exhaustion="40000" groups="1" icon="143" needlearn="0" event="script" value="attack/holy flash.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Ethereal Spear" words="exori con" lvl="23" mana="25" spellclass="2" range="7" needtarget="1" exhaustion="2000" groups="1" icon="111" blockwalls="1" needlearn="0" event="script" value="attack/paladin/ethereal spear.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Divine Missile" words="exori san" lvl="40" mana="16" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="122" needlearn="0" event="script" value="attack/paladin/divine missile.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Strong Ethereal Spear" words="exori gran con" lvl="300" mana="580" spellclass="2" range="7" needtarget="1" exhaustion="2000" groups="1" icon="57" blockwalls="1" needlearn="0" event="script" value="attack/custom/paladin/strike/300.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="ultimate Ethereal Spear" words="exori max con" lvl="700" mana="800" spellclass="2" range="7" needtarget="1" exhaustion="2000" groups="1" icon="57" blockwalls="1" needlearn="0" event="script" value="attack/custom/paladin/strike/700.lua">
+			<vocation id="7;11"/>
+		</instant>
+		<instant name="Ultra Ethereal Spear" words="exori gran ultra con" spellclass="2" descr="There is 10% chance deal critical damage on cast." lvl="1300" mana="1300" range="7" needtarget="1" exhaustion="2000" groups="1" icon="57" blockwalls="1" needlearn="0" event="script" value="attack/custom/paladin/strike/1300.lua">
+		<vocation id="7;11"/>
+	</instant>
+	<instant name="Advanced Thunder Shuriken" words="Thunder Shuriken" lvl="1800" spellclass="2" mana="1900" range="7" needtarget="1" exhaustion="2000" groups="1" icon="57" blockwalls="1" needlearn="0" event="script" value="attack/custom/paladin/strike/1800.lua">
+		<vocation id="7;11"/>
+	</instant>
+	<!-- mage -->
+		<instant name="Death Strike" words="exori mort" lvl="16" mana="20" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" needtarget="1" icon="87" needlearn="0" event="script" value="attack/mage/death strike.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Energy Strike" words="exori vis" lvl="12" mana="20" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="88" needtarget="1" needlearn="0" event="script" value="attack/mage/energy strike.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Flame Strike" words="exori flam" lvl="14" mana="20" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="89" needtarget="1" needlearn="0" event="script" value="attack/mage/flame strike.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Ice Strike" words="exori frigo" lvl="15" mana="20"  spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="112" needtarget="1" needlearn="0" event="script" value="attack/mage/ice strike.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Terra Strike" words="exori tera" lvl="13" mana="20" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="113" needtarget="1" needlearn="0" event="script" value="attack/mage/terra strike.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Ignite" words="utori flam" lvl="26" mana="30" spellclass="2" range="3" needtarget="1" blockwalls="1" exhaustion="30000" groups="1" icon="138" needlearn="0" event="script" value="attack/ignite.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+		<instant name="Curser" words="utori mort" lvl="75" mana="30" spellclass="2" range="3" needtarget="1" blockwalls="1" exhaustion="50000" groups="1" icon="139" needlearn="0" event="script" value="attack/curse.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+		<instant name="Electrify" words="utori vis" lvl="34" mana="30" spellclass="2" range="3" needtarget="1" blockwalls="1" exhaustion="30000" groups="1" icon="140" needlearn="0" event="script" value="attack/electrify.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+
+		<instant name="Envenom" words="utori pox" lvl="50" mana="30" spellclass="2" range="3" casterTargetOrDirection="1" blockwalls="1" exhaustion="40000" groups="1" icon="142" needtarget="1" needlearn="0" event="script" value="attack/envenom.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Ultimate Flame Strike" words="exori gran flam" lvl="300" mana="800" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="154" needtarget="1" needlearn="0" event="script" value="attack/mage/ultimate flame strike.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+		<instant name="Ultimate Energy Strike" words="exori gran vis" lvl="300" mana="800" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="155" needtarget="1" needlearn="0" event="script" value="attack/mage/ultimate energy strike.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+		<instant name="Ultimate Ice Strike" words="exori gran frigo" lvl="300" mana="800" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="156" needtarget="1" needlearn="0" event="script" value="attack/mage/ultimate ice strike.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Ultimate Terra Strike" words="exori gran tera" lvl="300" mana="800" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needtarget="1" needlearn="0" event="script" value="attack/mage/ultimate terra strike.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Ultra Energy Strike" words="exori max vis" lvl="700" mana="1200" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needtarget="1" needlearn="0" event="script" value="attack/custom/mage/ultra energy strike.lua">
+			<vocation id="5;9"/>
+		</instant>
+		<instant name="Ultra Flame Strike" words="exori max flam" lvl="700" mana="1200" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needtarget="1" needlearn="0" event="script" value="attack/custom/mage/ultra flame strike.lua">
+			<vocation id="5;9"/>
+		</instant>
+		<instant name="Ultra Frigo Strike" words="exori max frigo" lvl="700" mana="1200" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needtarget="1" needlearn="0" event="script" value="attack/custom/mage/ultra ice strike.lua">
+			<vocation id="6;10"/>
+		</instant>
+		<instant name="Ultra Terra Strike" words="exori max tera" lvl="700" mana="1200" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needtarget="1" needlearn="0" event="script" value="attack/custom/mage/ultra terra strike.lua">
+			<vocation id="6;10"/>
+		</instant>
+	<instant name="Super Energy Strike" words="exori super max vis" lvl="1300" descr="There is 10% chance deal critical damage on cast." mana="1800" needtarget="1" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needlearn="0" event="script" value="attack/custom/mage/1300_sorcerer_striker.lua">
+	<vocation id="5;9"/>
+		</instant>
+	<instant name="Super Terra Strike" words="exori super max tera" lvl="1300" descr="There is 10% chance deal critical damage on cast." mana="1800" needtarget="1" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needlearn="0" event="script" value="attack/custom/mage/1300_druid_striker.lua">
+			<vocation id="6;10"/>
+		</instant>
+		<instant name="Advanced Fire Strike" words="Fire Strike" lvl="1800" mana="2500" needtarget="1" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needlearn="0" event="script" value="attack/custom/mage/1800_sorcerer_striker.lua">
+			<vocation id="5;9"/>
+		</instant>
+		<instant name="Advanced Ice Strike" words="Ice Strike" lvl="1800" mana="2500" needtarget="1" spellclass="2" range="5" casterTargetOrDirection="1" blockwalls="1" exhaustion="2000" groups="1" icon="157" needlearn="0" event="script" value="attack/custom/mage/1800_druid_striker.lua">
+			<vocation id="6;10"/>
+		</instant>
+
+		<!-- AOE Attack Spells -->
+		 <!-- Knight -->
+		<instant name="Groundshaker" words="exori mas" lvl="33" mana="128" spellclass="3" needweapon="1" exhaustion="1500" groups="1" icon="106" needlearn="0" event="script" value="attack/knight/groundshaker.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Berserk" words="exori" lvl="75" mana="190" spellclass="3" needweapon="1" exhaustion="2000" groups="1" icon="105" needlearn="0" event="script" value="attack/knight/fierce berserk.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Fierce Berserk" words="exori gran" lvl="150" mana="320" spellclass="3" needweapon="1" exhaustion="2000" groups="1" icon="106" needlearn="0" event="script" value="attack/custom/knight/150.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Strong Berserk" words="exori gran power" lvl="500" mana="420" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="56" needlearn="0" event="script" value="attack/custom/knight/500.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Demolition Hex" words="Demolition Hex" lvl="700" mana="1000" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/knight/700.lua">
+			<vocation id="8;12"/>
+		</instant>
+		<instant name="Melee Delivery" words="Melee Delivery" lvl="1100" mana="1300" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/knight/1100.lua">
+			<vocation id="8;12"/>
+		</instant>
+		<instant name="Ultra Berserk" words="Ultra Berserk" lvl="1500" mana="1800" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/knight/1500.lua">
+			<vocation id="8;12"/>
+		</instant>
+		<instant name="Ultra Crusader" words="Ultra Crusader" lvl="3000" mana="2800" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="new_aoe_spells/ek.lua">
+		<vocation id="12"/>
+	</instant>
+
+        <!-- paladin -->
+       <instant name="Divine Caldera" words="exevo mas san" lvl="50" mana="150" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/paladin/divine caldera.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Strong Divine Caldera" words="exevo gran mas san" lvl="150" mana="400" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/paladin/150.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Rain of Vengeance" words="Rain of Vengeance" lvl="500" mana="700" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="56" needlearn="0" event="script" value="attack/custom/paladin/500.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Thunder Holy" words="Thunder Holy" lvl="700" mana="1500" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/paladin/700.lua">
+			<vocation id="7;11"/>
+		</instant>
+		<instant name="Ultra Holy" words="Ultra Holy" lvl="1100" mana="1800" spellclass="3" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/paladin/1100.lua">
+			<vocation id="7;11"/>
+		</instant>
+		<instant name="Holy Rocket" words="Holy Rocket" lvl="1500" mana="2200" spellclass="3" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/paladin/1500.lua">
+			<vocation id="7;11"/>
+		</instant>
+		<instant name="Ultra Archer" words="Ultra Archer" lvl="3000" mana="3500" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="new_aoe_spells/pally.lua">
+		<vocation id="11"/>
+	</instant>
+      
+        <!-- mage -->
+		<instant name="Rage of the Skies" words="exevo gran mas vis" lvl="55" mana="600" spellclass="3" exhaustion="2000" groups="1" icon="119" selftarget="1" needlearn="0" event="script" value="attack/mage/rage of the skies.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+		<instant name="Wrath of Nature" words="exevo gran mas tera" lvl="55" mana="600" spellclass="3" exhaustion="2000" groups="1" icon="56" selftarget="1" needlearn="0" event="script" value="attack/mage/wrath of nature.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Hells Core" words="exevo gran mas flam" lvl="150" mana="1050" spellclass="3" exhaustion="2000" groups="1" icon="24" selftarget="1" needlearn="0" event="script" value="attack/mage/hells core.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+		<instant name="Eternal Winter" words="exevo gran mas frigo" lvl="150" mana="1050" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="118" needlearn="0" event="script" value="attack/mage/eternal winter.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Energy Wave" words="exevo vis hur" lvl="300" mana="1200" direction="1" spellclass="3" groups="1" exhaustion="2000" needlearn="0" event="script" value="attack/custom/mage/energy wave.lua">
+		<vocation id="1;5;9"/>
+	</instant>
+	<instant name="Ice Wave" words="exevo frigo hur" lvl="300" mana="1200" spellclass="3" direction="1" groups="1" exhaustion="2000" needlearn="0" event="script" value="attack/custom/mage/ice wave.lua">
+		<vocation id="2;6;10"/>
+	</instant>
+		<instant name="Eternal Ice" words="exevo gran ice" lvl="500" mana="1400" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="56" needlearn="0" event="script" value="attack/custom/mage/druid power.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Eternal Fire" words="exevo gran fire" lvl="500" mana="1400" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="56" needlearn="0" event="script" value="attack/custom/mage/sorcerer power.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+		<instant name="High Holy Force" words="High Holy Force" lvl="700" mana="2200" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/mage/ultimate ice attack.lua">
+			<vocation id="6;10"/>
+		</instant>
+		<instant name="Energy Sphere" words="Energy Sphere" lvl="700" mana="2200" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/mage/ultimate death attack.lua">
+			<vocation id="5;9"/>
+		</instant>
+		<instant name="Hellenergy Rush" words="Hellenergy Rush" lvl="1100" mana="2000" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/mage/ultra death attack.lua">
+			<vocation id="5;9"/>
+		</instant>
+		<instant name="Ice Serenity" words="Ice Serenity" lvl="1100" mana="2000" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/mage/ultra ice attack.lua">
+			<vocation id="6;10"/>
+		</instant>
+
+		<instant name="Rapid Ice" words="Rapid Ice" lvl="1500" mana="2800" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/mage/1500_druid.lua">
+			<vocation id="6;10"/>
+		</instant>
+		<instant name="Rapid Fire" words="Rapid Fire" lvl="1500" mana="2800" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="attack/custom/mage/1500_sorc.lua">
+			<vocation id="5;9"/>
+		</instant>
+		<instant name="Ultra Wizard" words="Ultra Wizard" lvl="3000" mana="4800" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="new_aoe_spells/mage.lua">
+		<vocation id="9"/>
+	     </instant>
+	    <instant name="Ultra Priest" words="Ultra Priest" lvl="3000" mana="4800" spellclass="3" selftarget="1" exhaustion="2000" groups="1" icon="124" needlearn="0" event="script" value="new_aoe_spells/ed.lua">
+		<vocation id="10"/>
+	    </instant>
+
+		<!-- Healing Spells -->
+		<instant name="Light Healing" words="exura" lvl="9" mana="20" spellclass="4" aggressive="0" selftarget="1" exhaustion="800" groups="2,800" icon="1" needlearn="0" event="script" value="healing/light healing.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Wound Cleansing" words="exura ico" lvl="10" mana="32" spellclass="4" aggressive="0" selftarget="1" exhaustion="1300" groups="2,800" icon="123" needlearn="0" event="script" value="healing/wound cleansing.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Intense Wound Cleansing" words="exura gran ico" lvl="200" mana="320" spellclass="4" selftarget="1" aggressive="0" exhaustion="1300" groups="2,800" icon="158" needlearn="0" event="script" value="healing/intense wound cleansing.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Cure Electrification" words="exana vis" lvl="22" mana="30" spellclass="1" aggressive="0" selftarget="1" exhaustion="800" groups="2,800" icon="146" needlearn="0" event="script" value="healing/cure electrification.lua"/>
+
+		<instant name="Cure Poison" words="exana pox" lvl="10" mana="30" spellclass="1" aggressive="0" selftarget="1" exhaustion="800" groups="2,800" icon="29" needlearn="0" event="script" value="healing/cure poison.lua"/>
+
+		<instant name="Cure Burning" words="exana flam" lvl="30" mana="30" spellclass="1" aggressive="0" selftarget="1" exhaustion="800" groups="2,800" icon="145" needlearn="0" event="script" value="healing/cure burning.lua"/>
+
+		<instant name="Cure Curse" words="exana mort" lvl="80" mana="40" spellclass="1" aggressive="0" selftarget="1" exhaustion="800" groups="2,800" icon="147" needlearn="0" event="script" value="healing/cure curse.lua"/>
+
+		<instant name="Cure Bleeding" words="exana kor" lvl="45" mana="30" spellclass="1" aggressive="0" selftarget="1" exhaustion="800" groups="2,800" icon="147" needlearn="0" event="script" value="healing/custom/cure_bleeding.lua"/>
+
+		<instant name="Cure Water" words="exana water" lvl="100" mana="50" aggressive="0" selftarget="1" exhaustion="800" groups="2,800" exhaustedGroup="heal" icon="147" needlearn="0" event="script" value="healing/custom/cure_water.lua"/>
+
+		<instant name="Divine Healing" words="exura san" lvl="35" mana="128" spellclass="4" selftarget="1" aggressive="0" exhaustion="1300" groups="2,800" icon="125" needlearn="0" event="script" value="healing/divine healing.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+
+		<instant name="Salvation" words="exura gran san" lvl="200" mana="450" spellclass="4" selftarget="1" aggressive="0" exhaustion="1000" groups="2,800" icon="36" needlearn="0" event="script" value="healing/salvation.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+
+		<instant name="Intense Healing" words="exura gran" lvl="20" mana="70" spellclass="4" aggressive="0" selftarget="1" exhaustion="1300" groups="2,800" icon="2" needlearn="0" event="script" value="healing/intense healing.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+			<vocation id="3;7;11"/>
+		</instant>
+
+		<instant name="Ultimate Healing" words="exura vita" lvl="30" mana="160" spellclass="4" aggressive="0" selftarget="1" exhaustion="1300" groups="2,800" icon="3" needlearn="0" event="script" value="healing/ultimate healing.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+		</instant>
+
+		<instant name="Heal Friend" words="exura sio" lvl="18" mana="140" spellclass="4" aggressive="0" needtarget="1" params="1" exhaustion="1000" groups="2,800" icon="84" needlearn="0" event="script" value="healing/heal friend.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+
+		<instant name="Mass Healing" words="exura gran mas res" lvl="36" mana="150" spellclass="4" aggressive="0" exhaustion="1300" groups="2,800" icon="82" needlearn="0" event="script" value="healing/mass healing.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+
+		<!-- Support Spells -->
+		<instant name="Find Person" words="exiva" mana="20" lvl="1" spellclass="1" aggressive="0" params="1" exhaustion="1000" needlearn="0" event="script" value="support/search.lua"/>
+		<instant name="Magic Rope" words="exani tera" lvl="9" mana="20" spellclass="1" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="76" needlearn="0" event="script" value="support/magic rope.lua"/>
+		<instant name="Levitate" words="exani hur" lvl="12" mana="50" spellclass="1" aggressive="0" exhaustion="1000" groups="3,1000" icon="81" params="1" needlearn="0" event="function" value="Levitate"/>
+		<instant name="Great Light" words="utevo gran lux" lvl="13" mana="60" spellclass="1" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="11" needlearn="0" event="script" value="support/great light.lua"/>
+		<instant name="Magic Shield" words="utamo vita" lvl="14" mana="50" spellclass="1" aggressive="0" selftarget="1" exhaustion="10000" groups="3,1000" icon="44" needlearn="0" event="script" value="support/magic shield.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Haste" words="utani hur" lvl="14" mana="60" spellclass="7" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="6" needlearn="0" event="script" value="support/haste.lua"/>
+		<instant name="Challenge" words="exeta res" lvl="20" mana="24" spellclass="1" aggressive="1" exhaustion="2000" groups="3,1000" icon="93" needlearn="0" event="script" value="support/challenge.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Super Challenge" words="exeta atio res" lvl="600" mana="200" spellclass="1" aggressive="1" exhaustion="1000" groups="3,1000" icon="93" needlearn="0" event="script" value="support/custom/ultra challenge.lua">
+		<vocation id="8;12"/>
+	</instant>
+		<!--  <instant name="Ultra Challenge" words="exeta gran res" lvl="500" mana="500" spellclass="1" aggressive="0" exhaustion="1000" groups="3,1000" icon="93" needlearn="0" event="script" value="support/custom/ultra challenge.lua">
+			<vocation id="4;8;12"/>
+		</instant>-->
+		<instant name="Strong Haste" words="utani gran hur" lvl="20" mana="100" spellclass="7" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="39" needlearn="0" event="script" value="support/strong haste.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Sharpshooter" words="utito tempo san" lvl="200" mana="400" spellclass="5" aggressive="0" selftarget="1" exhaustion="60000" groups="3,1000" icon="135" needlearn="0" event="script" value="support/sharpshooter.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Protector" words="utamo tempo" lvl="200" mana="200" spellclass="5" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="132" needlearn="0" event="script" value="support/protector.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Blood Rage" words="utito tempo" lvl="200" mana="200" spellclass="5" aggressive="0" selftarget="1" exhaustion="60000" groups="3,1000" icon="133" needlearn="0" event="script" value="support/blood rage.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<!-- custom -->
+		<instant name="Swift Foot" words="utamo tempo san" lvl="55" mana="120" spellclass="7" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="39" needlearn="0" event="script" value="support/custom/ultimate haste.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Charge" words="utani tempo hur" lvl="55" mana="100" spellclass="7" prem="0" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="39" needlearn="0" event="script" value="support/custom/charge.lua">
+		<vocation id="4;8;12"/>
+	</instant>
+		<instant name="Magic Rage" words="utito magic" lvl="200" mana="1000" spellclass="5" aggressive="0" selftarget="1" exhaustion="60000" groups="3,1000" icon="205" needlearn="0" event="script" value="support/custom/magic rage.lua">
+			<vocation id="1;5;9"/>
+			<vocation id="2;6;10"/>
+		</instant>
+
+		<!-- Party Spells -->
+		<!-- TODO: The needed mana to cast this spell depends on the amount of party members that will be affected. -->
+		<instant name="Train Party" words="utito mas sio" lvl="800" mana="240" spellclass="6" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="126" needlearn="0" event="script" value="party/train.lua">
+			<vocation id="4;8;12"/>
+		</instant>
+		<instant name="Protect Party" words="utamo mas sio" lvl="800" mana="360" spellclass="6" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="127" needlearn="0" event="script" value="party/protect.lua">
+			<vocation id="3;7;11"/>
+		</instant>
+		<instant name="Heal Party" words="utura mas sio" lvl="800" mana="600" spellclass="6" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="128" needlearn="0" event="script" value="party/heal.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+		<instant name="Enchant Party" words="utori mas sio" lvl="800" mana="600" spellclass="6" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="129" needlearn="0" event="script" value="party/enchant.lua">
+			<vocation id="1;5;9"/>
+		</instant>
+
+		<!-- Conjure Spells -->
+		<instant name="Food" words="exevo pan" lvl="14" mana="120" spellclass="1" soul="1" aggressive="0" selftarget="1" exhaustion="1000" groups="3,1000" icon="42" needlearn="0" event="script" value="support/conjure food.lua">
+			<vocation id="2;6;10"/>
+		</instant>
+
+
+<!--2500 target spell-->
+<instant name="Fury" words="fury" lvl="2500" mana="1900" spellclass="2" range="7" needtarget="1" exhaustion="2000" groups="1" icon="62" blockwalls="1"  needlearn="0" event="script" value="attack/custom/2500_targetspell/crusader.lua">
+		<vocation id="8;12"/>
+	</instant>
+
+<instant name="Wizardy Strike" words="Wizardy Strike" lvl="2500" mana="3200" spellclass="2" range="7" needtarget="1" exhaustion="2000" groups="1" icon="62" blockwalls="1"  needlearn="0" event="script" value="attack/custom/2500_targetspell/wizard.lua">
+			<vocation id="5;9"/>
+		</instant>
+
+<instant name="Priest Strike" words="Priest Strike" lvl="2500" mana="3200" spellclass="2" range="7" needtarget="1" exhaustion="2000" groups="1" icon="62" blockwalls="1"  needlearn="0" event="script" value="attack/custom/2500_targetspell/priest.lua">
+			<vocation id="6;10"/>
+		</instant>
+
+<instant name="Javelin Throw" words="javelin throw" lvl="2500" mana="2500" spellclass="2" range="7" needtarget="1" exhaustion="2000" groups="1" icon="62" blockwalls="1"  needlearn="0" event="script" value="attack/custom/2500_targetspell/archer.lua">
+		<vocation id="7;11"/>
+	</instant>
+	
+<!--mods spells-->
+      <instant name="Defensive Stance" words="Defensive Stance" soul="5" descr="Increases reduction bonus by +10 for next 20 seconds." lvl="820" mana="500" aggressive="0" spellclass="5" selftarget="1" groups="4,1000" icon="84" exhaustion="90000" needlearn="1" event="script" value="mods/defensive stance.lua">
+		<vocation id="8;12"/>
+	   </instant>	
+	   <instant name="Concentration" words="Concentration" descr="Increases your spells damage bonus by +10 for next 20 seconds." lvl="820" mana="1000" soul="5" aggressive="0" spellclass="5" selftarget="1" groups="4,1000" icon="89" exhaustion="90000" needlearn="1" event="script" value="mods/concentration.lua">
+		<vocation id="5;9;6;10"/>
+	</instant>
+	<instant name="Hand of Protection" words="Hand of Protection" param="1" descr="Crusader takes all incoming damage from targeted player to himself for 20 seconds." range="4" lvl="300" mana="125" soul="5" aggressive="0" spellclass="5" groups="4,1000" icon="143" exhaustion="55000" needlearn="0" event="script" value="mods/hand_of_protection.lua">
+		<vocation id="8;12"/>
+	</instant>
+	<instant name="Frenzy" words="Frenzy" lvl="820" mana="750" prem="0" spellclass="5"  descr="Increase damage and Increases reduction bonus by 5% and for 20 seconds." aggressive="0" soul="5" groups="4,1000" icon="89" selftarget="1" exhaustion="90000" needlearn="1" event="script" value="mods/Frenzy.lua">
+		<vocation id="7;11"/>
+	</instant>
+
+	<instant name="Knight Berserk" words="Knight Berserk" soul="10" descr="Increases damage bonus by +50% and sacrifycing 50% reduction for next 20 seconds." lvl="2500" mana="1000" aggressive="0" spellclass="5" selftarget="1" groups="4,1000" icon="84" exhaustion="90000" needlearn="1" event="script" value="new_support_spells/knight.lua">
+		<vocation id="8;12"/>
+	   </instant>
+	   <instant name="Divinity" words="Divinity" descr="extra 20% reduction while losing 20% damage increase for the next 20 seconds." lvl="2500" mana="2500" soul="10" aggressive="0" spellclass="5" selftarget="1" groups="4,1000" icon="89" exhaustion="90000" needlearn="1" event="script" value="new_support_spells/druid.lua">
+		<vocation id="6;10"/>
+	</instant>	
+		<instant name="Limit Break" words="Limit Break" descr="Increases your damage and Critical bonus by +20 and less reduction by -40% for the next 20 seconds." lvl="2500" mana="2500" soul="10" aggressive="0" spellclass="5" selftarget="1" groups="4,1000" icon="89" exhaustion="90000" needlearn="1" event="script" value="new_support_spells/sorcerer.lua">
+		<vocation id="5;9"/>
+	</instant>
+		<instant name="Paladin Berserk" words="Paladin Berserk" lvl="2500" mana="1500" prem="0" spellclass="5"  descr="Increase damage by 25% and -30% of the healing amount." aggressive="0" soul="8" groups="4,1000" icon="89" selftarget="1" exhaustion="90000" needlearn="1" event="script" value="new_support_spells/Paladin.lua">
+		<vocation id="7;11"/>
+	</instant>
+		<!-- Monsters Spells -->
+		<!-- custom -->
+		<instant name="hellfire fighter soulfire" words="###6" aggressive="1" blockwalls="1" needtarget="0" enabled="0" needlearn="1" script="monsters/custom/hellfire fighter soulfire.lua" />
+		<instant name="boss doom" words="doom_doom" spellclass="0" enabled="0" script="monsters/custom/dooom.lua"/>
+		<instant name="boss stun" words="stun_stun" spellclass="0" enabled="0" script="monsters/custom/stun.lua"/>
+		<instant name="lizard_boss_stun" words="lizard_boss_stun" spellclass="0" exhaustion="1000" needtarget="0" enabled="0" event="script" value="monsters/custom/lizard_boss_stun.lua"/>
+		<instant name="omrafir summon" words="omrafir_summon" spellclass="0" enabled="0" blockwalls="1" needtarget="0" script="monsters/custom/omrafir/omrafir summon.lua" />
+		<instant name="omrafir wave" words="omrafir_wave" spellclass="0" enabled="0" direction="1" needtarget="0" script="monsters/custom/omrafir/omrafir wave.lua" />
+		<instant name="omrafir beam" words="omrafir_beam" spellclass="0" enabled="0" blockwalls="1" needtarget="0" script="monsters/custom/omrafir/omrafir beam.lua" />
+		<instant name="omrafir healing" words="omrafir_healing" spellclass="0" enabled="0" script="monsters/custom/omrafir/omrafir healing.lua" />
+		<instant name="king zelos beam" words="king_zelos_beam" spellclass="0" enabled="0" selftarget="1" direction="1" needtarget="0" script="monsters/custom/king_zelos/king zelos beam.lua" />
+
+		<instant name="silencer skill reducer" words="silencer skill reducer" spellclass="0" blockwalls="1" enabled="0" needtarget="1" needlearn="1" script="monsters/custom/roshamuul/silencer skill reducer.lua" />
+
+		<instant name="feversleep skill reducer" words="feversleep skill reducer" spellclass="0" blockwalls="1" enabled="0" needtarget="0" needlearn="1" script="monsters/custom/roshamuul/feversleep skill reducer.lua" />
+
+		<instant name="shock head skill reducer 2" words="shock head skill reducer 2" spellclass="0" blockwalls="1" enabled="0" needtarget="0" needlearn="1" script="monsters/custom/roshamuul/shock head skill reducer 2.lua" />
+
+		<instant name="shock head skill reducer 1" words="shock head skill reducer 1" spellclass="0" blockwalls="1" enabled="0" needtarget="1" needlearn="1" script="monsters/custom/roshamuul/shock head skill reducer 1.lua" />
+
+		<instant name="energy elemental electrify" words="###3" spellclass="0" blockwalls="1" needtarget="0" enabled="0" needlearn="1" script="monsters/custom/roshamuul/energy elemental electrify.lua" />
+
+	<instant name="massive energy elemental electrify" words="###4" spellclass="0" blockwalls="1" needtarget="0" enabled="0" needlearn="1" script="monsters/custom/roshamuul/massive energy elemental electrify.lua" />
+
+	<instant name="demon outcast skill reducer" words="###36" spellclass="0" blockwalls="1" needtarget="1" enabled="0" needlearn="1" script="monsters/custom/roshamuul/demon outcast skill reducer.lua" />
+
+	<instant name="dark torturer skill reducer" words="###34" direction="1" spellclass="0" blockwalls="1" enabled="0" needtarget="0" needlearn="1" script="monsters/custom/roshamuul/dark torturer skill reducer.lua" />
+
+	<instant name="choking fear drown" words="###15" spellclass="0" blockwalls="1" needtarget="0" enabled="0" needlearn="1" script="monsters/custom/roshamuul/choking fear drown.lua" />
+
+	<instant name="betrayed wraith skill reducer" words="###48" direction="1" spellclass="0" enabled="0" blockwalls="1" needtarget="0" needlearn="1" script="monsters/custom/roshamuul/betrayed wraith skill reducer.lua" />
+
+	<instant name="ranged_stun_stone" words="ranged_stun_stone" spellclass="0" exhaustion="1000" enabled="0" needtarget="1" range="1" event="script" value="monsters/custom/fury_quest/ranged_stun_stone.lua"/>
+
+	<instant name="serpent_attack" words="serpent_attack" spellclass="0" exhaustion="1000" enabled="0" event="script" value="monsters/custom/serpent/serpent_attack.lua"/>
+
+	<instant name="bloodhoof_attack" words="bloodhoof_attack" spellclass="0" exhaustion="1000" enabled="0" event="script" value="monsters/custom/bloodhoof_attack.lua"/>
+
+	<instant name="water_elemental_move" words="water_elemental_move" spellclass="0" exhaustion="1000" enabled="0" event="script" value="monsters/custom/water_elemental_move.lua"/>
+
+	<instant name="Labirint_Kick" words="Labirint_Kick" spellclass="0" exhaustion="500" enabled="0" event="script" value="monsters/custom/labirint.lua"/>
+
+	<instant name="hellspawn soulfire" words="###7" aggressive="1" blockwalls="1" range="7" needtarget="1" needlearn="1" script="monsters/custom/hellspawn soulfire.lua"/>
+
+	<instant name="ancient_burst" words="ancient_burst" spellclass="0" exhaustion="1000" needtarget="0" enabled="0" event="script" value="monsters/custom/ancient_burst.lua"/>
+
+	<instant name="big_foot_spell" words="big_foot_spell" spellclass="0" exhaustion="500" needtarget="1" range="1" enabled="0" event="script" value="monsters/custom/big_foot_spell.lua"/>
+
+	<instant name="bomberman" words="bomberman" spellclass="0" exhaustion="5000" enabled="0" event="script" value="monsters/custom/bomberman.lua"/>
+
+	<instant name="pinguin_attack" words="pinguin_attack" spellclass="0" enabled="0" event="script" value="monsters/custom/pinguin_attack.lua"/>
+
+	<instant name="pinguin_effects" words="pinguin_effects" spellclass="0" enabled="0" event="script" value="monsters/custom/pinguin_effects.lua"/>
+
+	<instant name="pinguin_runner" words="pinguin_runner" spellclass="0" enabled="0" event="script" value="monsters/custom/pinguin_runner.lua"/>
+	
+	<instant name="pinguin_teleport" words="pinguin_teleport" spellclass="0" enabled="0" event="script" value="monsters/custom/pinguin_teleport.lua"/>
+
+	<instant name="gaz'haragoth death" words="###325" aggressive="1" blockwalls="1" needtarget="0" enabled="0" script="monsters/custom/gaz'haragoth/gaz'haragoth death.lua" />
+	<instant name="frostbite leviathan death" words="###329" aggressive="1" blockwalls="1" needtarget="0" enabled="0" script="monsters/custom/gaz'haragoth/frostbite leviathan death.lua" />
+	<instant name="frostbite_leviathan_tp" words="frostbite_leviathan_tp" spellclass="0" exhaustion="1000" enabled="0" event="script" value="monsters/custom/gaz'haragoth/frostbite leviathan_tp_spell.lua"/>
+
+    <instant name="gaz'haragoth iceball" words="###123" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/custom/gaz'haragoth/gaz'haragoth iceball.lua" />
+    <instant name="glaciel energyball" words="###133" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/custom/gaz'haragoth/glaciel energy ball.lua" />
+     <instant name="arcanum deathball" words="###128" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/custom/gaz'haragoth/arcanum deathball.lua" />
+
+   <instant name="gaz'haragoth paralyze" words="###124" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/custom/gaz'haragoth/gaz'haragoth paralyze.lua" />
+
+   <instant name="snorlax summon" words="snorlax_summon" enabled="0" script="monsters/custom/snorlax/snorlax summon.lua" />
+   <instant name="arctic_plant" words="arctic_plant" spellclass="0" exhaustion="1000" enabled="0" event="script" value="monsters/custom/arctic_plant.lua"/>
+   <instant name="holy beam" words="###392" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/custom/holy beam.lua"/>
+   <instant name="death wave" words="##503" direction="1" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/custom/death wave.lua" />
+   <instant name="terramite_earthquake" words="terramite_earthquake" spellclass="0" exhaustion="1000" enabled="0" event="script" value="monsters/custom/terramite_earthquake.lua"/>
+
+   <!--AI-->
+   <instant name="mage_healing" words="mage_healing" spellclass="0" exhaustion="1000" enabled="0" event="script" value="ai/mage_healing.lua"/>
+   <instant name="archer_healing" words="archer_healing" spellclass="0" exhaustion="1000" enabled="0" event="script" value="ai/archer_healing.lua"/>
+
+</spells>

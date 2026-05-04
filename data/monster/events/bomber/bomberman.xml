@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <monster name="Bomberman" nameDescription="a bomberman" race="blood" experience="0" speed="200" manacost="0" evented="7">
+    <health now="50000" max="50000"/>
+    <look type="40" corpse="0"/>
+    <targetchange interval="60000" chance="0"/>
+    <strategy attack="100" defense="0"/>
+    <flags>
+      <flag summonable="0"/>
+      <flag attackable="0"/>
+      <flag hostile="0"/>
+      <flag illusionable="0"/>
+      <flag convinceable="0"/>
+      <flag pushable="0"/>
+      <flag canpushitems="1"/>
+      <flag staticattack="100"/>
+      <flag lightlevel="0"/>
+      <flag lightcolor="0"/>
+      <flag targetdistance="1"/>
+      <flag runonhealth="0"/>
+      <flag hidename="0"/>
+      <flag hidehealth="0"/>
+    </flags>
+   
+  <defenses armor="0" defense="0">
+    <defense name="bomberman" interval="4000" chance="100" />
+  </defenses> 
+  <defenses armor="0" defense="0"/>
+</monster>

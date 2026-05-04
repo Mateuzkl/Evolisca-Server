@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Cosmetics" script="data/npc/scripts/cosmetics.lua" speechbubble="1" walkinterval="2000" floorchange="0">
+	<health now="100" max="100"/>
+	<look type="134" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<parameters>
+		<parameter key="message_greet" value="Hello |PLAYERNAME|, Here you can browse all of our available cosmetics and choose which ones you'd like to buy, {Outfits - Mounts - Auras - Wings - Shaders - Birds}. What would you like to explore or purchase today?" />
+	</parameters>
+</npc>

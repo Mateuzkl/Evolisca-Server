@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Solarfang" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="1982" head="117" body="49" legs="49" feet="136" addons="2"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.solarfang_npc)
+			if(state == -1) then
+			selfSay("Hello, Maybe you can help me? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1) then -- check task.
+			if(getPlayerItemCount(cid, 46532) >= 100) then
+			doPlayerRemoveItem(cid, 46532, 100)
+            addAttributePoint(cid)
+            doCreatureSetStorage(cid, PlayerStorageKeys.solarfang_npc, 2)
+			doGratz(cid)
+			selfSay("Congratulations! You've earned a talent point and now you can go to boss.", cid)
+            selfSay("At last! Thank you!", cid)
+			_state.isidle = true 		
+				else
+			if(getPlayerItemCount(cid, 46532) < 100) then
+			selfSay("want to acquire a 100 {solarfang box}.", cid)
+			_state.isidle = true 	                                      			
+					end
+				end
+			else
+			selfSay("You have completed all my missions, and I've provided you with all the rewards. I don't have anything else to offer you at the moment.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("I want to acquire a 100 {solarfang box}. Can you assist me in finding them?({yes}/{no})", cid)
+		_state.topic = 2
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("Good luck, and I look forward to your return with the items I desire.", cid)
+        selfSay("All items (dropped by solarfang).", cid)
+        
+		doCreatureSetStorage(cid, PlayerStorageKeys.solarfang_npc, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

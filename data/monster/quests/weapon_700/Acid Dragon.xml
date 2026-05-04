@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Acid Dragon" nameDescription="a Acid Dragon" race="undead" experience="20000" speed="800">
+	<health now="200000" max="200000" />
+	<look type="2178" corpse="41162" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="85" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1500" min="-6000" max="-8850" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-5900" max="-8500">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="10" length="8" spread="0" min="-1200" max="-1800">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="10" target="0" length="5" spread="0" min="-6000" max="-9000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="earth" interval="2000" chance="65" range="5" target="1" min="-6500" max="-9500">
+			<attribute key="shootEffect" value="earth"/>
+			<attribute key="areaEffect" value="carniphila"/>
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60">
+		<defense name="healing" interval="2000" chance="15" min="600" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="35" />
+    <element earthPercent="35" />
+    <element energyPercent="35" />
+    <element deathPercent="35" />
+    <element physicalPercent="35" />
+    <element holyPercent="35" />
+    <element icePercent="35" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<loot>
+	</loot>
+</monster>

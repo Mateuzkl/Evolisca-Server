@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Shadow Priest" nameDescription="a dungeon boss" race="blood" experience="700000" dungeon="1" evented = "25" skulled="1" looting="1" speed="600"><!--dungeon, promoted-->
+	<health now="2100000" max="2100000"/>
+	<look type="1322" head="133" body="133" legs="133" feet="133" addons="3" mount="2029" corpse="41162"/>
+	<level min="1500" max="1500"/>
+    <targetchange interval="2000" chance="5"/>
+    <strategy attack="100" defense="0"/>
+    <levelconfig experience="250" health="100" damage="50" speed="50"/>
+	
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="75"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	
+	<attacks>
+		<attack name="melee" interval="1500" min="-4000" max="-6000"/>
+		<attack name="fire" interval="2000" chance="15"  range="3" length="6" spread="8" target="0" min="-5000" max="-7000">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack> 
+		<attack name="death" interval="2000" chance="20" range="3" length="9" spread="4" target="0" min="-4000" max="-7000">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="2" target="0" min="-4000" max="-6500">
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="8" target="0" min="-4500" max="-7000">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack>
+	</attacks> 
+	<defenses armor="55" defense="55">
+	<defense name="healing" interval="1000" chance="10" min="15000" max="20200">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		</defenses>
+	<immunities>
+        <immunity lifedrain="1"/>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+	</immunities>
+	
+	<loot>
+		<item id="2160" countmax="100" chance="100000"/><!-- crystal coin-->
+		<item id="2157" countmax="5" chance="100000"/><!-- GN -->
+        <item id="40407" countmax="10" chance="100000"/><!-- star coins -->
+        <item id="25376" countmax="6" chance="6000"/><!-- dungeon token -->
+        <item id="41048"  chance="7000"/><!-- upgrade stone -->
+        <item id="25380"  chance="4000"/><!-- talent token -->
+        <item id="42422"  countmax="1" chance="1000"/><!-- dungeon exp potion -->
+		<item id="40427;43468" chance="2000" warn="2"/><!-- bladespark figurine and  royal almandine (outfit + mount)-->
+	</loot>
+</monster>

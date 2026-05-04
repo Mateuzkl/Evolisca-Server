@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Virulash" nameDescription="Virulash" race="fire" experience="7000000" manacost="0" power = "10" damagereduction="10" damagepenetration="45" evented = "25" skulled="2" looting="1">
+	<health now="110000000" max="110000000"/>
+	<look type="2409" corpse="41162"/>
+	<targetchange interval="2000" chance="10"/>
+	<strategy attack="65" defense="5"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+		<script>
+		<event name="special_boss_event"/>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="virulash_death"/>
+	</script>
+	<attacks>
+		<attack name="physical" interval="1000" min="-35000" max="-50000"/>
+		<attack name="energy" interval="2000" chance="20" radius="7" target="0" min="-45000" max="-55000">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="34" range="7" radius="8" target="1" min="-45000" max="-60000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="redspark"/>
+	 	</attack>
+		<attack name="manadrain" interval="2000" chance="25" range="7" min="-35000" max="-45000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="50" range="7" radius="7" target="1" min="-35000" max="-58000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="45" range="7" target="1" min="-35000" max="-58000">
+			<attribute key="areaEffect" value="energy"/>
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="fire_wave_count" interval="2000" chance="25"/>
+    <attack name="redswuarearea" interval="5000" chance="20" min="-0" max="-0"/>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="10000" chance="50" min="500000" max="600000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>	
+		<defense name="speed" interval="4000" chance="80" speedchange="440" duration="6000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="60" />
+    <element earthPercent="60" />
+    <element energyPercent="60" />
+    <element deathPercent="60" />
+    <element physicalPercent="60" />
+    <element holyPercent="60" />
+    <element icePercent="60" />
+  </elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>	
+</monster>

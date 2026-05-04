@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Hunter of Zviath" nameDescription="an Hunter of Zviath" race="blood" experience="900000000" speed="800" manacost="0" damagereduction="50" damagepenetration="50" evented = "25" looting="1">
+    <health now="900000000" max="900000000"/>
+	<look type="1657"  corpse="41162"/>
+	<targetchange interval="3000" chance="50"/>
+	<strategy attack="130" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="95"/>
+		<flag runonhealth="0"/>
+	</flags>
+	  <script>
+        <event name="RewardChestDeath"/>
+        <event name="spawn_for_time"/>
+        <event name="first_boss_kill_talent"/>
+    </script> 
+	<attacks>
+		<attack name="melee" interval="2000" min="-85000" max="-105000"/>
+		<attack name="fire" interval="1000" chance="35" range="7" min="-90000" max="-110000">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="25" length="8" spread="0" min="-95000" max="-115000">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="15" range="7" radius="4" min="-85000" max="-100000">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="fire" interval="3000" chance="13" range="7" radius="7" target="1" min="-100000" max="-120000">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="death" interval="1000" chance="12" target="1" min="-85000" max="-120000">
+			<attribute key="areaEffect" value="mortarea" />
+			<attribute key="shootEffect" value="suddendeath" />
+		</attack>
+	</attacks>
+	<defenses armor="200" defense="200">
+        <defense name="healing" interval="2000" chance="35" min="400000" max="600000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </defense>
+        <defense name="speed" interval="1000" chance="8" speedchange="1901" duration="5000">
+            <attribute key="areaEffect" value="redshimmer"/>
+        </defense>
+    
+    </defenses>
+	<elements>
+		<element earthPercent="85"/>
+		<element icePercent="85"/>
+		<element firePercent="85"/>
+		<element energyPercent="85"/>
+		<element physicalPercent="85"/>
+		<element deathPercent="85"/>
+		<element holyPercent="85"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+		<immunity earth="1"/>
+	</immunities>
+</monster>

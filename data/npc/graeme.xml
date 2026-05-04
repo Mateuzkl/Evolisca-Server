@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Graeme" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="129" head="117" body="49" legs="49" feet="136" addons="2"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.red_dragon_claw_npc)
+			if(state == -1) then
+			selfSay("Hello, Maybe you can help me? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1) then -- check task.
+			if(getPlayerItemCount(cid, 5919) >= 1) then
+            doPlayerAddExp(cid, 40000)
+            addAttributePoint(cid)
+            doSendAnimatedText(getThingPosition(cid), 40000, TEXTCOLOR_WHITE)
+            doCreatureSetStorage(cid, PlayerStorageKeys.red_dragon_claw_npc, 2)
+			doGratz(cid)
+			selfSay("OH!", cid)
+            selfSay("I am shocked! You found it!", cid)
+            selfSay("At last! Thank you!", cid)
+			doPlayerRemoveItem(cid, 5919, 1)
+			_state.isidle = true 		
+				else
+			if(getPlayerItemCount(cid, 5919) <= 0) then
+			selfSay("I want to acquire a {Red Dragon Claw}. Can you assist me in finding one.", cid)
+			_state.isidle = true 	                                      			
+					end
+				end
+			else
+			selfSay("I will tell you when I have something else to trade "..getCreatureName(cid).."!", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay(":)", cid)
+		selfSay("I want to acquire a {Red Dragon Claw}. Can you assist me in finding one?({yes}/{no})", cid)
+		_state.topic = 2
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Thank you!", cid)
+        selfSay("If I remember correctly, Demodras stole these items and ran away from here.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.red_dragon_claw_npc, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

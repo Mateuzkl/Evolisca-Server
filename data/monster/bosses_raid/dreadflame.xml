@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dreadflame" nameDescription="a dreadflame" race="blood" experience="100000000"  evented = "25" speed="700" skulled="2" looting="1" manacost="0" damagereduction="10" damagepenetration="10">
+	<health now="99000000" max="99000000"/>
+	<look type="1736" corpse="41162"/>
+	<targetchange interval="4000" chance="0"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+    <script>
+        <event name="RewardChestDeath"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-22000" max="-30000"/>
+		<attack name="death" interval="2000" chance="20" radius="4" target="0" min="-25000" max="-33000">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="7" target="1" min="-25000" max="-39000">
+			<attribute key="areaEffect" value="firearea"/>
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="10" length="5" target="0" min="-18000" max="-35000">
+			<attribute key="areaEffect" value="explosion"/>	
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="120">
+		<defense name="healing" interval="2000" chance="10" min="10000" max="18000">
+			<attribute key="areaEffect" value="greenshimmer"/>
+		</defense>
+		<defense name="speed" interval="3000" chance="30" speedchange="360" duration="7000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="invisible" interval="4000" chance="20" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="2"/>
+		<element deathPercent="2"/>
+		<element icePercent="2"/>
+		<element energyPercent="2"/>
+		<element holyPercent="2"/>
+		<element physicalPercent="2"/>
+	</elements>
+	<immunities>
+      	<immunity lifedrain="1"/>
+      	<immunity paralyze="1"/>
+      	<immunity outfit="1"/>
+      	<immunity drunk="1"/>
+      	<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The smell of fear follows you."/>
+		<voice sentence="Your soul will burn."/>
+	</voices>
+</monster>

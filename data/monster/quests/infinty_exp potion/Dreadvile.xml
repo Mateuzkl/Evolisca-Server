@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dreadvile" nameDescription="a Dreadvile" race="blood" experience="16000" speed="850" manacost="0" bosses="1">
+	<health now="1000000" max="1000000"/>
+	<look type="2021" corpse="41162"/>
+	<targetchange interval="4000" chance="10"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag ignorespawnboost="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+    <script>
+        <event name="auto_loot"/>
+    </script>
+    <attacks>
+		<attack name="melee" interval="2000" min="-9000" max="-16000"/>
+		<attack name="energy" interval="2000" range="7" target="1" min="-9500" max="-16000" >
+			<attribute key="areaEffect" value="energyarea"/>
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="15" target="1" range="7" radius="3" min="-7500" max="-17000">
+			<attribute key="areaEffect" value="energyarea"/>		
+			<attribute key="shootEffect" value="energyball"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" range="7" radius="7" target="1" min="-11000" max="-16500">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="75"/>
+	<elements>
+		<element firePercent="10" />
+		<element physicalPercent="10" />
+		<element earthPercent="10" />
+	</elements>
+	<immunities>
+      	<immunity lifedrain="1"/>
+      	<immunity paralyze="1"/>
+      	<immunity outfit="1"/>
+      	<immunity drunk="1"/>
+      	<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Hiss."/>
+		<voice sentence="Zap! Zap!"/>
+	</voices>
+    <loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+	</loot>
+</monster>

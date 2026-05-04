@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mod name="Team Battle Event" version="2.0.2.0" author="Messo" contact="https://otland.net/members/lessaire/" enabled="no">
+
+    <description>
+    -------------------------------------------------------------------------------------------------
+    Configuration Guide:
+        announce    - Event start announcement message
+        whyBother   - Announcement of cancellation due to insufficient participants
+        winnerRed   - Announcement that red team has won event
+        winnerBlue  - Announcement that blue team has won event
+
+        posLobby    - Position of Event Lobby where participants muster
+        posTeamRed  - Position of Red Team temple/start
+        posTeamBlue - Position of Blue Team temple/start
+        minLevel    - Minimum player level to participate
+        minAttend   - Minimum attendance to start event
+        maxAttend   - Maximum attendance of the arena
+        scoreWin    - Number of frags to win battle
+        prizeItem   - ItemID of reward
+        prizeAmount - Quantity of reward
+        preamble    - Delay minutes between announcement and commencement
+        results     - Delay minutes to publish results
+
+        -- Global Storages
+        scoreRed    - Number of frags scored by Red team
+        scoreBlue   - Number of frags scored by Blue team
+
+        stateSignup - EventState: registration open
+        stateBegun  - EventState: has commenced and is underway (2 globals for event state? noob shit)
+        stateAttend - EventState: attendance
+        stateIndice - EventState: current registration indice (for team assigning, noob shit)
+        inArena     - PlayerState: Sent to event grounds
+        registered  - PlayerState: Registered for event || EventState: Winning kill
+        onTeamRed   - PlayerState: On Team Red
+        onTeamBlue  - PlayerState: On Team Blue
+    -------------------------------------------------------------------------------------------------
+    </description>
+    <config name="eventConfig"><![CDATA[
+        local eventName = "Team Battle Event" -- Massive Team Battle Event
+        rushConfig = {
+            eventName  = eventName,
+            announce   = eventName .. " has been started! Have fun..",
+            whyBother  = eventName .. " will not occur! Too few participants registered.",
+            winnerRed  = eventName .. " is completed, Red Team has won!",
+            winnerBlue = eventName .. " is completed, Blue Team has won!",
+
+            posTeamRed  = {x = 17053, y = 16512, z = 6},
+            posTeamBlue = {x = 17120, y = 16512, z = 6},
+            posLobby    = {x = 806, y = 1337, z = 7},
+
+            minAttend   = 4,
+            maxAttend   = 100,
+            minLevel    = 2000,
+            scoreWin    = 40,
+            prizeItem   = 46271,
+            prizeAmount = 1,
+            preamble    = 3,
+            results     = 1,
+
+            stateSignup = 17562,
+            stateBegun  = 17563,
+            stateAttend = 17564,
+            stateIndice = 17565,
+            scoreRed    = 17562,
+            scoreBlue   = 17563,
+
+            inArena     = 679142,
+            registered  = 679143,
+            onTeamRed   = 679144,
+            onTeamBlue  = 679145,
+            
+
+            teamRed    = "Red Team",
+            teamBlue   = "Blue Team",
+            joinHow    = "You can join this epic event by writing this command in a protection zone: !battle",
+            outfitLock = "You cannot change your outfit during the event.",
+            errorClose = "At the moment there are no records for this event.",
+            errorLow   = "Your level is too low to participate in this event.",
+            errorHere  = "You are already registered in this event.",
+            errorSafe  = "You must be in protection zone.",
+            errorFull  = "Event is full",
+
+        }
+        -- Lobby wait should be at least 2 minutes
+        rushConfig.preamble = math.max(2, rushConfig.preamble)
+
+        function StartRushEvent(cid)
+            if not cid or getPlayerGroupId(cid) > 3 then
+                setGlobalStorageValue(rushConfig.stateIndice, 1)
+                setGlobalStorageValue(rushConfig.scoreBlue, 0)
+                setGlobalStorageValue(rushConfig.scoreRed, 0)
+                setGlobalStorageValue(rushConfig.stateSignup, 1)
+                setGlobalStorageValue(rushConfig.stateAttend, 0)
+                setGlobalStorageValue(rushConfig.stateBegun, 0)
+                local message = string.format("Attention! %s will start in %s minutes. %s", rushConfig.eventName, rushConfig.preamble, rushConfig.joinHow)
+                doBroadcastMessage(message, MESSAGE_STATUS_WARNING, CHANNEL_EVENTS)
+
+                local function broadcaster( minutes )
+                    if(minutes == 1) then
+                        doBroadcastMessage(rushConfig.eventName .. ", starts in a minute. Last chance to join: !battle", MESSAGE_STATUS_WARNING, CHANNEL_EVENTS)
+                        return true;
+                    end
+                    doBroadcastMessage(rushConfig.eventName .. ", starts in " .. minutes .. rushConfig.joinHow, MESSAGE_STATUS_WARNING, CHANNEL_EVENTS)
+                end
+
+                if(rushConfig.preamble > 5) then addEvent(broadcaster, (rushConfig.preamble - 4) * 1000 * 60, 4) end
+                if(rushConfig.preamble > 4) then addEvent(broadcaster, (rushConfig.preamble - 3) * 1000 * 60, 3) end
+                if(rushConfig.preamble > 3) then addEvent(broadcaster, (rushConfig.preamble - 2) * 1000 * 60, 2) end
+                if(rushConfig.preamble > 2) then addEvent(broadcaster, (rushConfig.preamble - 1) * 1000 * 60, 1) end
+                addEvent(startRushEvent, rushConfig.preamble * 1000 * 60)
+                return true
+            end
+            return false
+        end
+
+        function resultsRushEvent()
+            if(getGlobalStorageValue(rushConfig.stateSignup) == 1) then
+                local red = getGlobalStorageValue(rushConfig.scoreRed)
+                local blue = getGlobalStorageValue(rushConfig.scoreBlue)            
+                doBroadcastMessage(rushConfig.eventName .. " results:\nRed Team scored: ".. red .." frags.\nBlue Team scored: ".. blue .." frags.\nMatch is under way to ".. rushConfig.scoreWin .." frags.", MESSAGE_STATUS_WARNING, CHANNEL_EVENTS)
+                addEvent(resultsRushEvent, rushConfig.results * 1000 * 60)
+            end
+        end
+
+        function startRushEvent()
+            if(getGlobalStorageValue(rushConfig.stateSignup) == 1 and getGlobalStorageValue(rushConfig.stateAttend) >= rushConfig.minAttend) then
+                doBroadcastMessage(rushConfig.announce, MESSAGE_STATUS_WARNING, CHANNEL_EVENTS)
+                setGlobalStorageValue(rushConfig.stateBegun, 1)
+                addEvent(resultsRushEvent, rushConfig.results * 1000 * 60)
+                for _, pid in ipairs(getPlayersOnline()) do 
+                    local myOutfit = getCreatureOutfit(pid)
+                    local red = {lookType = myOutfit.lookType, lookHead = 94, lookBody = 94, lookLegs = 94, lookFeet = 94, lookTypeEx = 0, lookAddons = myOutfit.lookAddons}
+                    local blue = {lookType = myOutfit.lookType, lookHead = 86, lookBody = 86, lookLegs = 86, lookFeet = 86, lookTypeEx = 0, lookAddons = myOutfit.lookAddons} 
+                    if getPlayerStorageValue(pid, rushConfig.registered) == 1 then
+                        doCreatureAddHealth(pid, getCreatureMaxHealth(pid))
+                        doCreatureAddMana(pid, getCreatureMaxMana(pid)) 
+                        if((getPlayerStorageValue(pid, rushConfig.stateIndice) % 2) == 1) then
+                            doCreatureChangeOutfit(pid, red)
+                            setPlayerStorageValue(pid, rushConfig.inArena, 1)
+                            doTeleportThing(pid, rushConfig.posTeamRed)
+                            setPlayerStorageValue(pid, rushConfig.registered, 1)
+                            setPlayerStorageValue(pid, rushConfig.onTeamBlue, 0)
+                            setPlayerStorageValue(pid, rushConfig.onTeamRed, 1)
+                            doSendMagicEffect(getCreaturePosition(pid), 10)
+                            doPlayerSendTextMessage(pid, MESSAGE_EVENT_ADVANCE, "You are in RED TEAM!\nThis battle will continue up to ".. rushConfig.scoreWin .." frags!")
+                        else
+                            doCreatureChangeOutfit(pid, blue)
+                            doTeleportThing(pid, rushConfig.posTeamBlue)
+                            setPlayerStorageValue(pid, rushConfig.inArena, 1)
+                            setPlayerStorageValue(pid, rushConfig.registered, 1)
+                            setPlayerStorageValue(pid, rushConfig.onTeamBlue, 1)
+                            setPlayerStorageValue(pid, rushConfig.onTeamRed, 0)
+                            doSendMagicEffect(getCreaturePosition(pid), 10)
+                            doPlayerSendTextMessage(pid, MESSAGE_EVENT_ADVANCE, "You are in BLUE TEAM!\nThis battle will continue up to ".. rushConfig.scoreWin .." frags!")
+                        end
+                        setPlayerStorageValue(pid, EVENT_PVP_STORAGE, 1)
+                    end
+                end
+            elseif(getGlobalStorageValue(rushConfig.stateAttend) < rushConfig.minAttend) then
+                doBroadcastMessage(rushConfig.whyBother, MESSAGE_STATUS_WARNING, CHANNEL_EVENTS)
+                setGlobalStorageValue(rushConfig.stateSignup, -1)
+                for _, pid in ipairs(getPlayersOnline()) do
+                    if getPlayerStorageValue(pid, rushConfig.registered) == 1 then
+                        setPlayerStorageValue(pid, rushConfig.registered, -1)
+                        doTeleportThing(pid, getTownTemplePosition(getPlayerTown(pid)))
+                        doSendMagicEffect(getCreaturePosition(pid), CONST_ME_TELEPORT)
+                    end
+                end
+            end
+        end
+    ]]></config>
+
+<lib name="RushUtils"><![CDATA[
+    function doPlayerRemoveDamagingConditions(cid)
+        local tmp = {1, 2, 4, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 32768, 65536}
+        for i = 1, #tmp do
+            if(hasCondition(cid, tmp[i])) then doRemoveCondition(cid, tmp[i]) end
+        end
+        return true
+    end
+]]></lib>
+
+<globalevent name="Recognition" interval="30000" event="script"><![CDATA[
+    domodlib('eventConfig')
+    function onThink(interval, lastExecution, thinkInterval)
+        if(getGlobalStorageValue(rushConfig.stateSignup) == 1) then
+            for _, pid in ipairs(getPlayersOnline()) do
+                if getPlayerStorageValue(pid, rushConfig.registered) == 1 then
+                    if(getPlayerStorageValue(pid, rushConfig.onTeamBlue) == 0) then
+                        doSendAnimatedText(getCreaturePosition(pid), "RED TEAM", TEXTCOLOR_RED)
+                    elseif(getPlayerStorageValue(pid, rushConfig.onTeamBlue) == 1) then
+                        doSendAnimatedText(getCreaturePosition(pid), "BLUE TEAM", TEXTCOLOR_LIGHTBLUE)
+                    end
+                end
+            end
+            return true
+        end
+        return true
+    end
+]]></globalevent>
+
+<talkaction words="!check" event="script"><![CDATA[
+    domodlib('eventConfig')
+    function onSay(cid, words, param, channel)
+        if getPlayerGroupId(cid) > 3 then
+            local red = getGlobalStorageValue(rushConfig.scoreRed)
+            local blue = getGlobalStorageValue(rushConfig.scoreBlue)
+            local nRed = rushConfig.teamRed
+            local nBlue = rushConfig.teamBlue
+            local limit = rushConfig.scoreWin
+            local message = ""
+
+            if blue < limit and red < limit then
+                message = string.format("%s: %s frags.\n%s: %s frags.\nMatch is under way to %s frags.", nRed, red, nBlue, blue, limit)
+            elseif blue >= limit then
+                message = string.format("%s scored %s/%s frags. %s should win.", nBlue, blue, limit, nBlue)
+            elseif red >= limit then
+                message  = string.format("%s scored %s/%s frags. %s should win.", nRed, red, limit, nRed)
+            end
+            doPlayerSendTextMessage(cid, MESSAGE_EVENT_ADVANCE, message)
+            return true
+        end
+        return true
+    end
+]]></talkaction>
+
+<talkaction words="!start" event="script"><![CDATA[
+    domodlib('eventConfig')
+    function onSay(cid, words, param, channel)
+        StartRushEvent(cid)
+        return true
+    end
+]]></talkaction>
+
+<talkaction words="!battle" event="script"><![CDATA[
+    domodlib('eventConfig')
+    function onSay(cid, words, param, channel)
+        if not (getGlobalStorageValue(rushConfig.stateSignup) == 1 and getGlobalStorageValue(rushConfig.stateBegun) ~= 1) then
+            doPlayerSendCancel(cid, rushConfig.errorClose)
+            return true
+        end
+        if getPlayerLevel(cid) < rushConfig.minLevel then
+            doPlayerSendCancel(cid, rushConfig.errorLow)
+            return true
+        end
+        if not (getPlayerStorageValue(cid, rushConfig.registered) == -1) then
+            doPlayerSendCancel(cid, rushConfig.errorHere)
+            return true
+        end
+        if getTilePzInfo(getPlayerPosition(cid)) ~= true then
+            doPlayerSendCancel(cid, rushConfig.errorSafe)
+            return true
+        end
+        if getGlobalStorageValue(rushConfig.stateAttend) >= rushConfig.maxAttend then
+            doPlayerSendCancel(cid, rushConfig.errorFull .. " [" .. getGlobalStorageValue(rushConfig.stateAttend) .. " players]!")
+            return true
+        end
+
+        setGlobalStorageValue(rushConfig.stateAttend, getGlobalStorageValue(rushConfig.stateAttend)+1)
+        if getGlobalStorageValue(rushConfig.stateAttend) == rushConfig.maxAttend then
+            doPlayerSendCancel(cid, rushConfig.errorFull .. " [" .. getGlobalStorageValue(rushConfig.stateAttend) .. " players]!")
+        else    
+            doBroadcastMessage("" .. getPlayerName(cid) .. " has joined to the " .. rushConfig.eventName .. "! Now, we have: " .. getGlobalStorageValue(rushConfig.stateAttend) .. " players!", 19, CHANNEL_EVENTS )
+        end
+        setPlayerStorageValue(cid, rushConfig.registered, 1)
+        setPlayerStorageValue(cid, rushConfig.inArena, -1)
+        doTeleportThing(cid, rushConfig.posLobby)
+        doSendMagicEffect(getCreaturePosition(cid), CONST_ME_TELEPORT)
+        setPlayerStorageValue(cid, rushConfig.stateIndice, getGlobalStorageValue(rushConfig.stateIndice))
+        setGlobalStorageValue(rushConfig.stateIndice, tonumber(getGlobalStorageValue(rushConfig.stateIndice))+1)
+
+        return true
+    end
+]]></talkaction>
+
+<event type="combat" name="RushCombat" event="script"><![CDATA[
+    domodlib('eventConfig')
+    function onCombat(cid, target)
+        if not (isPlayer(cid) and isPlayer(target)) then
+            return true
+        end
+
+        if getGlobalStorageValue(rushConfig.stateSignup) ~= 1 then
+            return true
+        end
+
+        local cidRegistered = getPlayerStorageValue(cid, rushConfig.registered) == 1
+        local targetRegistered = getPlayerStorageValue(target, rushConfig.registered) == 1
+
+        if cidRegistered and targetRegistered then
+            local cidTeam = getPlayerStorageValue(cid, rushConfig.onTeamBlue)
+            local targetTeam = getPlayerStorageValue(target, rushConfig.onTeamBlue)
+
+            if cidTeam == targetTeam then
+                doPlayerSendCancel(cid, "Sorry, you may not attack your teammates.")
+                return false
+            end
+        end
+
+        return true
+    end
+]]></event>
+
+<event type="attack" name="RushAttack" event="script"><![CDATA[
+    domodlib('eventConfig')
+    function onAttack(cid, target)
+        if not (isPlayer(cid) and isPlayer(target)) then
+            return true
+        end
+
+        if getGlobalStorageValue(rushConfig.stateSignup) ~= 1 then
+            return true
+        end
+
+        local cidRegistered = getPlayerStorageValue(cid, rushConfig.registered) == 1
+        local targetRegistered = getPlayerStorageValue(target, rushConfig.registered) == 1
+
+        if cidRegistered and targetRegistered then
+            local cidTeam = getPlayerStorageValue(cid, rushConfig.onTeamBlue)
+            local targetTeam = getPlayerStorageValue(target, rushConfig.onTeamBlue)
+
+            if cidTeam == targetTeam then
+                doPlayerSendCancel(cid, "Sorry, you may not attack your teammates.")
+                return false
+            end
+        end
+
+        return true
+    end
+]]></event>
+
+<event type="preparedeath" name="RushDead" event="script"><![CDATA[
+    domodlib('eventConfig')
+    domodlib('RushUtils')
+
+    function onPrepareDeath(cid, deathList)
+        if not isPlayer(cid) or getPlayerStorageValue(cid, rushConfig.registered) ~= 1 then
+            return true
+        end
+
+        local killer = nil
+        for _, attacker in ipairs(deathList) do
+            if isPlayer(attacker) then
+                killer = attacker
+                break
+            end
+        end
+
+        if not killer then
+            return true
+        end
+
+        if getPlayerStorageValue(killer, rushConfig.registered) ~= 1 then
+            return true
+        end
+
+        local killerTeamBlue = getPlayerStorageValue(killer, rushConfig.onTeamBlue) == 1
+        local victimTeamBlue = getPlayerStorageValue(cid, rushConfig.onTeamBlue) == 1
+
+        if killerTeamBlue ~= victimTeamBlue then
+            if killerTeamBlue then
+                setGlobalStorageValue(rushConfig.scoreBlue, getGlobalStorageValue(rushConfig.scoreBlue) + 1)
+            else
+                setGlobalStorageValue(rushConfig.scoreRed, getGlobalStorageValue(rushConfig.scoreRed) + 1)
+            end
+        end
+
+        -- Respawn player at their team base
+        if victimTeamBlue then
+            doTeleportThing(cid, rushConfig.posTeamBlue)
+        else
+            doTeleportThing(cid, rushConfig.posTeamRed)
+        end
+
+        doSendMagicEffect(getCreaturePosition(cid), CONST_ME_TELEPORT)
+        doCreatureAddHealth(cid, getCreatureMaxHealth(cid))
+        doCreatureAddMana(cid, getCreatureMaxMana(cid))
+        doPlayerRemoveDamagingConditions(cid)
+
+        -- Check if any team reached the score limit
+        if getGlobalStorageValue(rushConfig.scoreBlue) >= rushConfig.scoreWin then
+            doBroadcastMessage(rushConfig.winnerBlue, MESSAGE_STATUS_WARNING, CHANNEL_EVENTS)
+            setGlobalStorageValue(rushConfig.stateSignup, -1)
+            return false
+        elseif getGlobalStorageValue(rushConfig.scoreRed) >= rushConfig.scoreWin then
+            doBroadcastMessage(rushConfig.winnerRed, MESSAGE_STATUS_WARNING, CHANNEL_EVENTS)
+            setGlobalStorageValue(rushConfig.stateSignup, -1)
+            return false
+        end
+
+        return false
+    end
+]]></event>
+
+<event type="outfit" name="RushOutfit" event="script"><![CDATA[ 
+    domodlib('eventConfig')
+    function onOutfit(cid, old, current)
+        if getPlayerGroupId(cid) > 3 then
+            return true
+        end
+        if(getGlobalStorageValue(rushConfig.stateSignup) == 1) then
+            if getPlayerStorageValue(cid, rushConfig.inArena) == 1 then
+                if getPlayerStorageValue(cid, rushConfig.registered) > -1 then
+                    doPlayerSendCancel(cid, rushConfig.outfitLock)
+                    return false
+                end
+            end
+        end
+        return true
+    end
+]]></event>
+
+<event type="login" name="RushReset" event="buffer"><![CDATA[ 
+    domodlib('eventConfig')
+
+    -- Just in case anything strange happens, clean up player storage
+    setPlayerStorageValue(cid, rushConfig.inArena,     -1)
+    setPlayerStorageValue(cid, rushConfig.onTeamBlue,  -1)
+    setPlayerStorageValue(cid, rushConfig.onTeamRed,   -1)
+    setPlayerStorageValue(cid, rushConfig.registered,  -1)
+    setPlayerStorageValue(cid, rushConfig.stateIndice, -1)
+
+    -- This should work since this chunk is on the bottom of the file
+    registerCreatureEvent(cid, "RushCombat")
+    registerCreatureEvent(cid, "RushAttack")
+    registerCreatureEvent(cid, "RushDead")
+    registerCreatureEvent(cid, "RushOutfit")
+
+    _result = true
+]]></event>
+
+</mod>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Captain Jack" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="128" head="133" body="133" legs="133" feet="133" addons="0"/>
+	
+	<interaction range="3" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.captain_jact_quest)
+			local wifecheck = getCreatureStorage(cid, PlayerStorageKeys.lady_menna_wife_check)
+			if(wifecheck <= 0) then 
+			selfSay("Sorry, you have to help my wife first. She is {Lady Menna}, locked in the orc cave.", cid)
+			_state.isidle = true
+			end
+			if(state <= 0 and wifecheck >= 1) then 
+				selfSay("Hello, my friend. I'm so happy because you helped my wife. Now, I want to ask if you're ready to help me? ({yes})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Did you retrieve my doll? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("Now we've arrived at the second mission. Do you want to give it a try?({yes}/{no})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't obtained the permit to proceed to the next mission.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				selfSay("Great job! enjoy with the talent point and Now I can give you the last mission.", cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.captain_jact_quest, 5)
+				addAttributePoint(cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("I have been living here in Evolisca since 1990, so I know everything about this place. I will give you my final task to prove that I know secret caves that no one else is aware of. ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Good luck! Please retrieve my Citizen Doll for me.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.captain_jact_quest, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 32069) >= 1) then
+			doPlayerRemoveItem(cid, 32069, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.captain_jact_quest, 2)
+				selfSay("Great job! My doll is back. Take this talent point; it will help you in the future.", cid)
+				addAttributePoint(cid)
+				doGratz(cid)
+			else
+				selfSay("I know it's easier to find the location now, but you still need to retrieve my doll for me.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.captain_jact_quest, 3)
+			selfSay("My mission for you now is to check your strength, as the next mission will be challenging. In the Necromancer statue, known as the Hero Statue, you can touch it and come back to me", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("All I want from this cave is a heavy medal, and I will reward you generously. Please remember, don't be afraid, but be careful.")
+			doTeleportThing(cid, {x = 1126, y = 1038, z = 11}, true)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 10141) >= 1) then
+				doPlayerRemoveItem(cid, 10141, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.captain_jact_quest, 7)			
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 29216, 1) 
+				doGratz(cid)
+				selfSay("Congratulations! As a reward, I present you with a promotion emblem and a talent point. Enjoy your new life and be happy.", cid)
+				_state.isidle = true 
+			else
+				selfSay("Don't lie to me!", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Venomclaw the Tyrant" nameDescription="Venomclaw the Tyrant" race="blood" experience="600000" evented = "25" dungeon="1" skulled="1" looting="1" speed="650" manacost="0">
+	<health now="2000000" max="2000000"/>
+	<look type="408" corpse="41162" />
+	<level min="1200" max="1200"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-4000" max="-6000" />
+		<attack name="fire" interval="2000" chance="15" length="5" spread="3" min="-3000" max="-6000">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="7" min="-3000" max="-5000">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="2000" chance="25" target="1" radius="4" range="4" min="-3000" max="-4500">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="11" range="7" min="-900" max="-2000">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65">
+		<defense name="healing" interval="2000" chance="25" min="2000" max="5200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="Hizzzzzz!" />
+		<voice sentence="For ze emperor!" />
+		<voice sentence="You will die zhouzandz deazhz!" />
+	</voices>
+	<loot>
+        <item id="2157" countmax="5" chance="85000"/><!-- crystal coins -->
+        <item id="2160" countmax="90" chance="99000"/><!-- meat -->
+        <item id="7385" countmax="1" chance="2000"/><!-- crimson sword -->
+        <item id="8888;2500;2472;8885;8884" chance="30000" /><!-- armors -->
+		<item id="3983;2495;2469;7894" chance="22000" /><!-- legs -->
+		<item id="5462;2644;11118;11240" chance="12000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="2537;2514;2499" chance="10000" /><!-- shields amd helmet -->
+		<item id="40407" countmax="5" chance="7000"/><!-- star coins -->
+		<item id="39045;35233" countmax="1" chance="1000" /><!-- goromaphone(Replica) -->
+		<item id="25380" countmax="2" chance="100000"/><!-- talent token -->
+ <item id="12647;40860;40951;24684;41022;40851;13529;41241;41197;40852;41046;41048;28663;27730" countmax="1" chance="40000" /><!-- dolls and new items -->   
+    </loot>
+</monster>

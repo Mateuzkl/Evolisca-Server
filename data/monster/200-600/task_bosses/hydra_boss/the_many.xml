@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="The Many" nameDescription="The Many" race="blood" experience="85000" speed="320" evented = "25" dungeon="1" skulled="1" looting="1" manacost="0">
+	<health now="130000" max="130000" />
+	<look type="121" corpse="41162" />
+	<level min="350" max="350"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="300" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<script>
+       <event name="auto_loot"/>
+       <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-800" max="-2000" />
+		<attack name="earth" interval="2000" chance="10" length="8" spread="3" min="-1000" max="-1800">
+			<attribute key="areaEffect" value="carniphila" />
+		</attack>
+		<attack name="speed" interval="2000" chance="25" range="7" radius="4" target="1" speedchange="-300" duration="15000">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" length="8" spread="3" min="-1150" max="-2300">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" range="7" min="-1000" max="-2200">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="45">
+		<defense name="healing" interval="2000" chance="20" min="1000" max="3000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity earth="1" />
+	</immunities>
+	<loot>
+        <item id="2160" countmax="50" chance="75000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="40407" countmax="3" chance="8000"/><!-- star coins -->
+        <item id="25380" chance="2500"/><!-- talent token --> 
+        <item id="4850" countmax="1" chance="100000"/> <!-- hydra egg-->   
+        <item id="11241" countmax="1" chance="5000"/> <!-- expedition backpack-->
+    </loot>
+</monster>

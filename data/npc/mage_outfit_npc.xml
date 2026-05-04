@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Drakonix" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="130" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.mage_outfit_npc_missions)
+			if(state <= 0) then 
+				selfSay("hello "..getCreatureName(cid)..", I'm happy to see you right now. I want to ask for help. Do you want to help me? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have the money? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("Nice, we've come this far. If you want to continue, say ({yes}).", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't killed 2000 Lizards Chosen.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.mage_outfit_npc_missions, 5)
+				addAttributePoint(cid)
+				doPlayerAddOutfitId(cid, 3, 1)
+				selfSay("Congratulations! You've unlocked first addon of mage outfit and talent point.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("do you want start the last mission? ({yes}).", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Do you have all the requested items? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("To prove to me that you really want to continue the missions with me, I need 400,000,000 golden coins (400 gold nuggets).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.mage_outfit_npc_missions, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(doPay(cid, 400000000)) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.mage_outfit_npc_missions, 2)
+				addAttributePoint(cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.mage_outfit_unlock, 1)
+				selfSay("Congratulations! You've unloked mage outfit and talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("You don't have enough money,I need 400,000,000 golden coins (400 gold nuggets).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.mage_outfit_npc_missions, 3)
+			selfSay("Kill 2000 Lizards Chosen. Be careful and take care of yourself.", cid)
+			registerCreatureEvent(cid, "mage_lizards_chosen")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me Ferumbras' hat (dropped by Ferumbras).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.mage_outfit_npc_missions, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 5903) >= 1) then
+				doPlayerRemoveItem(cid, 5903, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.mage_outfit_npc_missions, 7)			
+				addAttributePoint(cid)
+				doPlayerAddOutfitId(cid, 3, 2)
+				selfSay("Congratulations! You've unlocked second mage outfit and  a talent point.", cid)
+				doGratz(cid)
+				selfSay("Really great job! Thanks for helping me.", cid)
+				_state.isidle = true 
+			else
+				selfSay("You still have to kill Ferumbras and steal his hat for me!", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

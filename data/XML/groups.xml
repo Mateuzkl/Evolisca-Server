@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<groups>
+	<group id="1" name="Player" customFlags="0"/>
+	<group id="2" name="Tutor" flags="16777216" customFlags="0" access="1"/>
+	<group id="3" name="Senior Tutor" flags="16777216" customFlags="0" access="2" maxVips="200"/>
+	<group id="4" name="Gamemaster" flags="30025042464527" customFlags="4192439" access="3" depotLimit="3000" maxVips="300"/>
+	<group id="5" name="Community Manager" flags="57172457136122" customFlags="67108863" access="4" depotLimit="4000" maxVips="400"/>
+	<group id="6" name="Administrator" flags="57172457136122" customFlags="67108863" access="5" violationReasons="23" nameViolationFlags="426" statementViolationFlags="469" depotLimit="5000" maxVips="500"/>
+</groups>

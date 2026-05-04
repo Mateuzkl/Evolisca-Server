@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Test Orc" nameDescription="an Test Orc" race="blood" experience="0" power = "4" speed="380" promoted="0">
+	<health now="1000" max="1000"/>
+	<look type="5"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="80"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+	    <event name="mechanics"/>
+  </script>
+	<attacks>
+		<attack name="melee" interval="2000" skill="40" attack="30"/>
+	</attacks>
+	<defenses armor="45" defense="50"/>	
+	<loot>
+		<item id="2152" countmin="1" countmax="100" chance="30000"/> -- platinum coin
+	</loot>
+</monster>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Kroazur" nameDescription="a kroazur" race="blood" experience="730000" evented = "8" speed="650" skulled="1" looting="1" manacost="0">
+	<health now="500000" max="500000"/>
+	<level min="2800" max="3000"/>
+	<look type="842" addons="3" head="133" body="133" legs="133" feet="133" corpse="41162" />
+	<targetchange interval="2000" chance="5" />
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag staticattack="50" />
+		<flag lightlevel="0" />
+		<flag lightcolor="0" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-9000" max="-13000" energy="1200" />
+		<attack name="manadrain" interval="2000" chance="20" range="7" min="-8000" max="-13000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="energy" interval="2000" chance="40" length="8" spread="0" min="-9000" max="-13000">
+			<attribute key="areaEffect" value="energyarea"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="25" length="8" spread="0" min="-7500" max="-13500">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="15" range="7" min="-5000" max="-8040">
+			<attribute key="shooteffect" value="poison" />
+		</attack>
+		<attack name="energycondition" interval="2000" chance="18" radius="6" target="0" min="-5300" max="-8400">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<elements>
+    <element firePercent="30" />
+    <element earthPercent="30" />
+    <element energyPercent="30" />
+    <element deathPercent="30" />
+    <element physicalPercent="30" />
+    <element holyPercent="30" />
+    <element icePercent="30" />
+  </elements>
+	<defenses armor="85" defense="85">
+		<defense name="healing" interval="1000" chance="15" min="1520" max="2300">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="2000" chance="5">
+		<voice sentence="Chrr." />
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="25380" countmax="1" chance="50"/><!-- talent token -->
+		<item id="11261" countmax="1" chance="100"/><!-- twin sun charms -->
+		<item id="3983;2495;2469;7894;8888;2500;2472;8885;8884" countmax="1" chance="4000" /><!-- legs -->
+		<item id="5462;2644;11118;11240;2537;2514;2499" countmax="1" chance="3000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="40407" chance="25"/><!-- star coins -->
+	</loot>
+</monster>

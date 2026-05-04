@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Elite Akrabuut" nameDescription="a Elite Akrabuut" race="blood" experience="75000" evented = "25" speed="550" dungeon="1" skulled="1" looting="1" manacost="0">
+	<health now="100000" max="100000"/>
+	<level min="250" max="250"/>
+	<look type="131" head="133" body="133" legs="133" feet="133" addons="3" corpse="41162"/>
+	<targetchange interval="1000" chance="40"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<strategy attack="100" defense="0"/>
+		<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag noblocked="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+       <event name="auto_loot"/>
+       <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-800" max="-1600"/>
+		<attack name="melee" interval="2000" chance="25" range="7" radius="3" target="0" min="-900" max="-1500">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+		<attack name="outfit" interval="2000" chance="11" radius="3" target="1" monster="wolf" duration="6000">
+			<attribute key="areaeffect" value="bluenote"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="25" radius="5" target="1" min="-800" max="-1500">
+			<attribute key="areaEffect" value="groundshaker"/>
+		</attack>
+	</attacks>
+	<defenses armor="41" defense="41">
+		<defense name="healing" interval="3000" chance="10" min="1000" max="3200">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="BOW TO THE POWER OF THE RUTHLESS SEVEN!" yell="1"/>
+	</voices>
+	<loot>
+        <item id="2160" countmax="50" chance="75000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="40407" countmax="3" chance="8000"/><!-- star coins -->
+        <item id="25380" chance="1000"/><!-- talent token --> 
+        <item id="5911" countmax="1" chance="100000"/> <!-- red pieces of cloth-->   
+         <item id="11241" countmax="1" chance="5000"/> <!-- expedition backpack--> 
+    </loot>
+</monster>

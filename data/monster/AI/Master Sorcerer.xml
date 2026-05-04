@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Master Sorcerer" nameDescription="a Master Sorcerer" race="blood" speed="1000" promoted="0" evented="12">
+	<health now="2800" max="2800"/>
+	<mana now="15000" max="15000"/>
+	<look type="278" corpse="6080"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="90"/>
+		<flag runonmana="40"/>
+	</flags>
+			<script> 
+  <event name="last_bastion"/>
+</script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-2900" max="-2900" range="4" target="1">
+			<attribute key="shootEffect" value="energyball"/>
+		</attack>
+
+	</attacks>
+	<defenses armor="40" defense="28" repel="10">
+	</defenses>	
+				<immunities>
+    <immunity invisible="1" />
+    <immunity paralyze="1" />
+  </immunities>
+	<elements>
+		<element energyPercent="10" />
+		<element holyPercent="10" />
+		<element icePercent="10" />
+		<element earthPercent="10" />
+		<element firePercent="10"/>
+		<element deathPercent="10" />
+		<element physicalPercent="8"/>
+	</elements>
+</monster>

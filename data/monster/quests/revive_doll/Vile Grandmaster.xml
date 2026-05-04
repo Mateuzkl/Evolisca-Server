@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Vile Grandmaster" nameDescription="a vile grandmaster" race="blood" experience="75000" bosses="2" speed="850" manacost="390">
+	<health now="1800000" max="1800000" />
+	<look type="268" head="133" body="133" legs="133" feet="133" addons="4" corpse="41162" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="0" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+	<attack name="melee" interval="1500" min="-18000" max="-25000"/>
+	<attack name="Whirlwind Throw" interval="2000" chance="45" min="-20000" max="-25000"/>
+	<attack name="Groundshaker" interval="2000" chance="30" min="-20000" max="-26000"/>
+	<attack name="bleedcondition" interval="2000" chance="20" target="1" radius="4" min="-2000" max="-3000">
+			<attribute key="shootEffect" value="throwingknife" />
+			<attribute key="areaEffect" value="redspark" />
+	</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="healing" interval="2000" chance="20" min="400" max="800">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="10"/>
+		<element firePercent="10"/>
+		<element icePercent="-10"/>
+		<element holyPercent="-10"/>
+		<element deathPercent="10"/>
+	</elements>
+	<immunities>
+      	<immunity lifedrain="1"/>
+      	<immunity paralyze="1"/>
+      	<immunity outfit="1"/>
+      	<immunity drunk="1"/>
+      	<immunity invisible="1"/>
+	</immunities>
+	<voices interval="2000" chance="13">
+		<voice sentence="I will end this now!" />
+		<voice sentence="I've seen orcs though than you!" />
+		<voice sentence="Your gods won't help you!" />
+		<voice sentence="Is that the best, they can throw at me?" />
+		<voice sentence="You'll make a fine trophy!" />
+		<voice sentence="Let's have a fight!" />
+	</voices>
+    <loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="12401" chance="7000"/><!-- bamboo stick -->
+		<item id="8888;2500;2472;8885;8884" chance="600" /><!-- armors -->
+		<item id="3983;2495;2469;7894" chance="500" /><!-- legs -->
+		<item id="5462;2644;11118;11240" chance="1200" /><!-- great shield;demon shield;crystal boots -->
+		<item id="2537;2514;2499" chance="710" /><!-- shields amd helmet -->
+		<item id="40407" chance="300"/><!-- star coins -->
+	</loot>
+</monster>

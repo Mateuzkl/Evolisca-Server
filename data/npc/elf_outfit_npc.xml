@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Elf" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="159" head="133" body="133" legs="133" feet="133"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.elf_npc_mission)
+			if(state == -1) then
+			selfSay("Hello, Do you want to pass the teleport to start the quest? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1) then -- check task.
+			if(getPlayerItemCount(cid, 5922) >= 10) then
+			doPlayerRemoveItem(cid, 5922, 10)
+            doPlayerAddExp(cid, 5000000)
+            doCreatureSetStorage(cid, PlayerStorageKeys.elf_npc_mission, 2)
+			doGratz(cid)
+			if getPlayerVocation(cid) == 4 or getPlayerVocation(cid) == 8 or getPlayerVocation(cid) == 12 then
+			local damage_reduction = getPlayerStorageValue(cid, PlayerStorageKeys.reduction_damage_npc)
+		setPlayerStorageValue(cid, PlayerStorageKeys.reduction_damage_npc, damage_reduction + 1)
+			setPlayerStorageValue(cid, PlayerStorageKeys.elf_mission_check_fix_talent, 1)
+			setPlayerStorageValue(cid, PlayerStorageKeys.attribute_points_total_storage, getPlayerStorageValue(cid, PlayerStorageKeys.attribute_points_total_storage) + 2) -- add total attribute points
+			selfSay("Congratulations! You've earned 5,000,000 experience points, a 1 damage reduction talent point and you can enter the teleport.", cid)
+			end
+			if getPlayerVocation(cid) == 1 or getPlayerVocation(cid) == 5 or getPlayerVocation(cid) == 9 or getPlayerVocation(cid) == 2 or getPlayerVocation(cid) == 6 or getPlayerVocation(cid) == 10 or getPlayerVocation(cid) == 3 or getPlayerVocation(cid) == 7 or getPlayerVocation(cid) == 11 then
+			local damage_increase = getPlayerStorageValue(cid, PlayerStorageKeys.increase_damage_npc)
+			setPlayerStorageValue(cid, PlayerStorageKeys.increase_damage_npc, damage_increase + 1)
+			setPlayerStorageValue(cid, PlayerStorageKeys.attribute_points_total_storage, getPlayerStorageValue(cid, PlayerStorageKeys.attribute_points_total_storage) + 2) -- add total attribute points
+			setPlayerStorageValue(cid, PlayerStorageKeys.elf_mission_check_fix_talent, 1)
+			selfSay("Congratulations! You've earned 5,000,000 experience points, a 1 damage increase talent point and you can enter the teleport.", cid)
+			end
+			_state.isidle = true 		
+				else
+			selfSay("I want to acquire a 10 holy orchids (dropped by Elf Royal).", cid)
+			_state.isidle = true 	                                      			
+				end
+			else
+			selfSay("You have completed all my missions, and I've provided you with all the rewards. I don't have anything else to offer you at the moment.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("Nice,I want to acquire a 10 holy orchids (dropped by Elf Royal). I look forward to your return with the items I desire.", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.elf_npc_mission, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

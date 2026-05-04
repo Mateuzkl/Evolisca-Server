@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Crypt Shambler" nameDescription="a crypt shambler" race="undead" experience="150000" skulled="1" dungeon="1" looting="1" speed="420" manacost="0">
+	<health now="45000" max="45000"/>
+	<look type="100"/>
+	<level min="600" max="600"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="dungeaon_mobs"/>
+        <event name="orb_bonus"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="2000" min="-800" max="-1500" />
+		<attack name="lifedrain" interval="1000" chance="13" range="3" min="-750" max="-1300"/>
+	</attacks>
+	<defenses armor="35" defense="40"/>
+	<voices interval="5000" chance="10">
+		<voice sentence="Uhhhhhhh!"/>
+		<voice sentence="Aaaaahhhh!"/>
+		<voice sentence="Hoooohhh!"/>
+		<voice sentence="Chhhhhhh!"/>
+	</voices>
+</monster>

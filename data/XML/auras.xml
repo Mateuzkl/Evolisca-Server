@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<auras>
+ 	<aura id="1" clientid="1422" name="Blood Circle" speed="20" premium="no"/>
+	<aura id="2" clientid="1423" name="Shadow Minions" speed="20" premium="no"/>
+	<aura id="3" clientid="1433" name="Rising Blood Skulls" speed="20" premium="no"/>
+	<aura id="4" clientid="1440" name="Blood Pool" speed="20" premium="no"/>
+	<aura id="5" clientid="1479" name="Fierce Aura" speed="20" premium="no"/>
+	<aura id="6" clientid="1572" name="Water Droplets" speed="20" premium="no"/>
+	<aura id="7" clientid="1578" name="Death Ring" speed="20" premium="no"/>
+	<aura id="8" clientid="1591" name="Energy Aura" speed="20" premium="no"/>
+	<aura id="9" clientid="1568" name="Evil Aura" speed="20" premium="no"/>
+	<aura id="10" clientid="1574" name="Angel's Crown Aura" speed="20" premium="no"/>
+	<aura id="11" clientid="1486" name="Fierce Stars Aura" speed="20" premium="no"/>
+	<aura id="12" clientid="1487" name="Fire Circle" speed="20" premium="no"/>
+	<aura id="13" clientid="1533" name="Orbs Circle" speed="20" premium="no"/>
+	<aura id="14" clientid="1538" name="Spiritual Energy" speed="20" premium="no"/>
+	<aura id="15" clientid="1529" name="Blue Aurora" speed="20" premium="no"/>
+	<aura id="16" clientid="1580" name="Blue Orbs" speed="20" premium="no"/>
+	<aura id="17" clientid="1623" name="Obliterating Aura" speed="20" premium="no"/>
+	<aura id="18" clientid="1425" name="Fire Bender" speed="20" premium="no"/>
+	<aura id="19" clientid="1483" name="Sacred Aura" speed="20" premium="no"/>
+	<aura id="20" clientid="1484" name="Soulfire Aura" speed="20" premium="no"/>
+	<aura id="21" clientid="1485" name="Courage Aura" speed="20" premium="no"/>
+	<aura id="22" clientid="1435" name="White Flash" speed="20" premium="no"/>
+	<aura id="23" clientid="1438" name="Hydrogen" speed="20" premium="no"/>
+	<aura id="24" clientid="1437" name="Shine Effect" speed="20" premium="no"/>
+	<aura id="25" clientid="1429" name="Pollution Aura" speed="20" premium="no"/>
+	<aura id="26" clientid="1643" name="Electric Aura" speed="20" premium="no"/>
+	<aura id="27" clientid="1589" name="Green Crystal Aura" speed="20" premium="no"/> <!-- used in draken elite npc -->
+	<aura id="28" clientid="1593" name="Red Diamond Aura" speed="20" premium="no"/>
+	<aura id="29" clientid="1587" name="Bora Aura" speed="20" premium="no"/> <!-- from dungeon 2500-->
+	<aura id="30" clientid="1561" name="Orbs Aura" speed="20" premium="no"/><!-- from store-->
+	<aura id="31" clientid="1535" name="Amaterasu Aura" speed="20" premium="no"/> <!-- from dung 2000 -->
+	<aura id="32" clientid="1643" name="Electromagnetic Aura" speed="20" premium="no"/>
+	<aura id="33" clientid="1427" name="Floating Aura" speed="20" premium="no"/>
+	<aura id="34" clientid="1431" name="Energy Balls Aura" speed="20" premium="no"/> <!-- from event token npc-->
+	<aura id="35" clientid="1488" name="Heavenly Aura" speed="20" premium="no"/> <!-- from dung 3000 -->
+	<aura id="36" clientid="1489" name="Red Radiant Aura" speed="20" premium="no"/> <!-- from dungeon npc for tokens-->
+</auras>
+
+

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Khlfawy" walkinterval="5000" speechbubble="2" floorchange="0">
+	<health max="100" now="100"/>
+	<look type="367" head="133" body="133" legs="133" feet="133" addons="3"/>
+	<interaction talkradius="4" idletime="30">
+	
+
+	<itemlist listid="online_items">
+		<item keywords="stamina refiller" name="stamina refiller" id="24776" buyprice="50"/>
+		<item keywords="moohtah plate" name="moohtah plate" id="23537" buyprice="100"/>
+		<item keywords="upgrade stone" name="upgrade stone" id="41048" buyprice="20"/>
+		<item keywords="remove upgraded stone" name="remove upgraded stone" id="41046" buyprice="50"/>
+		<item keywords="remove immune stone" name="remove immune stone" id="41381" buyprice="50"/>
+		<item keywords="vial with a skull remove" name="vial with a skull remove" id="37419" buyprice="150"/>
+		<item keywords="infinity potion" name="infinity potion" id="41197" buyprice="10"/>		
+		<item keywords="soul pearl" name="soul pearl" id="15434" buyprice="5"/>	
+		<item keywords="dragon blood" name="dragon blood" id="27605" buyprice="200"/>	
+  	</itemlist>
+
+	<interact keywords= "hi" focus="1">
+	<keywords>hello</keywords> 	
+		<response>
+			<action name="script">
+				<![CDATA[
+				local info = {
+    npcName = "Khlfawy",
+    currencyId = 30170,
+    currencyValue = getCreatureStorage(cid, PlayerStorageKeys.online_bounes_reward),
+    currencyName = getItemInfo(2148).name,
+    currencyNDName = "point",
+    npcOutfit = {
+         type = getCreatureOutfit(getCreatureByName("Khlfawy")).lookType,
+         head = getCreatureOutfit(getCreatureByName("Khlfawy")).lookHead,
+         body = getCreatureOutfit(getCreatureByName("Khlfawy")).lookBody,
+         legs = getCreatureOutfit(getCreatureByName("Khlfawy")).lookLegs,
+         feet = getCreatureOutfit(getCreatureByName("Khlfawy")).lookFeet,
+         addons = getCreatureOutfit(getCreatureByName("Khlfawy")).lookAddons,
+         mount = getCreatureOutfit(getCreatureByName("Khlfawy")).lookMount
+    }
+}
+
+doSendPlayerExtendedOpcode(cid,230, json.encode({action = "NPCInfo", data = info}))
+					selfSay("Hello! Welcome to my shop. I sell some items for your online points. To see the list, simply say {trade}!", cid)
+
+					if(isSorcerer(cid) or isDruid(cid)) then
+						_state.topic = 1
+					elseif(isKnight(cid)) then
+						_state.topic = 3
+					else
+						_state.topic = 2
+					end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="trade" topic="1">
+	<list>online_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="trade" topic="2">
+	<list>online_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="trade" topic="3">
+	<list>online_items</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact event="onPlayerShopBuy">
+		<response>
+			<action name="price" value="|BUYPRICE|"/>
+			<action name="script">
+			<![CDATA[
+				if(getCreatureStorage(cid, PlayerStorageKeys.online_bounes_reward) >= _state.amount * _state.price) then  
+					local count = 0
+					for count=0, _state.amount-1 do
+						local result = doPlayerAddItem(cid, _state.itemid, _state.subtype, 0)
+
+						if(not result) then
+							if(count == 0) then
+								selfSay("Sorry, but you don't have room to take it.", cid)
+								return
+							else
+								selfSay("I've sold some for you, but it seems you can't carry more than this. I won't take more money than necessary.", cid)
+								doCreatureSetStorage(cid, PlayerStorageKeys.online_bounes_reward, getCreatureStorage(cid, PlayerStorageKeys.online_bounes_reward) - count * _state.price)
+								return
+							end
+						end
+					end
+
+					doPlayerSendTextMessage(cid, MESSAGE_INFO_DESCR, "You have bought ".._state.amount.."x "..getItemNameById(_state.itemid).." for ".._state.price * _state.amount.." online points.")
+					doCreatureSetStorage(cid, PlayerStorageKeys.online_bounes_reward, getCreatureStorage(cid, PlayerStorageKeys.online_bounes_reward) - _state.price * _state.amount)
+					local info = {
+                    currencyValue = getCreatureStorage(cid, PlayerStorageKeys.online_bounes_reward)
+                     }
+					doSendPlayerExtendedOpcode(cid,230, json.encode({action = "CurrencyUpdate", data = info}))
+				else
+					selfSay("Sorry, you do not have enough point.", cid)
+				end
+			]]>
+			</action>
+		</response>
+	</interact>
+
+	<interact keywords="no" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[  
+		selfSay("Well, was a pleasure talking to you. Come back if you change your mind", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact event="onPlayerShopClose" focus="0">
+		<response text="It was a pleasure to help you."/>
+	</interact>
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[  
+		selfSay("Good bye!", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

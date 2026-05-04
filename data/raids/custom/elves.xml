@@ -1,0 +1,41 @@
+<raid>		
+	<announce delay="0" type="event" message="Group of elven scouts has been caught outside of Elf Fortess!"/>
+	<script delay="10" file="raidevent.lua" />
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+		<monster name="raiding elf" amount="20"/>
+		<monster name="raiding elf scout" amount="20"/>
+	</areaspawn>
+
+	<announce delay="75" type="event" message="Huge army of elves is preparing for an attack!"/>
+
+	<announce delay="90" type="event" message="Army of elves is starting their attack on the city! Defend the city!"/>
+	<script delay="105" file="elves.lua" /><!--1-->
+	<script delay="135" file="elves.lua" /><!--2-->
+	<script delay="165" file="elves.lua" /><!--3-->
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+		<monster name="raiding elf scout" amount="28"/>
+	</areaspawn>
+
+	<announce delay="190" type="event" message="Elves bringing their mages to the fight!"/>
+	<script delay="200" file="elves.lua" /><!--4-->
+	<script delay="225" file="elves.lua" /><!--5-->
+	<announce delay="250" type="event" message="Evolisca is under attack! Intruders have breached the city walls!"/>
+
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+		<monster name="raiding elf arcanist" amount="20"/>
+		<monster name="raiding elf" amount="25"/>
+		<monster name="raiding elf scout" amount="20"/>
+	</areaspawn>
+
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+		<monster name="raiding elf arcanist" amount="20"/>
+		<monster name="raiding elf" amount="25"/>
+		<monster name="raiding elf scout" amount="20"/>
+	</areaspawn>	
+              <announce delay="295" type="event" message="Their leaders are here! We are doomed!"/>
+	<script delay="295" file="elves.lua" /><!--6-->
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+	</areaspawn>
+             
+	<script delay="520" file="raidevent.lua" />
+</raid>

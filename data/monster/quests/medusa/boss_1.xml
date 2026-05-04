@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Arkanaz" nameDescription="a arkanaz" race="undead" experience="3000" speed="450" skulled="2" looting="1" manacost="300">
+	<health now="100000" max="100000"/>
+	<look type="33" corpse="41162"/>
+	<targetchange interval="10000" chance="0"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="75"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="boss_summoner"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-1500" max="-2500"/>
+		<attack name="death" interval="2000" chance="35" length="5" spread="2" min="-1500" max="-2200">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="55" radius="5" target="0" min="-1500" max="-2500">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35"/>	
+</monster>

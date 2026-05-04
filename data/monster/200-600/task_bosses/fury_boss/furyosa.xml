@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Furyosa" nameDescription="Furyosa" race="blood" experience="95000" speed="560" evented = "25" dungeon="1" skulled="1" looting="1" manacost="0">
+	<health now="170000" max="170000" />
+	<level min="400" max="400"/>
+	<look type="149" head="133" body="133" legs="133" feet="133" addons="3" corpse="41162" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+       <event name="auto_loot"/>
+       <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-1500" max="-3100"/>
+		<attack name="death" interval="2000" chance="20" target="0" radius="6" min="-1500" max="-3500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="10" length="8" spread="0" min="-650" max="-950">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" length="8" spread="3" min="-1550" max="-3500">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="5" length="8" spread="0" min="-1000" max="-2500">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="18" radius="5" target="1" min="-1200" max="-3200">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="7000" chance="20" min="1500" max="7000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Fury" interval="2000" chance="18" />
+	</summons>
+	<voices interval="2000" chance="7">
+		<voice sentence="MUHAHA!" />
+		<voice sentence="Back in black!" />
+		<voice sentence="Die!" />
+		<voice sentence="Dieeee!" />
+		<voice sentence="Caaarnaaage!" />
+		<voice sentence="Ahhhhrrrr!" />
+	</voices>
+	<loot>
+        <item id="2160" countmax="100" chance="75000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="40407" countmax="3" chance="8000"/><!-- star coins -->
+        <item id="25380" chance="4500"/><!-- talent token --> 
+        <item id="5944" countmax="1" chance="100000"/> <!-- soul orb-->   
+        <item id="36455;11423" countmax="1" chance="1000"/> <!-- wild desert rose--> 
+        <item id="11241" countmax="1" chance="8000"/> <!-- expedition backpack--> 
+    </loot>
+</monster>

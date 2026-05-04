@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Rebekka" walkinterval="5000" floorchange="0">
+<health now="100" max="100"/>
+<look type="150" head="75" body="10" legs="120" feet="22" addons="1"/>
+<interaction talkradius="3" idletime="90">
+	
+	<itemlist listid="mage">
+		<item keywords="mana potion" name="mana potion" id="7620" buyprice="100"/>
+		<item keywords="strong mana potion" name="strong mana potion" id="7589" buyprice="750"/>
+		<item keywords="great mana potion" name="great mana potion" id="7590" buyprice="100"/>
+		<item keywords="ultimate mana potion" name="ultimate mana potion" id="26029" buyprice="750"/>
+		<item keywords="strong mana rune" name="strong mana rune" id="2297" buyprice="100"/>
+		<item keywords="great mana rune" name="great mana rune" id="2296" buyprice="750"/>
+		<item keywords="supreme mana rune" name="supreme mana rune" id="2299" buyprice="100"/>
+
+
+		<item keywords="magic wall rune" name="magic wall rune" id="2293" buyprice="750"/>
+		<item keywords="wild growth rune" name="wild growth rune" id="2269" buyprice="100"/>
+		<item keywords="fire bomb rune" name="fire bomb rune" id="2305" buyprice="750"/>
+		<item keywords="destroy field rune" name="destroy field rune" id="2261" buyprice="100"/>
+		<item keywords="fire field rune" name="fire field rune" id="2301" buyprice="1125"/>
+		<item keywords="energy field rune" name="energy field rune" id="2277" buyprice="1125"/>
+		
+  	</itemlist>
+
+  	<itemlist listid="archer">
+  		<item keywords="great spirit potion" name="great spirit potion" id="8472" buyprice="100"/>
+		<item keywords="ultimate spirit potion" name="ultimate spirit potion" id="26030" buyprice="750"/>
+		<item keywords="strong spirit rune" name="strong spirit rune" id="2281" buyprice="100"/>
+		<item keywords="great spirit rune" name="great spirit rune" id="2278" buyprice="750"/>
+		<item keywords="ultimate spirit rune" name="ultimate spirit rune" id="2280" buyprice="100"/>
+		<item keywords="supreme spirit rune" name="supreme spirit rune" id="2282" buyprice="750"/>
+		<item keywords="soul spirit rune" name="soul spirit rune" id="2284" buyprice="100"/>
+
+
+		<item keywords="magic wall rune" name="magic wall rune" id="2293" buyprice="750"/>
+		<item keywords="wild growth rune" name="wild growth rune" id="2269" buyprice="100"/>
+		<item keywords="fire bomb rune" name="fire bomb rune" id="2305" buyprice="750"/>
+		<item keywords="destroy field rune" name="destroy field rune" id="2261" buyprice="100"/>
+		<item keywords="fire field rune" name="fire field rune" id="2301" buyprice="1125"/>
+		<item keywords="energy field rune" name="energy field rune" id="2277" buyprice="1125"/>
+		
+  	</itemlist>
+
+  	<itemlist listid="knight">
+		<item keywords="mana rune" name="mana rune" id="2265" buyprice="100"/>
+		<item keywords="strong health potion" name="strong health potion" id="7588" buyprice="750"/>
+		<item keywords="great health potion" name="great health potion" id="7591" buyprice="100"/>
+		<item keywords="ultimate health potion" name="ultimate health potion" id="8473" buyprice="750"/>
+		<item keywords="supreme health potion" name="supreme health potion" id="26031" buyprice="100"/>
+		<item keywords="strong health rune" name="strong health rune" id="2272" buyprice="750"/>
+		<item keywords="great health rune" name="great health rune" id="2275" buyprice="100"/>
+		<item keywords="supreme health rune" name="supreme health rune" id="2276" buyprice="750"/>
+		
+
+		<item keywords="magic wall rune" name="magic wall rune" id="2293" buyprice="750"/>
+		<item keywords="wild growth rune" name="wild growth rune" id="2269" buyprice="100"/>
+		<item keywords="fire bomb rune" name="fire bomb rune" id="2305" buyprice="750"/>
+		<item keywords="destroy field rune" name="destroy field rune" id="2261" buyprice="100"/>
+		<item keywords="fire field rune" name="fire field rune" id="2301" buyprice="1125"/>
+		<item keywords="energy field rune" name="energy field rune" id="2277" buyprice="1125"/>
+		
+  	</itemlist>
+
+	<interact keywords="hi" focus="1">	
+		<response>
+			<action name="script">
+				<![CDATA[
+					selfSay("Hello! Welcome to my shop. I've got plenty of G1-2 equipment to {offer}, you'll surely like it!", cid)
+
+					if(isSorcerer(cid) or isDruid(cid)) then
+						_state.topic = 1
+					elseif(isKnight(cid)) then
+						_state.topic = 3
+					else
+						_state.topic = 2
+					end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="offer" topic="1">
+	<list>mage</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="offer" topic="2">
+	<list>archer</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact keywords="offer" topic="3">
+	<list>knight</list>
+   	<response>
+	<action name="script">
+	<![CDATA[     
+		openShopWindow(cid, itemlist, -1, -1)
+	]]> 
+	</action>
+	</response>
+	</interact>
+
+	<interact event="onPlayerShopBuy">
+		<response>
+			<action name="price" value="|BUYPRICE|"/>
+			<action name="script">
+			<![CDATA[
+				if(canPay(cid, _state.amount * _state.price)) then
+					local count = 0
+					for count=0, _state.amount-1 do
+						local result = doPlayerAddItem(cid, _state.itemid, _state.subtype, 0)
+
+						if(not result) then
+							if(count == 0) then
+								selfSay("Sorry, but you don't have room to take it.", cid)
+								return
+							else
+								selfSay("I've sold some for you, but it seems you can't carry more than this. I won't take more money than necessary.", cid)
+								doPay(cid, count * _state.price)
+								return
+							end
+						end
+					end
+
+					 selfSay("You have bought ".._state.amount.."x "..getItemNameById(_state.itemid).." for ".._state.price * _state.amount.." gold coins.", cid)
+					doPay(cid, _state.price * _state.amount)
+				else
+					selfSay("Sorry, you do not have enough gold.", cid)
+				end
+			]]>
+			</action>
+		</response>
+	</interact>
+
+	<interact keywords="no" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[  
+		selfSay("Well, was a pleasure talking to you. Come back if you change your mind", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact event="onPlayerShopClose" focus="0">
+		<response text="It was a pleasure to help you."/>
+	</interact>
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[  
+		selfSay("Good bye!", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

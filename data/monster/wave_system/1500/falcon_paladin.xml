@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Falcon Paladin" nameDescription="an falcon paladin" race="undead" experience="380000" speed="750">
+	<health now="380000" max="380000"/>
+	<look type="1071" head="133" body="133" legs="133" feet="133" addons="3" corpse=""/>
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonfire="1"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-4000" max="-6000"/>
+		<attack name="physical" interval="2000" chance="25" range="10" min="-4000" max="-6000">
+			<attribute key="shootEffect" value="royalspear" />
+		</attack>
+		<attack name="physical" interval="2000" chance="25" range="1" min="-4000" max="-7500">
+			<attribute key="shootEffect" value="bolt" />
+		</attack>
+		<attack name="energy beam" chance="25" interval="2000" min="-4000" max="-6500"/>
+	</attacks>
+	<defenses armor="82" defense="82"/>
+	<elements>
+    <element firePercent="30" />
+    <element earthPercent="30" />
+    <element energyPercent="30" />
+    <element deathPercent="30" />
+    <element physicalPercent="30" />
+    <element holyPercent="30" />
+    <element icePercent="30" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+	</loot>
+</monster>

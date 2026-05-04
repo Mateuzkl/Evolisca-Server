@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dead Lord" nameDescription="the Dead Lord" race="venom" experience="500000000" speed="800" manacost="0" damagereduction="30" damagepenetration="25" evented = "25" looting="1">
+    <health now="910000000" max="910000000"/>
+    <look type="1716" corpse="41162"/>
+    <targetchange interval="20000" chance="30"/>
+    <strategy attack="100" defense="0"/>
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="1"/>
+        <flag targetdistance="1"/>
+        <flag staticattack="85"/>
+        <flag runonhealth="0"/>
+        <flag lootmessage="1"/>
+    </flags>
+    <script>
+        <event name="mechanics"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+    <attacks>    
+        <attack name="melee" interval="2000" min="-45000" max="-62000"/>
+        <attack name="death" interval="1000" chance="35" radius="9" target="0" min="-45000" max="-56000">
+            <attribute key="areaEffect" value="mortarea"/>
+        </attack>
+        <attack name="ranged_stun_stone" interval="2000" chance="40" range="5"/>
+        <attack name="death" interval="1000" chance="35" radius="5" target="0" min="-45000" max="-60000">
+            <attribute key="areaEffect" value="mortarea"/>
+            <attribute key="shootEffect" value="death"/>
+        </attack>   
+        <attack name="drunk" interval="2000" chance="10" length="3" spread="2" duration="5000">
+            <attribute key="areaEffect" value="rednote" />
+        </attack> 
+        <attack name="fire" interval="2000" chance="50" length="8" spread="3" min="-45000" max="-65000">
+            <attribute key="shootEffect" value="fire"/>
+            <attribute key="areaEffect" value="firearea"/>
+        </attack>
+        <attack name="earth" interval="2000" chance="50" target="1" range="5" radius="2" min="-48000" max="-60000">
+            <attribute key="shootEffect" value="poison"/>
+            <attribute key="areaEffect" value="poison"/>
+        </attack>
+        <attack name="fire" interval="2000" chance="30" range="7" radius="7" target="1" min="-48000" max="-65000">
+            <attribute key="shootEffect" value="fire"/>
+            <attribute key="areaEffect" value="firearea"/>
+        </attack>
+        <attack name="manadrain" interval="1000" chance="25" radius="4" target="0" min="-43000" max="-68000">
+            <attribute key="areaEffect" value="energyarea"/>
+        </attack>
+        <attack name="poisoncondition" interval="2000" chance="35" length="0" spread="0" min="-4280" max="-5850">
+            <attribute key="areaEffect" value="greenspark"/>
+        </attack>
+        <attack name="lifedrain" interval="1000" chance="30" radius="14" target="0" min="-45000" max="-65000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </attack>
+    </attacks>
+    <defenses armor="200" defense="200">
+        <defense name="healing" interval="5000" chance="35" min="100000" max="200000">
+            <attribute key="areaEffect" value="greenshimmer"/>
+        </defense>
+        <defense name="speed" interval="1000" chance="8" speedchange="1901" duration="5000">
+            <attribute key="areaEffect" value="redshimmer"/>
+        </defense>
+    
+    </defenses>
+    <immunities>
+        <immunity lifedrain="1"/>
+        <immunity paralyze="1"/>
+        <immunity outfit="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+    </immunities>    
+    <loot>
+    </loot>
+</monster>

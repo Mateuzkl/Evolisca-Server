@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Berserker" nameDescription="a berserker" race="blood" experience="0" monsterLevel="0" speed="900" promoted="0" evented="12">
+	<health now="6600" max="6600"/>
+	<look type="278" corpse="6080"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="10"/>
+		<flag armpenpercent="15"/>
+		<flag respenpercent="15"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1000" min="-850" max="-1400" critchance="30"/>
+		
+		<attack name="Colossus Smash" interval="5000" chance="15"/>
+		<attack name="Fear Target" interval="15000" chance="75"/>	
+		<attack name="Bash" interval="15000" chance="75"/>
+	</attacks>
+	<defenses armor="1310" defense="1360" dodge="10">
+		<defense name="knight_healing" interval="100"/>
+	</defenses>	
+</monster>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Ballguard" nameDescription="a Ballguard" race="blood" experience="3000" skulled="2" looting="1" speed="800">
+	<health now="150000" max="150000" />
+	<look type="1794" corpse="41162"/>
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag ignorespawnboost="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-8500" max="-11000"/>
+		<attack name="Berserk" interval="2000" chance="30" min="-7500" max="-12000"/>
+		<attack name="physical" interval="2000" chance="20" range="7" min="-7500" max="-10500">
+			<attribute key="shootEffect" value="smallstone" />
+		</attack>
+	</attacks>
+	<defenses armor="95" defense="95" />
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+</monster>
+

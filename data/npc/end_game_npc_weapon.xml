@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Suzan" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="279" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.end_game_weapon_npc)
+			if(state <= 0) then 
+				selfSay("Do you ready to enter the quest? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have killed all draken warmaster? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("Do you have killed all draken warmaster? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 3) then
+				selfSay("I am expressing my readiness to demonstrate that I am fully prepared to take responsibility for this task. ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 4) then
+				if(getPlayerItemCount(cid, 40407) >= 500 and getPlayerItemCount(cid, 2157) >= 500) then
+				doPlayerRemoveItem(cid, 40407, 500)
+				doPlayerRemoveItem(cid, 2157, 500)
+				doCreatureSetStorage(cid, PlayerStorageKeys.end_game_weapon_npc, 5)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned a talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("Bring me 500x star coins, 500x gold nuggets and once you return.", cid)
+			end
+			_state.isidle = true  
+			elseif(state == 5) then
+				selfSay("Are you ready for the final mission? ({yes})", cid)	
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Do you have everything I requested? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Kill 25000 of draken warmaster, be careful on yourself.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.end_game_weapon_npc, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getCreatureStorage(cid, PlayerStorageKeys.end_game_weapon_kill_count) >= 25000) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.end_game_weapon_npc, 3)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned a talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("You have to Kill 25000 of draken warmaster , be careful on yourself.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 500x star coins, 500x gold nuggets and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.end_game_weapon_npc, 4)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 500x dark bells (dropped by Ice Lich).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.end_game_weapon_npc, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 37431) >= 500) then
+				doPlayerRemoveItem(cid, 37431, 500)
+				doCreatureSetStorage(cid, PlayerStorageKeys.end_game_weapon_npc, 7)		
+				doCreatureSetStorage(cid, PlayerStorageKeys.end_game_weapon_enter_tp, 1)	
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned 1 talent points and you can now enter the teleport.", cid)
+				doGratz(cid)
+			else
+				selfSay("bring me 500x dark bells (dropped by Ice Lich).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the items.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Sevnr" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="2438" head="133" body="133" legs="133" feet="133" addons="3" mount="2422"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.easter_bunny_npc_missions)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("If you are interested in proceeding with me, please say ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't killed 25000 of Organic Matters.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.easter_bunny_npc_missions, 5)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				doPlayerAddItem(cid, 46841, 1)
+				selfSay("Congratulations! You’ve earned 3 Talent Points and received Grand Sanguine Claws.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("Do you ready to last mission? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 5x Amber Crusher (dropped by Organic Matter), and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.easter_bunny_npc_missions, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 46831) >= 5) then
+				doPlayerRemoveItem(cid, 46831, 5)
+				doCreatureSetStorage(cid, PlayerStorageKeys.easter_bunny_npc_missions, 2)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned a talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("You need to bring me 5x Amber Crusher (dropped by Organic Matter).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.easter_bunny_npc_missions, 3)
+			selfSay("Kill 25000 of Organic Matters, be careful on yourself.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 10x mighty demonic core essence (dropped by Easter Bunny) and 3x grand slime potion (dropped by Grand Slime).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.easter_bunny_npc_missions, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 46815) >= 10 and getPlayerItemCount(cid, 46581) >= 3) then
+				doPlayerRemoveItem(cid, 46815, 10)
+				doPlayerRemoveItem(cid, 46581, 3)
+				doCreatureSetStorage(cid, PlayerStorageKeys.easter_bunny_npc_missions, 7)			
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned a 5 talent point and You have unlocked Pallbearer mount.", cid)
+				doGratz(cid)
+				doPlayerAddMount(cid, 220)
+				_state.isidle = true 
+			else
+				selfSay("bring me 10x mighty demonic core essence (dropped by Easter Bunny) and 3x grand slime potion (dropped by Grand Slime).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

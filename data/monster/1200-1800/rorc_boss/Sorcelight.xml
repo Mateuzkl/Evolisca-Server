@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Sorcelight" nameDescription="an Sorcelight" race="blood" experience="199000000" evented = "25" skulled="2" looting="1" speed="900" damagereduction="30" damagepenetration="30" manacost="0">
+	<health now="180000000" max="180000000"/>
+	<look type="1729" corpse="41162"/>
+	<targetchange interval="3000" chance="50"/>
+	<strategy attack="130" defense="0"/>
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="95"/>
+		<flag runonhealth="0"/>
+	</flags>
+	 <script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="spawn_for_time"/>
+	</script> 
+	<attacks>
+		<attack name="melee" interval="1000" min="-48000" max="-63000"/>
+		<attack name="energy" interval="2000" chance="25" range="7" min="-48000" max="-63000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="ice" interval="2000" chance="23" range="6" min="-48000" max="-68000">
+			<attribute key="shootEffect" value="ice"/>
+			<attribute key="areaEffect" value="iceattack"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="35" radius="6" target="0" speedchange="-1900" duration="6000">
+			<attribute key="areaEffect" value="smallplants"/>
+		</attack>
+		<attack name="gaz'haragoth iceball" interval="2000" chance="24" min="-65000" max="-78000"/>
+	</attacks> 
+	<defenses armor="50" defense="60">
+		<defense name="healing" interval="1000" chance="15" min="1520" max="2300">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+	</loot>
+</monster>
+

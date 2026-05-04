@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Elf" nameDescription="a elf" race="blood" experience="110000" speed="550" skulled="1" evented = "3" looting="1" manacost="0">
+	<health now="50000" max="50000"/>
+	<look type="159" head="133" body="133" legs="133" feet="133" corpse="41162"/>
+	<targetchange interval="2000" chance="10"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="1"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="2"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="auto_loot"/>
+    </script>
+	<attacks>
+		<attack name="physical" interval="2000" range="7" min="-1500" max="-2100">
+			<attribute key="shootEffect" value="arrow" />
+		</attack>
+		<attack name="physical" interval="2000" chance="35" range="7" min="-1300" max="-2100">
+			<attribute key="shootEffect" value="sniperarrow"/>
+		</attack>
+		<attack name="death" interval="2000" chance="30" range="7" min="-1400" max="-2000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="smallclouds" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35">
+		<defense name="healing" interval="1000" chance="25" min="600" max="1200">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="10" />
+    <element earthPercent="10" />
+    <element energyPercent="10" />
+    <element deathPercent="10" />
+    <element physicalPercent="10" />
+    <element holyPercent="10" />
+    <element icePercent="10" />
+  </elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ulathil beia Thratha!"/>
+		<voice sentence="Bahaha aka!"/>
+		<voice sentence="You are not welcome here."/>
+		<voice sentence="Flee as long as you can."/>
+		<voice sentence="Death to the defilers!"/>
+	</voices>
+	<loot>
+		<item id="2148" countmax="80" chance="36500"/><!-- gold coin -->
+		<item id="2148" countmax="70" chance="36500"/><!-- gold coin -->
+		<!-- <item id="26401" countmax="1" chance="10"/> old silver key -->
+		<item id="2498;2516;2466;2470" countmax="1" chance="1500"/><!-- royal helmet dragon shield golden armor golden legs-->
+		<item id="7884;2536;2195;2487;2519;2491;2488;2492" countmax="1" chance="2000"/><!-- terra mantle medusa shield boots of haste crown armor crown shield crown helmet crown legs dragon scale mail-->
+		<item id="40407"  countmax="1" chance="25"/><!-- star coins -->
+	</loot>
+</monster>

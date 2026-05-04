@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Ployus" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="2161" head="40" body="40" legs="55" feet="55" addons="2"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.new_legendary_warrior_missions)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you killed the boss? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("If you are interested in proceeding with me, please say ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't killed kill 3000 rahemos.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				selfSay("Truth be told. Here's the reward I promised.", cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.new_legendary_warrior_missions, 5)
+				addAttributePoint(cid)
+				doPlayerAddOutfitId(cid,67,2)
+				selfSay("Now I can reward you with the mighty sword addon and talent point.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("Do you interstaning? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Hi! I'm here to test your strength. If you're strong enough to wear legendary warrior's outfit, Proceed to the lowest floor, kill the boss, and then return to me.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.new_legendary_warrior_missions, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getCreatureStorage(cid, PlayerStorageKeys.legendary_warrior_unlock) == 1) then
+				doCreatureSetStorage(cid, PlayerStorageKeys.new_legendary_warrior_missions, 2)
+				addAttributePoint(cid)
+				selfSay("Huh, Good Job!", cid)
+				doGratz(cid)
+			else
+				selfSay("If you're strong enough to wear legendary warrior's outfit, Proceed to the lowest floor, kill the boss.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.new_legendary_warrior_missions, 3)
+			selfSay("kill 3000 of rahemos, be careful on yourself.", cid)
+			registerCreatureEvent(cid, "rahemos_mission")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("You need to bring me 100 bamboo sticks (dropped by defiler), 100 black hoods (dropped by vexclaw) and 100 frosty hearts (dropped by azure dragon)... Come back when you will have them.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.new_legendary_warrior_missions, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 12401) >= 100 and getPlayerItemCount(cid, 10562) >= 100 and getPlayerItemCount(cid, 10578) >= 100) then
+				doPlayerRemoveItem(cid, 12401, 100)
+				doPlayerRemoveItem(cid, 10562, 100)
+				doPlayerRemoveItem(cid, 10578, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.new_legendary_warrior_missions, 7)
+				selfSay("Great choice! Here is your helmet addon, have a nice day!", cid)
+				doPlayerAddOutfitId(cid, 67, 1)
+				addAttributePoint(cid)
+				doGratz(cid)
+			else
+				selfSay("You need to bring me 100 bamboo sticks (dropped by defiler), 100 black hoods (dropped by vexclaw) and 100 frosty hearts (dropped by azure dragon)... Come back when you will have them.", cid)
+			end
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

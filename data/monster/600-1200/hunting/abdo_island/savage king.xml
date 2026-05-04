@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Savage King" nameDescription="savage king" race="undead" experience="700000" evented = "25" skulled="2" looting="1" speed="450">
+	<health now="7000000" max="7000000" />
+	<look type="1659" corpse="41162" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+		<event name="RewardChestDeath"/>
+		<event name="first_boss_kill_talent"/>
+		<event name="spawn_for_time"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-9000" max="-11000"/>
+		<attack name="lifedrain" interval="2000" chance="40" length="8" spread="0"  min="-11000" max="-18000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="25" radius="5" target="0" min="-11000" max="-18000">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="energy" interval="2000" chance="30" range="7" min="-13000" max="-20000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="fire" interval="2000" chance="25" range="7" radius="4" target="1" min="-10000" max="-16000">
+      <attribute key="shootEffect" value="fire"/>
+      <attribute key="areaEffect" value="firearea"/>
+    </attack>
+	</attacks>
+	<defenses armor="85" defense="85">
+		<defense name="healing" interval="2000" chance="15" min="1500" max="300">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+				<defense name="speed" interval="2000" chance="10" speedchange="10000" duration="15000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="25" />
+    <element earthPercent="25" />
+    <element energyPercent="25" />
+    <element deathPercent="25" />
+    <element physicalPercent="25" />
+    <element holyPercent="25" />
+    <element icePercent="25" />
+  </elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<loot>
+    </loot>
+</monster>
+

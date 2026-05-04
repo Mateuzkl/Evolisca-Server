@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Paladin" nameDescription="a Paladin" race="blood" experience="0" monsterLevel="0" speed="750" promoted="0" evented="11">
+	<health now="4800" max="4800"/>
+	<mana now="5000" max="5000"/>
+	<look type="278" corpse="6080"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="30"/>
+		<flag armpenpercent="25"/>
+		<flag respenpercent="15"/>
+	</flags>
+	<attacks>
+		<attack name="physical" interval="1000" min="-1200" max="-1800" range="4" target="1" critchance="45">
+			<attribute key="shootEffect" value="powerbolt"/>
+		</attack>
+	</attacks>
+	<defenses armor="1010" defense="1060" dodge="10" repel="10">		
+	</defenses>	
+</monster>

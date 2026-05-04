@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Orc Rider" nameDescription="an orc rider" race="blood" experience="2500" skulled="1" evented = "1" looting="1" speed="400" manacost="490">
+	<health now="18000" max="18000" />
+	<look type="4" corpse="41162" />
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="1" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-650" max="-1100" />
+	</attacks>
+	<defenses armor="9" defense="9">
+		<defense name="speed" interval="2000" chance="15" speedchange="200" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="20" />
+		<element holyPercent="10" />
+		<element earthPercent="-10" />
+		<element deathPercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Grrrrrrr" />
+		<voice sentence="Orc arga Huummmak!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="50" chance="15000"/><!-- gold coin -->
+		<item id="2666" countmax="2" chance="9000"/><!-- meat -->
+		<item id="2497" chance="1300"/><!-- crsuder helmet -->
+		<item id="2529" chance="1100"/><!-- black shield -->
+		<item id="2477;7895" chance="1000"/><!-- knight legs magic legs-->
+	</loot>
+</monster>

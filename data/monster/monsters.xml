@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monsters>
+	<monster name="crusader" file="AI/crusader.xml" special=""/>
+	<monster name="archer" file="AI/archer.xml" special=""/>
+	<monster name="wizard" file="AI/wizard.xml" special=""/>
+	<monster name="priest" file="AI/priest.xml" special=""/>
+	
+	<monster name="Test Orc" file="test_mobs/test_orc.xml"/>
+
+	<monster name="Grinch Clan Goblin" file="raid/grinch_clan_goblin.xml"/>
+	<monster name="penguin summoner" file="raid/pinguin summoner.xml"/>
+	<monster name="penguin runner" file="raid/pinguin runner.xml"/>
+	<monster name="Safroot" file="raid/safroot.xml"/>
+	<monster name="Ugly" file="events/special_boss_event/ugly.xml"/>
+	<monster name="DeathWing" file="events/special_boss_event/DeathWing.xml"/>
+	<monster name="Zushuka" file="events/special_boss_event/zushuka.xml"/>
+	<monster name="Demontor" file="events/special_boss_event/Demontor.xml"/>
+	
+    <!-- daily bosses-->
+	<monster name="Jungle Core" file="daily_bosses/Jungle Core.xml"/>
+	<monster name="The Guru" file="daily_bosses/The Guru.xml"/>
+	<monster name="Xiarax" file="daily_bosses/Xiarax.xml"/>
+	<monster name="Zorah" file="daily_bosses/Zorah.xml"/>
+	
+    <!-- weekly bosses-->
+	<monster name="Frostbite Leviathan" file="weekly_bosses/frostbite_leviathan.xml"/>
+	<monster name="Gaze of The Abyss" file="weekly_bosses/gaze_of_the_abyss.xml"/>
+	<monster name="Skalon" file="weekly_bosses/skalon.xml"/>
+	<monster name="Hunter of Zviath" file="weekly_bosses/hunter of zviath.xml"/>
+
+	<!-- daily reward -->
+	<monster name="Ancient Scarab" file="daily_quest/boss/ancient_scarab.xml"/>
+	<monster name="High Voltage Elemental" file="daily_quest/high voltage elemental.xml" />
+	<monster name="Cave Devourer" file="daily_quest/Cave Devourer.xml" />
+	<monster name="Tunnel Tyrant" file="daily_quest/Tunnel Tyrant.xml" />
+	
+	<!-- Events -->
+	<monster name="big foot" file="events/big_foot/big foot.xml"/>
+	<monster name="bomberman" file="events/bomber/bomberman.xml"/>
+	
+	<!-- Roshamuul -->
+	<monster name="Betrayed Wraith" file="Roshamuul/betrayed_wraith.xml"/>
+	<monster name="Blightwalker" file="Roshamuul/blightwalker.xml"/>
+	<monster name="Choking Fear" file="Roshamuul/choking_fear.xml"/>
+	<monster name="Dark Torturer" file="Roshamuul/dark_torturer.xml"/>
+	<monster name="Demon Outcast" file="Roshamuul/demon_outcast.xml"/>
+	<monster name="Energy Elemental" file="Roshamuul/energy_elemental.xml"/>
+	<monster name="Frazzlemaw" file="Roshamuul/frazzlemaw.xml"/>
+	<monster name="Guzzlemaw" file="Roshamuul/guzzlemaw.xml"/>
+	<monster name="Hellhound" file="Roshamuul/hellhound.xml"/>
+	<monster name="Juggernaut" file="Roshamuul/juggernaut.xml"/>
+	<monster name="Retching Horror" file="Roshamuul/retching_horror.xml"/>
+	<monster name="Shock Head" file="Roshamuul/shock_head.xml"/>
+	<monster name="Silencer" file="Roshamuul/silencer.xml"/>
+	<monster name="Terrorsleep" file="Roshamuul/terrorsleep.xml"/>
+	<monster name="Enfeebled Silencer" file="Roshamuul/enfeebled_silencer.xml"/>
+	<monster name="Weakened Frazzlemaw" file="Roshamuul/weakened_frazzlemaw.xml"/>
+	<monster name="Sight Of Surrender" file="Roshamuul/sight_of_surrender.xml"/>
+	<monster name="Feversleep" file="Roshamuul/feversleep.xml"/>
+	<monster name="Omrafir" file="Roshamuul/bosses/omrafir.xml"/>
+	<monster name="Gaz'Haragoth" file="Roshamuul/bosses/Gaz'Haragoth.xml"/>
+	<monster name="Golden Champion" file="Roshamuul/bosses/Golden Champion.xml"/>
+	<monster name="Arachnid Queen" file="Roshamuul/bosses/arachnid_queen.xml"/>
+	<monster name="Ashee" file="Roshamuul/bosses/Ashee.xml"/>
+	<monster name="Cinnamon Ibex" file="Roshamuul/bosses/Cinnamon Ibex.xml"/>
+	<monster name="Senkken" file="Roshamuul/bosses/senkken.xml"/>
+	<monster name="Tyrn" file="Roshamuul/bosses/Tyrn.xml"/>
+
+	<!-- 1-200 -->
+	<monster name="Dromedary" file="1-200/dromedary.xml" />
+	<monster name="Bog Raider" file="1-200/hunting/bog raider.xml"/>
+	<monster name="Tortoise" file="1-200/hunting/tortoise.xml"/>
+	<monster name="Carrion Worm" file="1-200/hunting/carrion worm.xml"/>
+	<monster name="Cyclops Drone" file="1-200/hunting/cyclops_drone.xml"/>
+	<monster name="Cyclops" file="1-200/hunting/cyclops.xml"/>
+	<monster name="Demon Skeleton" file="1-200/hunting/demon skeleton.xml"/>
+	<monster name="Dragon" file="1-200/hunting/dragon.xml"/>
+	<monster name="Demodras" file="1-200/dragon_boss/demodras.xml"/>
+	<monster name="Minotaur Archer" file="1-200/hunting/minotaur archer.xml"/>
+	<monster name="Minotaur Guard" file="1-200/hunting/minotaur guard.xml"/>
+	<monster name="Minotaur Mage" file="1-200/hunting/minotaur mage.xml"/>
+	<monster name="Minotaur" file="1-200/hunting/minotaur.xml"/>
+	<monster name="Orc Berserker" file="1-200/hunting/orc berserker.xml"/>
+	<monster name="Orc Shaman" file="1-200/hunting/orc shaman.xml"/>
+	<monster name="Orc Spearman" file="1-200/hunting/orc spearman.xml"/>
+	<monster name="Orc Warrior" file="1-200/hunting/orc warrior.xml"/>
+	<monster name="Orc" file="1-200/hunting/orc.xml"/>
+	<monster name="Rift Worm" file="1-200/hunting/rift worm.xml"/>
+	<monster name="Rotworm" file="1-200/hunting/rotworm.xml"/>
+	<monster name="Skeleton Warrior" file="1-200/hunting/skeleton warrior.xml"/>
+	<monster name="Skeleton" file="1-200/hunting/skeleton.xml"/>
+	<monster name="Wailing Widow" file="1-200/hunting/wailing widow.xml"/>
+	<monster name="The Old Widow" file="1-200/wailing_widow_boss/the_old_widow.xml"/>
+
+	<!-- 200-600 -->
+	<monster name="Dragon Lord" file="200-600/hunting/dragon lord.xml"/>
+	<monster name="Frost Dragon" file="200-600/hunting/frost dragon.xml"/>
+	<monster name="Fury" file="200-600/hunting/fury.xml"/>
+	<monster name="stampor" file="200-600/hunting/stampor.xml"/>
+	<monster name="Furyosa" file="200-600/task_bosses/fury_boss/furyosa.xml"/>
+	<monster name="Hero" file="200-600/hunting/hero.xml"/>
+	<monster name="Elite Akrabuut" file="200-600/task_bosses/hero_boss/Elite Akrabuut.xml"/>
+	<monster name="Hydra" file="200-600/hunting/hydra.xml"/>
+	<monster name="Undead Cavebear" file="200-600/hunting/undead_cavebear.xml"/>
+	<monster name="The Many" file="200-600/task_bosses/hydra_boss/the_many.xml"/>
+	<monster name="Medusa" file="200-600/hunting/medusa.xml"/>
+	<monster name="Infectanus" file="200-600/medusa_boss/Infectanus.xml"/>
+	<monster name="Necromancer" file="200-600/hunting/necromancer.xml"/>
+	<monster name="Sea Serpent" file="200-600/hunting/sea serpent.xml"/>
+	<monster name="Serpent Spawn" file="200-600/hunting/serpent spawn.xml"/>
+	<monster name="Andras" file="200-600/hunting/Andras.xml"/>
+	<monster name="Toxic Coil" file="boss_spawn_levers/serpent_spawn_boss/toxic_coil.xml"/>
+	<monster name="Warlock" file="200-600/hunting/warlock.xml"/>
+	<monster name="Banshee" file="200-600/hunting/banshee.xml"/>
+	<monster name="Ward Barbarian" file="200-600/warlock_boss/ward_barbarian.xml"/>
+	<monster name="Young Sea Serpent" file="200-600/hunting/young sea serpent.xml"/>
+	<monster name="Golden Servant" file="200-600/hunting/golden servant.xml"/>
+	<monster name="Iron Servant" file="200-600/hunting/iron servant.xml"/>
+	<monster name="Diamond Servant" file="200-600/hunting/diamond servant.xml"/>
+	<monster name="Hellspawn" file="200-600/hunting/hellspawn.xml" />
+	<monster name="Hellfire Warden" file="boss_spawn_levers/hellspawn_boss/hellfire warden.xml"/>
+	<monster name="Dark Apprentice" file="200-600/hunting/new_island_monster/dark_apprentice.xml" />
+	<monster name="Dark Magician" file="200-600/hunting/new_island_monster/dark_magician.xml" />
+	<monster name="Dark Monk" file="200-600/hunting/new_island_monster/dark_monk.xml" />
+	<monster name="Plagueroot" file="200-600/hunting/new_island_monster/plagueroot.xml" />
+	<monster name="Black Knight" file="200-600/hunting/new_island_monster/black_knight.xml" />
+	<monster name="Infernalist" file="200-600/hunting/new_island_monster/infernalist.xml" />
+	<monster name="Elf Arcanist" file="200-600/hunting/new_island_monster/elf_arcanist.xml" />
+	<monster name="Elf Scout" file="200-600/hunting/new_island_monster/elf_scout.xml" />
+	<monster name="Elf Royal" file="200-600/hunting/new_island_monster/elf_boss/elf royal.xml" />
+	<monster name="Elf" file="200-600/hunting/new_island_monster/elf.xml" />
+	<monster name="Death Mage" file="200-600/hunting/new_island_monster/infernalist_boss/death_mage.xml" />
+	<monster name="Walker" file="200-600/mount_walker/Walker.xml" />
+	<monster name="Orclops Ravager" file="200-600/hunting/new_island_monster/Orclops_Ravager.xml"/>
+	<monster name="Swamp Snapper" file="200-600/hunting/new_island_monster/swamp snapper.xml"/>
+	<monster name="Shaper Matriarch" file="200-600/hunting/new_island_monster/Shaper Matriarch.xml"/>
+	<monster name="Elder Wyrm" file="200-600/hunting/new_island_monster/elder_wyrm.xml"/>
+	<monster name="Plagirath" file="200-600/hunting/new_island_monster/elder_wyrm_boss/Plagirath.xml"/>
+	<monster name="Nightmare" file="200-600/hunting/new_island_monster/nightmare.xml"/>
+	<monster name="Cerberus" file="200-600/hunting/new_island_monster/nightmare_boss/cerberus.xml"/>
+	<monster name="Nightmare Scion" file="200-600/hunting/new_island_monster/nightmare_scion.xml"/>
+	<monster name="Royal Man" file="200-600/hunting/new_island_monster/royal_man.xml"/>
+	<monster name="Jungle Beasts" file="200-600/hunting/new_island_monster/Jungle Beasts.xml"/>
+	<monster name="Steelbeak" file="200-600/hunting/steelbeak.xml"/>
+	<monster name="Steelbeak Boss" file="200-600/hunting/Steelbeak Boss.xml"/>
+	<monster name="Titanica" file="200-600/hunting/Titanica.xml"/>
+	<monster name="Blazebringer" file="200-600/hunting/new_island_monster/Blazebringer.xml"/>
+	<monster name="Donkey" file="200-600/hunting/Donkey.xml"/>
+
+	<!-- 600-1200 -->
+	<monster name="Behemoth" file="600-1200/hunting/behemoth.xml"/>
+	<monster name="Stonecracker" file="600-1200/tasks_boss/behemoth_boss/stonecracker.xml"/>
+	<monster name="Midnight Panther" file="600-1200/hunting/midnight_panther.xml"/>
+	<monster name="Draken Elite" file="600-1200/hunting/draken elite.xml"/>
+	<monster name="Paiz The Pauperizer" file="600-1200/tasks_boss/draken_boss/paiz the pauperizer.xml"/>
+	<monster name="Ghastly Dragon" file="600-1200/hunting/ghastly dragon.xml"/>
+	<monster name="Ethershreck" file="600-1200/ghastly_dragon_boss/ethershreck.xml"/>
+	<monster name="Grim Reaper" file="600-1200/hunting/grim reaper.xml"/>
+	<monster name="Heartless" file="600-1200/tasks_boss/grim_boss/heartless.xml"/>
+	<monster name="Lizard Chosen" file="600-1200/hunting/lizard chosen.xml"/>
+	<monster name="Flamebound Fiend" file="boss_spawn_levers/lizard_chosen_boss/flamebound_fiend.xml"/>
+	<monster name="Glooth Bomb" file="600-1200/lizard_chosen_boss/glooth bomb.xml"/>
+	<monster name="Undead Dragon" file="600-1200/hunting/undead dragon.xml"/>
+	<monster name="Dracola" file="600-1200/undead_dragon_boss/dracola.xml"/>
+	<monster name="draptor" file="600-1200/hunting/draptor.xml"/>
+	<monster name="Spidris" file="600-1200/hunting/spidris.xml"/>
+	<monster name="Crimson Tormentor" file="boss_spawn_levers/the_hive_boss/crimson_tormentor.xml"/>
+	<monster name="Spitter" file="600-1200/hunting/spitter.xml"/>
+	<monster name="Waspoid" file="600-1200/hunting/waspoid.xml"/>
+	<monster name="Lady bug" file="600-1200/hunting/ladybug.xml"/>
+	<monster name="Crawler" file="600-1200/hunting/crawler.xml"/>
+	<monster name="Frost Maiden" file="600-1200/hunting/ice/frost maiden.xml"/>
+	<monster name="Ice Golem" file="600-1200/hunting/ice/ice golem.xml"/>
+	<monster name="Tundra Troll" file="600-1200/hunting/ice/tundra troll.xml"/>
+	<monster name="Golden Lord" file="600-1200/hunting/golden_lord.xml"/>
+	<monster name="Actors Power" file="600-1200/golden_lord/actors_power.xml"/>
+	<monster name="Lich" file="600-1200/hunting/lich.xml"/>
+	<monster name="Bonebeast" file="600-1200/hunting/bonebeast.xml"/>
+	<monster name="Hellfire Fighter" file="600-1200/hunting/hellfire_fighter.xml"/>
+	<monster name="Inferno Blob" file="600-1200/tasks_boss/hellfire_fighter/Inferno Blob.xml"/>
+	<monster name="Humongous Fungus" file="600-1200/hunting/humongous_fungus.xml"/>
+	<monster name="Humorless Fungus" file="600-1200/hunting/humorless fungus.xml"/>
+	<monster name="Hideous Fungus" file="600-1200/hunting/hideous_fungus.xml"/>
+	<monster name="Ancient Fungus" file="600-1200/hideous_fungus_boss/ancient_fungus.xml"/>
+	<monster name="Dawn Strayer" file="600-1200/hunting/dawn_strayer.xml"/>
+	<monster name="Captain Bloodbeard" file="600-1200/hunting/pirate_island/Captain Bloodbeard.xml"/>
+	<monster name="Ironhook Corsair" file="600-1200/hunting/pirate_island/Ironhook Corsair.xml"/>
+	<monster name="Scourgejaw" file="600-1200/hunting/pirate_island/Scourgejaw.xml"/>
+	<monster name="Stormy Seadevil" file="600-1200/hunting/pirate_island/Stormy Seadevil.xml"/>
+	<monster name="Lord Heskel" file="600-1200/hunting/pirate_island/boss/lord_heskel.xml"/>
+	<monster name="Blackbeard the Ruthless" file="600-1200/hunting/pirate_island/boss/Blackbeard the Ruthless.xml"/>
+	<monster name="Grove Keeper" file="600-1200/hunting/grove_keeper.xml"/>
+	<monster name="lizard sentinel" file="600-1200/hunting/lizard sentinel.xml"/>
+	<monster name="lizard snakecharmer" file="600-1200/hunting/lizard snakecharmer.xml"/>
+	<monster name="lizard high guard" file="600-1200/lizard_snakecharmer_boss/lizard high guard.xml"/>
+	<monster name="Panda" file="600-1200/panda.xml" />
+	<monster name="Quara Predator" file="600-1200/hunting/quara_predator.xml" />
+	<monster name="Quara Constrictor" file="600-1200/hunting/quara_constrictor.xml" />
+	<monster name="Quara Mantassin" file="600-1200/hunting/quara_mantassin.xml" />
+	<monster name="Quara Hydromancer" file="600-1200/hunting/quara_hydromancer.xml" />
+	<monster name="Quara Pincher Scout" file="600-1200/tasks_boss/quara_boss/quara_pincher_scout.xml" />
+	<monster name="Alptramun" file="600-1200/hunting/alptramun.xml" />
+	<monster name="Bloodback" file="600-1200/tasks_boss/alptramun_boss/bloodback.xml" />
+	<monster name="Elder Bonelord" file="600-1200/hunting/abdo_island/elder_bonelord.xml" />
+	<monster name="The Evil Eye" file="600-1200/hunting/abdo_island/tasks_boss/the_evil_eye.xml" />
+
+    <monster name="Lacewing Moth" file="600-1200/hunting/abdo_island/Lacewing Moth.xml" />
+	<monster name="Loricate Orger" file="600-1200/hunting/abdo_island/Loricate Orger.xml" />
+	<monster name="Braindeath" file="600-1200/hunting/abdo_island/braindeath.xml" />
+	<monster name="Fangmire" file="boss_spawn_levers/braindeath_boss/fangmire.xml" />
+	<monster name="mercenary" file="600-1200/hunting/abdo_island/mercenary.xml"/>
+	<monster name="mercenary ranger" file="600-1200/hunting/abdo_island/mercenary ranger.xml"/>
+	<monster name="Malofur Mangrinder" file="600-1200/hunting/abdo_island/Malofur Mangrinder.xml"/>
+	<monster name="Ogre Sage" file="600-1200/hunting/abdo_island/ogre_sage.xml"/>
+	<monster name="Savage King" file="600-1200/hunting/abdo_island/savage king.xml"/>
+	<monster name="Cursed Ape" file="600-1200/hunting/abdo_island/cursed ape.xml"/>
+	<monster name="Shadowfang Alpha" file="boss_spawn_levers/cursed_ape_boss/shadowfang_alpha.xml"/>
+	<monster name="Hibernal Moth" file="600-1200/hunting/abdo_island/Hibernal Moth.xml"/>
+	<monster name="Alpha Ape" file="600-1200/hunting/abdo_island/tasks_boss/Alpha Ape.xml"/>
+	<monster name="Cunning Hyaena" file="600-1200/hunting/abdo_island/cunning_hyaena.xml"/>
+	<monster name="lich Boss" file="600-1200/tasks_boss/lich_boss/lich_boss.xml"/>
+	<monster name="Manta Ray" file="600-1200/manta_ray/manta ray.xml"/>
+	<monster name="Black Stag" file="600-1200/hunting/abdo_island/black stag.xml"/>
+
+
+	<!-- 1200-1800 -->
+    <monster name="Plaguesmith" file="1200-1800/hunting/plaguesmith.xml" />
+    <monster name="Elite Spider" file="1200-1800/hunting/Elite_Spider.xml" />
+    <monster name="Snake Master" file="1200-1800/hunting/snake_master.xml" />
+    <monster name="Arachnogar" file="1200-1800/tasks_boss/elite_spider/arachnogar.xml" />
+    <monster name="Nerubian" file="1200-1800/hunting/nerubian.xml" />
+    <monster name="Rahemos" file="1200-1800/hunting/rahemos.xml" />
+    <monster name="Eldritchbane" file="1200-1800/rahemos_boss/eldritchbane.xml" />
+    <monster name="Defiler" file="1200-1800/hunting/defiler.xml" />
+    <monster name="Nexweaver" file="1200-1800/hunting/nexweaver.xml" />
+    <monster name="Legendary Warrior" file="1200-1800/defiler_outfit_boss/legendary_warrior.xml" />
+    <monster name="Azure Dragon" file="1200-1800/hunting/azure dragon.xml"/>
+    <monster name="Frostbite" file="1200-1800/azure_dragon_boss/frostbite.xml" />
+    <monster name="Demon" file="1200-1800/hunting/demon.xml" />
+    <monster name="Gladiator" file="1200-1800/hunting/gladiator.xml" />
+    <monster name="Dreadlord Azazel" file="1200-1800/tasks_boss/demon/dread_lord_Azazel.xml" />
+    <monster name="Vexclaw" file="1200-1800/hunting/vexclaw.xml" />
+    <monster name="Venomclaw the Tyrant" file="1200-1800/tasks_boss/vexclaw/venomclaw_the_tyrant.xml" />
+    <monster name="Litle Devil" file="1200-1800/hunting/litle_devil.xml"/>
+    <monster name="Devil Man" file="1200-1800/tasks_boss/Little Devil/devil_man.xml"/>
+    <monster name="Ice Lich" file="1200-1800/hunting/ice lich.xml"/>
+    <monster name="Meghanada" file="1200-1800/tasks_boss/ice_lich/meghanada.xml"/>
+    <monster name="Shenlong" file="1200-1800/hunting/shenlong.xml"/>
+    <monster name="Shenlong Lord" file="1200-1800/shenlong_boss/shenlong_lord.xml"/>
+    <monster name="Jungle Warrior" file="1200-1800/hunting/jungle_warrior.xml"/>
+    <monster name="Dark Sorcerer" file="1200-1800/hunting/dark_sorcerer.xml"/>
+    <monster name="Ise" file="1200-1800/dark_sorcerer_boss/ise.xml" />
+    <monster name="Deepling Warrior" file="1200-1800/hunting/deepling warrior.xml"/>
+    <monster name="Mutated Visco" file="1200-1800/hunting/Mutated Visco.xml"/>
+    <monster name="Acid Hydra" file="1200-1800/hunting/acid hydra.xml"/>
+    <monster name="Lost Soul" file="1200-1800/hunting/lost_soul.xml" />
+    <monster name="Demon Visco" file="1200-1800/mutated_visco_boss/Demon Visco.xml"/>
+    <monster name="Falcon Knight" file="1200-1800/hunting/Falcon Knight.xml"/>
+    <monster name="Nightstalker" file="1200-1800/hunting/nightstalker.xml" />
+    <monster name="Rotten Golem" file="1200-1800/hunting/rotten_golem.xml" />
+    <monster name="Spirit of Purity" file="1200-1800/hunting/spirit _of_purity.xml" />
+    <monster name="Kroazur" file="1200-1800/hunting/kroazur.xml" />
+    <monster name="Destroyer" file="1200-1800/hunting/destroyer.xml" />
+    <monster name="Draken Warmaster" file="1200-1800/hunting/draken_warmaster.xml" />
+    <monster name="Black Vixen" file="1200-1800/hunting/Black Vixen.xml" />
+    <monster name="Bragrumol" file="1200-1800/hunting/bragrumol.xml" />
+    <monster name="War Golem" file="1200-1800/hunting/war_golem.xml" />
+    <monster name="Primeval Chieftain" file="1200-1800/tasks_boss/jungle_warrior/primeval_chieftain.xml" />
+    <monster name="Rorc" file="1200-1800/hunting/rorc.xml" />
+    <monster name="Boogy" file="1200-1800/hunting/boogy.xml" />
+    <monster name="Kollos" file="1200-1800/hunting/kollos.xml" />
+    <monster name="Gorillion" file="1200-1800/kollos_boss/gorillion.xml" />
+    <monster name="Spiky Carnivor" file="1200-1800/hunting/Spiky Carnivor.xml" />
+    <monster name="Shadow Pupil" file="1200-1800/hunting/shadow_pupil.xml" />
+    <monster name="Mystiq" file="1200-1800/tasks_boss/spiky_carnivor_boss/Mystiq.xml" />
+
+    <monster name="Arcanum" file="1200-1800/boogy_boss/Arcanum.xml" />
+    <monster name="Sorcelight" file="1200-1800/rorc_boss/Sorcelight.xml" />
+    <monster name="Grimreaper" file="1200-1800/shadow_pupil_boss/Grimreaper.xml" />
+
+    <monster name="Captain Jones" file="1200-1800/random_spawn_bosses/captain_jones.xml" />
+    <monster name="Zarabustor" file="1200-1800/random_spawn_bosses/zarabustor.xml" />
+    <monster name="Kingly Deer" file="1200-1800/random_spawn_bosses/Kingly Deer.xml" />
+    <monster name="War Horse" file="1200-1800/tasks_boss/defiler/War Horse.xml" />
+    <monster name="Shadowfin Overlord" file="boss_spawn_levers/deepling_warrior_boss/shadowfin_overlord.xml" />
+    <monster name="Molten Dread" file="boss_spawn_levers/plaguesmith_boss/molten_dread.xml" />
+    <monster name="Vile Serpent" file="boss_spawn_levers/nerubian_boss/vile_serpent.xml" />
+
+
+    <!-- 2.5k island -->
+	<monster name="Seacrest Serpent" file="2.5_island/seacrest serpent.xml" />
+	<monster name="Scaleborn" file="2.5_island/Scaleborn.xml" />
+	<monster name="Twisted Shaper" file="2.5_island/Twisted Shaper.xml" />
+	<monster name="Metal Gargoyle" file="2.5_island/metal_gargoyle.xml" />
+	<monster name="Gryphon" file="2.5_island/gryphon.xml" />
+	<monster name="Golden Dragon" file="2.5_island/golden_dragon.xml" />
+	<monster name="Elite Seacrest Serpent" file="2.5_island/elite_seacrest_serpent.xml" />
+	<monster name="Elite Twisted Shaper" file="2.5_island/elite_twisted_shaper.xml" />
+	<monster name="Nyx" file="2.5_island/bosses/Nyx.xml" />
+	<monster name="Kaltharion the Infinite" file="2.5_island/bosses/tasks_bosses/Kaltharion_the_Infinite.xml" />
+	<monster name="Silver Dragon" file="2.5_island/bosses/tasks_bosses/silver_dragon.xml" />
+	<monster name="Emerald Raven" file="2.5_island/bosses/Emerald Raven.xml" />
+	<monster name="Ebon Tidecaller" file="2.5_island/bosses/Ebon Tidecaller.xml" />
+
+
+   <!-- 4k island -->
+	<monster name="Barbarian Bloodwalker" file="ice_island/barbarian_bloodwalker.xml" />
+	<monster name="Barbarian Brutetamer" file="ice_island/barbarian_brutetamer.xml" />
+	<monster name="Barbarian Headsplitter" file="ice_island/barbarian_headsplitter.xml" />
+	<monster name="Barbarian Skullhunter" file="ice_island/barbarian_skullhunter.xml" />
+	<monster name="Crystal Spider" file="ice_island/crystal_spider.xml" />
+	<monster name="Polar Bear" file="ice_island/polar_bear.xml" />
+	<monster name="Thal" file="ice_island/Thal.xml" />
+	<monster name="Vyrm" file="ice_island/Vyrm.xml" />
+	<monster name="Chakoya Tribewarden" file="ice_island/chakoya_tribewarden.xml" />
+	<monster name="Winterstride" file="ice_island/winterstride.xml" />
+	<monster name="Facetis" file="ice_island/Facetis.xml" />
+	<monster name="Silicron" file="ice_island/silicron.xml" />
+	<monster name="Chillax" file="ice_island/bosses/Chillax.xml" />
+	<monster name="Blizzard" file="ice_island/bosses/task_bosses/Blizzard.xml" />
+	<monster name="Glaciel" file="ice_island/bosses/task_bosses/Glaciel.xml" />
+	<monster name="Crystarax" file="ice_island/bosses/Crystarax.xml" />
+	<monster name="Snowdrake" file="ice_island/bosses/snowdrake.xml" />
+
+
+	
+	<!-- quests -->
+	<monster name="labirint" file="quests/dragon_lord/labirint.xml"/>
+	<monster name="Earth Elemental" file="quests/fury/earth elemental.xml"/>
+	<monster name="massive energy elemental" file="quests/fury/massive energy elemental.xml"/>
+	<monster name="massive fire elemental" file="quests/fury/massive fire elemental.xml"/>
+	<monster name="massive water elemental" file="quests/fury/massive water elemental.xml"/>
+	<monster name="Diblis the fair" file="quests/warlock/Diblis The Fair.xml"/>
+	<monster name="Serpent Pride" file="quests/serpent_spawn/Serpent_boss.xml"/>
+	<monster name="Giant Spider" file="quests/bog_raider/giant_spider.xml"/>
+	<monster name="boss_1" file="quests/medusa/boss_1.xml"/>
+	<monster name="boss_2" file="quests/medusa/boss_2.xml"/>
+	<monster name="boss_3" file="quests/medusa/boss_3.xml"/>
+	<monster name="Blood Priest" file="quests/necro/blood_priest.xml"/>
+	<monster name="Hunter" file="quests/hydra/hunter.xml"/>
+	<monster name="Grandpa Lord" file="quests/ghastly_dragon/grandpa_lord.xml"/>
+	<monster name="Metal Freak" file="quests/grim_reaper/Metal_Freak.xml"/>
+	<monster name="Kerberos" file="quests/fighter_quest/kerberos.xml" />
+	<monster name="Garack" file="quests/draken_shield/garack.xml" />
+	<monster name="Abyssador" file="quests/draken_shield/abyssador.xml" />
+	<monster name="Mortal Illusion" file="quests/draken_shield/mortal_lllusion.xml" />
+	<monster name="Phantom Shade" file="quests/ring_600/phantom_shade.xml" />
+	<monster name="Shadowgeist" file="quests/ring_600/shadowgeist.xml" />
+	<monster name="Ghazbaran" file="quests/invis_ammo_quest/ghazbaran.xml" />
+	<monster name="Fire Elemental" file="quests/immue_item/fire_elemental.xml" />
+	<monster name="Abyssal Shadowfiend" file="quests/weapon_1k+/abyssal_shadowfiend.xml" />
+	<monster name="Arcane Energizer" file="quests/weapon_1k+/arcane_energizer.xml" />
+	<monster name="Morshabaal1" file="quests/amulet_1k+/morsh1.xml" />
+	<monster name="Morshabaal2" file="quests/amulet_1k+/morsh2.xml" />
+	<monster name="Morshabaal3" file="quests/amulet_1k+/morsh3.xml" />
+	<monster name="Morshabaal4" file="quests/amulet_1k+/morsh4.xml" />
+	<monster name="Yeti" file="quests/armor_1k+/yeti.xml" />
+	<monster name="Ice Witch" file="quests/armor_1k+/ice_witch.xml" />
+	<monster name="Ice Dragon" file="quests/armor_1k+/Ice Dragon.xml" />
+	<monster name="Elite Ice Dragon" file="quests/armor_1k+/elite_Ice_Dragon.xml" />
+	<monster name="Elite Ice Witch" file="quests/armor_1k+/elite_ice_witch.xml" />
+	<monster name="Elite Yeti" file="quests/armor_1k+/elite_yeti.xml" />
+	<monster name="Saga" file="quests/saga/saga.xml" />
+	<monster name="Orc Leader" file="quests/upgraded_spell/orc leader.xml"/>
+	<monster name="Orc Warlord" file="quests/upgraded_spell/orc warlord.xml"/>
+	<monster name="Orc Rider" file="quests/upgraded_spell/orc_rider.xml"/>
+	<monster name="Orcaruz" file="quests/upgraded_spell/orcaruz.xml"/>
+	<monster name="Snorlax" file="quests/dwarven_legs/snorlax.xml"/>
+	<monster name="Fire Man" file="quests/captain_jeck/fire_man.xml"/>
+	<monster name="Giant Asura" file="quests/new_quest_island_1/giant_asura.xml"/>
+	<monster name="Death Dragon" file="quests/new_quest_island_1/Death Dragon.xml"/>
+	<monster name="Evil Man" file="quests/new_quest_island_1/evil man.xml"/>
+	<monster name="Apocalypse" file="quests/new_quest_island_2/apocalypse.xml"/>
+	<monster name="Morgaroth" file="quests/new_quest_island_2/morgaroth.xml"/>
+	<monster name="Massacre" file="quests/ring_1k/massacre.xml"/>
+	<monster name="Draken Spellweaver" file="quests/1800_weapon/draken_spellweaver.xml"/>
+	<monster name="Elite Draken Spellweaver" file="quests/1800_weapon/elite_draken_spellweaver.xml"/>
+	<monster name="Freegoiz" file="quests/1800_weapon/freegoiz.xml"/>
+	<monster name="Tarrasque" file="quests/end_game_ammo/tarrasque.xml"/>
+	<monster name="Talath" file="quests/end_game_ammo/talath.xml"/>
+	<monster name="Gloomfire" file="quests/endgame_amulet/Gloomfire.xml"/>
+	<monster name="Vorathrax" file="quests/endgame_amulet/vorathrax.xml"/>
+	<monster name="Plant" file="quests/endgame_amulet/arctic plant.xml"/>
+	<monster name="Dwarf" file="quests/dwarf_outfit/dwarf.xml"/>
+	<monster name="Dwarf Geomancer" file="quests/dwarf_outfit/dwarf geomancer.xml"/>
+	<monster name="Infernal Demon" file="quests/end_game_backpack/infernal_demon.xml"/>
+	<monster name="Mitmah Vanguard" file="quests/end_game_backpack/mitmah_vanguard.xml"/>
+	<monster name="The Archer" file="quests/end_game_anhi/the_archer.xml"/>
+	<monster name="Preceptor Lazare" file="quests/end_game_weapon/preceptor_lazare.xml"/>
+	<monster name="Incendrax" file="quests/end_game_weapon/incendrax.xml"/>
+	<monster name="Terramite" file="quests/sot/terramite.xml"/>
+	<monster name="Ormathulak" file="quests/sot/ormathulak.xml"/>
+	<monster name="Dead Lord" file="quests/lost_temple/dead_lord.xml"/>
+	<monster name="Rexxar" file="quests/kollos_arena_quest/rexxar.xml"/>
+	<monster name="Pyro Sludge" file="quests/zaoan_badger_mount/pyro_sludge.xml"/>
+	<monster name="Zaoan Badger" file="quests/zaoan_badger_mount/Zaoan Badger.xml"/>
+	<monster name="Nightdweller" file="quests/nightdweller_mount/nightdweller.xml"/>
+	<!-- Other -->
+	<monster name="Training Monk" file="other/training monk.xml"/>
+
+	<!-- dungs -->
+	<monster name="Kongra" file="dungs/apes/kongra.xml"/>
+	<monster name="Merklin" file="dungs/apes/merklin.xml"/>
+	<monster name="Sibang" file="dungs/apes/sibang.xml"/>
+	<monster name="King Kong" file="dungs/apes/king kong.xml"/> <!-- The boss -->
+
+	<monster name="Desert Amazon" file="dungs/desert/desert amazon.xml"/>
+	<monster name="Desert Slime" file="dungs/desert/desert slime.xml"/>
+	<monster name="Elementalist" file="dungs/desert/elementalist.xml"/>
+	<monster name="Desert Boss" file="dungs/desert/boss/desert _boss.xml"/>
+
+	<monster name="Vampire Bride" file="dungs/survivor/vampire bride.xml"/>
+	<monster name="Vampire" file="dungs/survivor/vampire.xml"/>
+	<monster name="Crypt Shambler" file="dungs/survivor/crypt shambler.xml"/>
+	<monster name="Verminor" file="dungs/survivor/boss/verminor.xml"/>
+
+	<monster name="Shaburak Demon" file="dungs/holocaust/Shaburak_Demon.xml"/>
+	<monster name="Shaburak Lord" file="dungs/holocaust/Shaburak_Lord.xml"/>
+	<monster name="Shaburak Prince" file="dungs/holocaust/Shaburak_Prince.xml"/>
+	<monster name="Shadow Shaman" file="dungs/holocaust/boss/shadow_shaman.xml"/>
+
+	<monster name="Frost Drake" file="dungs/frozen/frost drake.xml"/>
+	<monster name="Frost Servant" file="dungs/frozen/frost servant.xml"/>
+	<monster name="Frost Soul" file="dungs/frozen/frost soul.xml"/>
+	<monster name="Shadow Priest" file="dungs/frozen/shadow priest.xml"/> <!-- The boss -->
+
+	<monster name="Dragon Tamer" file="dungs/mine/dragon_tamer.xml"/>
+	<monster name="Slaved Dragon" file="dungs/mine/slaved_dragon.xml"/>
+	<monster name="Toothless" file="dungs/mine/toothless.xml"/>
+	<monster name="Despor" file="dungs/mine/despor.xml"/> <!-- The boss -->
+
+	<monster name="Forest Fury" file="dungs/jungle/forest_fury.xml"/>
+	<monster name="Leaf Golem" file="dungs/jungle/leaf_golem.xml"/>
+	<monster name="Wilting Leaf Golem" file="dungs/jungle/wilting_leaf_golem.xml"/>
+	<monster name="Deathstrike" file="dungs/jungle/deathstrike.xml"/> <!-- The boss -->
+
+	<monster name="Blue Efreet" file="dungs/efreet/blue_efreet.xml"/>
+	<monster name="Green Efreet" file="dungs/efreet/green_efreet.xml"/>
+	<monster name="Red Efreet" file="dungs/efreet/red_efreet.xml"/>
+	<monster name="Pyrelash" file="dungs/efreet/pyrelash.xml"/> <!-- The boss -->
+
+	<monster name="Acolyte of the Cult" file="dungs/the_cult/acolyte_of_the_cult.xml" />
+	<monster name="Adept of the Cult" file="dungs/the_cult/adept_of_the_cult.xml" />
+	<monster name="Novice of the Cult" file="dungs/the_cult/novice_of_the_cult.xml" />
+	<monster name="Cult Enforcer" file="dungs/the_cult/Cult Enforcer.xml" />
+
+	<monster name="Minotaur Wizard" file="dungs/minotaur/minotaur_wizard.xml" />
+	<monster name="Minotaur Crusader" file="dungs/minotaur/minotaur_knight.xml" />
+	<monster name="Minotaur Marksman" file="dungs/minotaur/minotaur_marksman.xml" />
+	<monster name="Horns of Doom" file="dungs/minotaur/horns_of_doom.xml" />
+
+
+
+
+	<!-- bosses raid -->
+	<monster name="Emberflare" file="bosses_raid/emberflare.xml"/>
+	<monster name="Orshabaal" file="bosses_raid/orshabaal.xml"/>
+	<monster name="Ferumbras" file="bosses_raid/ferumbras.xml"/>
+	<monster name="Dreadflame" file="bosses_raid/dreadflame.xml"/>
+	<monster name="Bazir" file="bosses_raid/Bazir.xml"/>
+	<monster name="Flamewrath" file="bosses_raid/flamewrath.xml"/>
+	<monster name="Gorvash" file="bosses_raid/gorvash.xml"/>
+	<monster name="Crystal Wolf" file="bosses_raid/Crystal Wolf.xml"/>
+
+<!-- spawns-->
+	<monster name="Rot Elemental" file="spawns/glooth_anemone/rot_elemental.xml"/>
+	<monster name="Glooth Golem" file="spawns/glooth_anemone/glooth_golem.xml"/>
+	<monster name="Glooth Anemone" file="spawns/glooth_anemone/glooth_anemone.xml"/>
+	<monster name="Blood Beast" file="spawns/glooth_anemone/blood_beast.xml"/>
+
+</monsters>

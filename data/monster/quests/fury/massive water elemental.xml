@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Water Elemental" nameDescription="a massive water elemental" race="undead" experience="500" speed="650" skulled="1" looting="1" manacost="0">
+	<health now="44000" max="44000"/>
+	<look type="11" corpse="41162"/>
+	<targetchange interval="5000" chance="0"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag staticattack="75"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+		<flag armpenpercent="30"/>
+		<flag respenpercent="30"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1200" max="-2000"/>
+		<attack name="poison" interval="2000" chance="35" range="7" radius="6" target="0" min="-1400" max="-2200">
+			<attribute key="areaEffect" value="bluebubble"/>
+		</attack>
+		<attack name="poison" interval="2000" chance="25" range="7" min="-950" max="-1800">
+			<attribute key="shootEffect" value="snowball"/>
+			<attribute key="areaEffect" value="watersplash"/>
+		</attack>
+		<attack name="water_elemental_move" interval="10000" chance="35" range="7"/>
+	</attacks>
+	<defenses armor="470" defense="470">
+		<defense name="healing" interval="1000" chance="25" min="400" max="700">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+</monster>

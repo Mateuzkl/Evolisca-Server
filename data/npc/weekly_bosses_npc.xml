@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Taher" script="weekend_talker.lua" walkinterval="0" floorchange="0">
+    <health now="100" max="100"/>
+    <look type="273" head="133" body="133" legs="133" feet="133" addons ="3"/>
+    <parameters>
+        <parameter key="message_greet" value="Hello |PLAYERNAME|. Say [charges] to help summon the weekly boss." />
+        <parameter key="message_farewell" value="Bye!" />
+        <parameter key="message_walkaway" value="Come back soon!" />
+    </parameters>
+</npc>

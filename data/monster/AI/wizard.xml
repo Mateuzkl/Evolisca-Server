@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Wizard" nameDescription="a wizard" race="blood" experience="0" monsterLevel="0" damagereduction="60" power ="5" damagepenetration="20" speed="1000">
+	<health now="18804 " max="18804 "/>
+	<mana now="164644 " max="164644 "/>
+	<look type="278" corpse="6080"/>
+	<targetchange interval="5000" chance="25"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="90"/>
+		<flag runonmana="40"/>
+	</flags>
+	<script>
+        <event name="last_bastion"/>
+    </script>
+	<attacks>
+		<attack name="death" interval="800" min="-1500" max="-1800" range="4" target="1">
+			<attribute key="shootEffect" value="smallice"/>
+		</attack>
+
+		<attack name="Advanced Fire Strike" interval="1000" min="-27000" max="-28000"/>
+	</attacks>
+	<defenses armor="70" defense="70">
+		<defense name="mage_healing" interval="1000"/>
+	</defenses>	
+</monster>

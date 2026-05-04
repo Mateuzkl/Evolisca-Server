@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Eric" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="145" head="14" body="54" legs="7" feet="4" addons="1"/>
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					selfSay("Welcome brave traveler. You came here for a challenge?", cid)
+					_state.topic = 1
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		local level = getPlayerLevel(cid)
+		local first_boss = getCreatureStorage(cid, PlayerStorageKeys.medusa_first_boss) > 0
+		local second_boss = getCreatureStorage(cid, PlayerStorageKeys.medusa_second_boss) > 0
+		local third_boss = getCreatureStorage(cid, PlayerStorageKeys.medusa_third_boss) > 0
+		if(not first_boss) then
+			if(level < 320) then
+				selfSay("Sorry, but I dont have any challenges for you now. Come back when you will be level 320 or higher.", cid)
+				_state.isidle = true
+				return true
+			end
+
+			selfSay("If you will accept my deal, you will be teleported to a magic room, with a strong boss. If you will kill him, you will get the reward. Are you ready?", cid)
+			_state.topic = 2
+		elseif(not second_boss) then
+			if(level < 320) then
+				selfSay("Sorry, but I dont have any challenges for you now. Come back when you will be level 100 or higher.", cid)
+				_state.isidle = true
+				return true
+			end
+			
+			selfSay("If you will accept my deal, you will be teleported to a magic room, with a strong boss. If you will kill him, you will get the reward. Are you ready?", cid)
+			_state.topic = 3
+		elseif(not third_boss) then
+			if(level < 320) then
+				selfSay("Sorry, but I dont have any challenges for you now. Come back when you will be level 150 or higher.", cid)
+				_state.isidle = true
+				return true
+			end
+			
+			selfSay("If you will accept my deal, you will be teleported to a magic room, with a strong boss. If you will kill him, you will get the reward. Are you ready?", cid)
+			_state.topic = 4
+		else
+			selfSay("Sorry, but I dont have any challenges for you.", cid)
+			_state.isidle = true 
+		end
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<!-- No-->
+	<interact keywords="no">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Farewell then. Come back if you will change your mind, but remember that my offer is limited!", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	
+	<!--Yes-->
+	<!--First boss-->
+	<interact keywords="yes" topic="2">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		local player_inside = false
+		local monster_there = false
+		local monster_id = nil
+		
+		local toPos = {x=1225, y=1019, z=14}
+		local boss_pos = {x=1225, y=1015, z=14}
+		local specs = getSpectators(toPos, 5, 5, false)	
+		if(specs == nil) then
+			player_inside = false
+			monster_there = false
+		else
+			for _, pid in ipairs(specs) do
+				if(isPlayer(pid)) then
+					player_inside = true
+				end
+				if(isMonster(pid) and (not getCreatureMaster(pid))) then
+					monster_there = true
+					monster_id = pid
+				end
+			end
+		end
+		if((not player_inside) and monster_there) then
+			doTeleportThing(cid, toPos)
+			doSendMagicEffect(toPos, CONST_ME_TELEPORT)
+			doRemoveCreature(monster_id)
+			--make monster
+			doCreateMonster("boss_1", boss_pos)
+		elseif(player_inside) then--sorry, busy
+			selfSay("Sorry, you need to wait until previous player will finish the quest.", cid)
+		elseif((not player_inside) and (not monster_there)) then --tp and summon
+			doTeleportThing(cid, toPos)
+			doSendMagicEffect(toPos, CONST_ME_TELEPORT)
+			doSendMagicEffect(boss_pos, CONST_ME_TELEPORT)
+			doCreateMonster("boss_1", boss_pos)
+		end	
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	
+	<!--Second boss-->
+	<interact keywords="yes" topic="3">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		local player_inside = false
+		local monster_there = false
+		local monster_id = nil
+		
+		local toPos = {x=1225, y=1019, z=14}
+		local boss_pos = {x=1225, y=1015, z=14}
+		local specs = getSpectators(toPos, 5, 5, false)	
+		if(specs == nil) then
+			player_inside = false
+			monster_there = false
+		else
+			for _, pid in ipairs(specs) do
+				if(isPlayer(pid)) then
+					player_inside = true
+				end
+				if(isMonster(pid) and (not getCreatureMaster(pid))) then
+					monster_there = true
+					monster_id = pid
+				end
+			end
+		end
+		if((not player_inside) and monster_there) then
+			doTeleportThing(cid, toPos)
+			doSendMagicEffect(toPos, CONST_ME_TELEPORT)
+			doRemoveCreature(monster_id)
+			--make monster
+			doCreateMonster("boss_2", boss_pos)
+		elseif(player_inside) then--sorry, busy
+			selfSay("Sorry, you need to wait until previous player will finish the quest.", cid)
+		elseif((not player_inside) and (not monster_there)) then --tp and summon
+			doTeleportThing(cid, toPos)
+			doSendMagicEffect(toPos, CONST_ME_TELEPORT)
+			doSendMagicEffect(boss_pos, CONST_ME_TELEPORT)
+			doCreateMonster("boss_2", boss_pos)
+		end	
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	
+	<!--Third boss-->
+	<interact keywords="yes" topic="4">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		local player_inside = false
+		local monster_there = false
+		local monster_id = nil
+		
+		local toPos = {x=1225, y=1019, z=14}
+		local boss_pos = {x=1225, y=1015, z=14}
+		local specs = getSpectators(toPos, 5, 5, false)	
+		if(specs == nil) then
+			player_inside = false
+			monster_there = false
+		else
+			for _, pid in ipairs(specs) do
+				if(isPlayer(pid)) then
+					player_inside = true
+				end
+				if(isMonster(pid) and (not getCreatureMaster(pid))) then
+					monster_there = true
+					monster_id = pid
+				end
+			end
+		end
+		if((not player_inside) and monster_there) then
+			doTeleportThing(cid, toPos)
+			doSendMagicEffect(toPos, CONST_ME_TELEPORT)
+			doRemoveCreature(monster_id)
+			--make monster
+			doCreateMonster("boss_3", boss_pos)
+		elseif(player_inside) then--sorry, busy
+			selfSay("Sorry, you need to wait until previous player will finish the quest.", cid)
+		elseif((not player_inside) and (not monster_there)) then --tp and summon
+			doTeleportThing(cid, toPos)
+			doSendMagicEffect(toPos, CONST_ME_TELEPORT)
+			doSendMagicEffect(boss_pos, CONST_ME_TELEPORT)
+			doCreateMonster("boss_3", boss_pos)
+		end	
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

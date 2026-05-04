@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Strong Glooth Horror" nameDescription="a strong glooth horror" race="blood" experience="80000000" speed="950" manacost="0" damagereduction="15" damagepenetration="18" evented = "25" skulled="2" looting="1">
+	<health now="22000000" max="22000000"/>
+	<look type="677" corpse="0"/>
+	<targetchange interval="2000" chance="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+		<event name="first_boss_kill_talent"/>
+		<event name="strong_glooth_horror"/>
+	</script>
+	<attacks>
+		<attack name="death" interval="1000" length="7" spread="3" min="-35000" max="-52000">
+			<attribute key="shootEffect" value="death"/>
+			<attribute key="areaEffect" value="greenbubble"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="30" length="7" spread="0" min="-25000" max="-35000">
+			<attribute key="areaEffect" value="holyarea"/>
+		</attack> 
+		<attack name="fire" interval="1000" chance="45" range="7" radius="7" target="1" min="-28000" max="-40000">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="30" radius="7" target="0" min="-28000" max="-48000">
+			<attribute key="shootEffect" value="explosion"/>
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="17" radius="6" target="0" speedchange="-500000" duration="6000">
+			<attribute key="areaEffect" value="smallplants"/>
+		</attack>
+	</attacks> 
+	<defenses armor="68" defense="75">
+		<defense name="healing" interval="2000" chance="35" min="300000" max="450000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="20"/>
+		<element icePercent="20"/>
+		<element firePercent="20"/>
+		<element energyPercent="20"/>
+		<element physicalPercent="20"/>
+		<element deathPercent="20"/>
+		<element holyPercent="20"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+</monster>

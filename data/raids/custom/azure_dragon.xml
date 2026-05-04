@@ -1,0 +1,36 @@
+<raid>		
+	<announce delay="0" type="event" message="The Azure Dragons are gathering near the city!"/>
+	<script delay="10" file="raidevent.lua" />
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+		<monster name="raiding Azure Dragon" amount="28"/>
+	</areaspawn>
+
+	<announce delay="75" type="event" message="The dragons are preparing to attack!"/>
+
+	<announce delay="90" type="event" message="The dragons have entered the city!"/>
+	<script delay="105" file="azure_dragon.lua" /><!--1-->
+	<script delay="135" file="azure_dragon.lua" /><!--2-->
+	<script delay="165" file="azure_dragon.lua" /><!--3-->
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+		<monster name="raiding Azure Dragon" amount="28"/>
+	</areaspawn>
+
+	<announce delay="190" type="event" message="The dragons are unleashing their power to destroy the city!"/>
+	<script delay="200" file="azure_dragon.lua" /><!--4-->
+	<script delay="225" file="azure_dragon.lua" /><!--5-->
+	<announce delay="250" type="event" message="Evolisca is under attack! Intruders have breached the city walls!"/>
+
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+		<monster name="raiding Azure Dragon" amount="50"/>
+	</areaspawn>
+
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+		<monster name="raiding Azure Dragon" amount="50"/>
+	</areaspawn>	
+              <announce delay="295" type="event" message="he Dragon Lords are coming!"/>
+	<script delay="295" file="azure_dragon.lua" /><!--6-->
+	<areaspawn delay="55" fromx="907" fromy="934" fromz="7" tox="1109" toy="1114" toz="7" ref="no">
+	</areaspawn>
+             
+	<script delay="520" file="raidevent.lua" />
+</raid>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Gloomfire" nameDescription="a gloomfire" race="blood" experience="600000000" power = "2" speed="800" manacost="0" damagereduction="20" damagepenetration="28" evented = "25" skulled="2" looting="1">
+	<health now="510000000" max="510000000"/>
+	<look type="1197" corpse="41162" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag bestiary="1" />
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="0" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+	</flags>
+	<script>
+        <event name="boss_tp_death"/>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+		<attack name="fire" interval="1000" min="-40000" max="-56000" />
+		<attack name="fire" interval="2000" chance="45" length="4" spread="3" min="-38000" max="-46800">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2000" chance="35" range="7" target="1" min="-35000" max="-41550">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="earth" interval="1000" chance="20" target="1" radius="4" min="-2005500" max="-2005500">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="manadrain" interval="1000" chance="35" radius="4" target="0" min="-42000" max="-60000">
+            <attribute key="areaEffect" value="energyarea"/>
+        </attack>
+        <attack name="death" interval="1000" chance="40" radius="5" target="0" min="-36000" max="-50600">
+            <attribute key="areaEffect" value="mortarea"/>
+            <attribute key="shootEffect" value="death"/>
+        </attack>
+		<attack name="poisoncondition" interval="2000" chance="10" target="1" min="-800" max="-2000">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="90" defense="85">
+		<defense name="healing" interval="2000" chance="15" min="18000" max="35000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="60"/>
+		<element earthPercent="60"/>	
+		<element holyPercent="60"/>
+		<element deathPercent="60"/>
+		<element icePercent="60"/>
+		<element firePercent="60"/>
+	</elements>
+	<immunities>
+      	<immunity lifedrain="1"/>
+      	<immunity paralyze="1"/>
+      	<immunity outfit="1"/>
+      	<immunity drunk="1"/>
+      	<immunity invisible="1"/>
+	</immunities>
+	   <voices interval="5000" chance="70">
+		<voice sentence="GGRRRRR!"/>
+		<voice sentence="ZZZZZZSSS!"/>
+	</voices>
+	<loot>
+		<item id="45706" countmax="1" chance="10000"/><!-- Darkfire Devourer mount -->
+		<item id="41402" countmax="1" chance="100000"/><!-- power of energy ring -->
+	</loot>
+</monster>

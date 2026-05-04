@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Orion" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="143" head="133" body="133" legs="133" feet="133" addons="3" mount="369"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.demon_skeleton_missions)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("If you are interested in proceeding with me, please say ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 3) then
+				selfSay("You still haven't killed 300 Bog Raider.", cid)
+				_state.isidle = true 
+			elseif(state == 4) then
+				selfSay("Truth be told. Here's the reward I promised.", cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.demon_skeleton_missions, 5)
+				addAttributePoint(cid)
+				doPlayerAddExp(cid, 3000000)
+				selfSay("Congratulations! You've earned 3,000,000 experience points and talent point.", cid)
+				doGratz(cid)
+				_state.isidle = true 
+			elseif(state == 5) then
+				selfSay("Do you ready to last mission? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Did you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 1x Tear of Daraman (dropped by Demon Skeleton), and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.demon_skeleton_missions, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 2346) >= 1) then
+				doPlayerRemoveItem(cid, 2346, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.demon_skeleton_missions, 2)
+				addAttributePoint(cid)
+				selfSay("Huh, Good Job!", cid)
+				doPlayerAddExp(cid, 200000)
+				selfSay("Congratulations! You've earned 200,000 experience points and talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("You need to bring me 1x tear of daraman (dropped by Demon Skeleton).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.demon_skeleton_missions, 3)
+			selfSay("Kill 300 of Bog Raiders, be careful on yourself.", cid)
+			registerCreatureEvent(cid, "bog_raider")
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 50 green dragon scales (dropped by Dragon).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.demon_skeleton_missions, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 5920) >= 50) then
+				doPlayerRemoveItem(cid, 5920, 50)
+				doCreatureSetStorage(cid, PlayerStorageKeys.demon_skeleton_missions, 7)			
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned 900,000 experience points, a talent point and You have unlocked Racing Bird mount.", cid)
+				doGratz(cid)
+				doPlayerAddExp(cid, 900000)
+				doPlayerAddMount(cid, 2)
+				selfSay("Looks like I did underestimate you in the end. Nice job.", cid)
+				_state.isidle = true 
+			else
+				selfSay("bring me 50 green dragon scales (dropped by Dragon).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

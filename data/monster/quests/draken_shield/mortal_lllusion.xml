@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Mortal Illusion" nameDescription="Mortal Illusion" race="blood" experience="50000" speed="470" manacost="0">
+	<health now="18000000" max="18000000"/>
+	<look type="1656" corpse="41162"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="90" defense="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="0"/>
+		<flag staticattack="50"/>
+		<flag runonhealth="100"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1000" min="-9000" max="-12000"/>
+		<attack name="speed" interval="2000" chance="20" range="7" speedchange="-400" duration="2500">
+			<attribute key="shootEffect" value="earth"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="35" radius="6" target="1" min="-8000" max="-14600">
+			<attribute key="areaEffect" value="firearea"/>
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="death" interval="1000" chance="28" length="8" spread="0" min="-6500" max="-16000">
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="energy" interval="750" chance="10" radius="12" range="3" target="1" min="-7000" max="-11000">
+			<attribute key="areaEffect" value="greenspark"/>			
+		</attack>
+      		<attack name="lifedrain" interval="700" chance="25" range="3" radius="4" target="1" min="-3200" max="-6230">
+      		<attribute key="shootEffect" value="poison"/>
+      		</attack>
+		<attack name="poison" interval="700" chance="12" radius="3" target="0" min="-800" max="-2000">
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="75">
+		<defense name="healing" interval="5000" chance="30" min="1000" max="8000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="10"/>
+		<element deathPercent="10"/>
+		<element energyPercent="10"/>
+		<element firePercent="10"/>
+		<element holyPercent="10"/>
+	</elements>
+	<immunities>
+		<immunity drown="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+		<immunity earth="1"/>
+		<immunity drunk="1"/>
+		<immunity outfit="1"/>
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="Grandpa Lord" interval="1000" chance="8" max="1"/>
+	</summons>
+	<voices interval="3000" chance="10">
+		<voice sentence="*** BRAINS *** SMALL ***"/>
+		<voice sentence="*** LIVE *** DRY ***"/>
+		<voice sentence="*** IMPORTANT ***"/>
+		<voice sentence="*** FIRE *** HOME *** VICTORY ***"/>
+		<voice sentence="*** EXISTENCE *** FUTILE ***"/>
+		<voice sentence="*** TIME ***"/>
+		<voice sentence="*** STEALTH ***"/>
+		<voice sentence="*** DEATH ***"/>
+	</voices>
+</monster>

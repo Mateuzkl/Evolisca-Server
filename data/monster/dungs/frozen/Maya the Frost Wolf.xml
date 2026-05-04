@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Shadow Priest" nameDescription="a dungeon boss" race="blood" experience="700000" monsterLevel="200" speed="600" dungeon="1" promoted="0"><!--dungeon, promoted-->
+	<health now="85000" max="85000"/>
+	<look type="325" head="66" body="67" legs="67" feet="69" addons="2" mount="569" corpse="6080"/>
+	<targetchange interval="5000" chance="15"/>
+	<strategy attack="100" defense="0"/>
+	
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="75"/>
+		<flag runonhealth="0"/>
+	</flags>
+	
+	<attacks>
+		<attack name="melee" interval="1000" min="-200" max="-570" levelScale="3" stunchance="5"/>
+		<attack name="magic" interval="1500" chance="40" length="4" spread="2" min="-200" max="-600" levelScale="2">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack>
+		<attack name="magic" interval="1500" chance="35" range="5" target="1" radius="3" min="-150" max="-300" levelScale="2">
+			<attribute key="shootEffect" value="ice"/>
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+		<attack name="freezecondition" interval="5000" chance="15" range="4" target="1" radius="3" tick="2000" start="-100" ticks="5">
+			<attribute key="shootEffect" value="ice"/>
+			<attribute key="areaEffect" value="icearea"/>			
+		</attack>
+	</attacks>
+	
+	<defenses armor="180" defense="180"/>
+	
+	<loot>
+		<item id="2152" countmin="1" countmax="100" chance="15000"/> -- platinum coin
+		  <item id="10046;7903;2139;14930" chance="31100" magicChance="5000"/> --g4
+		<item id="2146" chance="80000"/> -- magic gem [grade 1]
+                  <item id="2147" countmin="1" countmax="2" chance="11500"/> -- 4
+<item id="7759" countmin="1" countmax="2" chance="12500"/> -- 5
+		<item id="2150" chance="71000"/> -- magic gem [grade 2]
+		<item id="2149" chance="65500"/> -- magic gem [grade 3]
+		<item id="2147" chance="66000"/> -- magic gem [grade 4]
+                                 <item id="2495;2488;7388;8858" chance="4500" magicChance="5000"/> --g5
+		<item id="15275" countmin="1" countmax="2" chance="65000"/> -- dungeon token
+		<item id="2466" chance="25100" magicChance="7500"/> --g4 knight armor
+		<item id="7903" chance="25200" magicChance="7500"/> --g4 mage helmet
+		<item id="2504" chance="25300" magicChance="7500"/> --g4 knight legs
+		<item id="7899" chance="35000" magicChance="7500"/> --g4 mage armor
+		<item id="11304" chance="15100" magicChance="7500"/> --g4 archer legs
+		 <item id="13028" change="10000"/> -- mount item
+		<item id="2516;8903" chance="3600" magicChance="7500"/> --g3 shields
+		<item id="7454" chance="13600" magicChance="7500"/> --g4 melee
+		<item id="8849" chance="23600" magicChance="7500"/> --g4 bow
+	</loot>
+</monster>

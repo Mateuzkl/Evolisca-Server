@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Falcon Knight" nameDescription="an falcon knight" race="undead" experience="500000" speed="430">
+	<health now="700000" max="700000"/>
+	<look type="1071" head="76" body="96" legs="38" feet="105" addons="3" corpse=""/>
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-5000" max="-8000"/>
+		<attack name="Berserk" interval="2000" chance="45" min="-5000" max="-9000"/>
+		<attack name="physical" interval="2000" chance="35" range="7" min="-5000" max="-10000">
+			<attribute key="shootEffect" value="smallstone" />
+		</attack>
+	</attacks>
+	<defenses armor="86" defense="86"/>
+	<elements>
+    <element firePercent="30" />
+    <element earthPercent="30" />
+    <element energyPercent="30" />
+    <element deathPercent="30" />
+    <element physicalPercent="30" />
+    <element holyPercent="30" />
+    <element icePercent="30" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+
+	</loot>
+</monster>

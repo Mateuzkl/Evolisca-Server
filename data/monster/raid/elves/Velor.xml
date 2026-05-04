@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Velor" nameDescription="a Velor" race="undead" experience="165000" evented = "25" speed="410" skulled="2" looting="1" manacost="0">
+	<health now="350000" max="350000"/>
+	<look type="2082" corpse="41162"/>
+	<targetchange interval="2000" chance="5"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag ignorespawnboost="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="1"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag ignorespawnboost="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="first_boss_kill_talent"/>
+    </script>
+	<attacks>
+	<attack name="physical" interval="1500" range="7" min="-3500" max="-5500">
+			<attribute key="shootEffect" value="arrow" />
+		</attack>
+	<attack name="lifedrain" interval="2000" chance="20" length="8" spread="3" min="-3500" max="-7000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>	
+	<attack name="physical" interval="2000" chance="10" length="8" spread="3">
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+	<attack name="physical" interval="3000" chance="20" range="3" min="-4000" max="-6000">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="35" range="7" min="-1600" max="-3600">
+			<attribute key="shootEffect" value="sniperarrow"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="25" target="1" range="7" min="-1900" max="-3500">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="40" min="2000" max="6000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+    <element firePercent="20" />
+    <element earthPercent="20" />
+    <element energyPercent="20" />
+    <element deathPercent="20" />
+    <element physicalPercent="20" />
+    <element holyPercent="20" />
+    <element icePercent="20" />
+  </elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+		<immunity drown="1"/>
+	</immunities>
+	<loot>
+		<item id="2160" countmax="50" chance="75000"/><!-- crystal coins -->
+        <item id="2666" countmax="2" chance="11111"/><!-- meat -->
+        <item id="40407" countmax="10" chance="20000"/><!-- star coins -->
+        <item id="25380" chance="2500"/><!-- talent token -->  
+        <item id="40833;41051;24776;46236" countmax="1" chance="100000"/><!-- raid token stamina super upgraded bounce monster stone -->  
+	</loot>
+</monster>

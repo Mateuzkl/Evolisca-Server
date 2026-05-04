@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Glaciel" nameDescription="an Glaciel" race="blood" experience="1500000" evented = "25" dungeon="1" skulled="1" looting="1" speed="1200">
+	<health now="20000000" max="20000000"/>
+	<look type="882" corpse="41162"/>
+	<level min="4000" max="4000"/>
+	<targetchange interval="3000" chance="50"/>
+	<strategy attack="130" defense="0"/>
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="95"/>
+		<flag runonhealth="0"/>
+	</flags>
+	 <script>
+        <event name="auto_loot"/>
+        <event name="first_boss_kill_talent"/>
+        <event name="mechanics"/>
+    </script>
+	<attacks>
+		<attack name="melee" interval="1000" min="-8000" max="-10500"/>
+		<attack name="energy" interval="1500" chance="45" radius="7" target="0" min="-8000" max="-11500">
+			<attribute key="shootEffect" value="explosion" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		 <attack name="manadrain" interval="1000" chance="25" radius="4" target="0" min="-8000" max="-11500">
+            <attribute key="areaEffect" value="energyarea"/>
+        </attack>
+        <attack name="glaciel energyball" interval="2000" chance="50" min="-8000" max="-11500"/>
+		 <attack name="ranged_stun_stone" interval="1500" chance="20" range="5"/>
+		<attack name="physical" interval="1500" chance="20" radius="7" target="0" min="-8000" max="-11800">
+			<attribute key="shootEffect" value="explosion"/>
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="5" radius="6" target="0" speedchange="-1900" duration="6000">
+			<attribute key="areaEffect" value="smallplants"/>
+		</attack>
+	</attacks> 
+	<defenses armor="50" defense="60">
+		<defense name="healing" interval="1000" chance="30" min="100000" max="200000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<elements>
+        <element earthPercent="30"/>
+        <element icePercent="30"/>
+        <element firePercent="30"/>
+        <element energyPercent="30"/>
+        <element physicalPercent="30"/>
+        <element deathPercent="30"/>
+        <element holyPercent="30"/>
+    </elements>
+	<loot>
+      <item id="2157" countmax="5" chance="85000"/><!-- crystal coins -->
+      <item id="2160" countmax="90" chance="99000"/><!-- meat -->
+      <item id="7385" countmax="1" chance="2000"/><!-- crimson sword -->
+      <item id="8888;2500;2472;8885;8884" chance="30000" /><!-- armors -->
+		<item id="3983;2495;2469;7894" chance="22000" /><!-- legs -->
+		<item id="5462;2644;11118;11240" chance="12000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="2537;2514;2499" chance="10000" /><!-- shields amd helmet -->
+		<item id="40407" countmax="5" chance="15000"/><!-- star coins -->
+		<item id="9678" countmax="1" chance="10000"/><!-- piece of royal satin -->
+		<item id="41592;41108;40905" countmax="1" chance="3000"/><!-- soulset token evolisca coin  copper tokens-->
+		<item id="38991;38931;38927;38933;38934;39101" countmax="1" chance="1000"/><!-- soulset (helmet-shield)-->
+		<item id="29043" countmax="1" chance="5000"/><!-- fig leafs -->
+		<item id="25380" countmax="2" chance="100000"/><!-- talent token -->
+ <item id="12647;40860;40951;24684;41022;40851;41294;41060;36510;13529;41298;41241;41197;40852;41046;41048;28663;27730;30692;30691;25926;25934;25942" countmax="1" chance="100000" /><!-- dolls and new items -->  
+    </loot>
+</monster>
+

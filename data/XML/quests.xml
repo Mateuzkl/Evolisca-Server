@@ -1,0 +1,297 @@
+<quests>
+    <quest name="Semna Npc" startstorageid="678610" startstoragevalue="1">
+        <mission name="Cyclops Campaign" storageid="678610" startvalue="1" endvalue="6">
+            <missionstate id="1" description="Kill 50 Carrion Worms."/>
+            <missionstate id="3" description="Kill 80 Skeletons."/>
+            <missionstate id="5" description="Kill 120 Cyclops."/>
+        </mission>
+    </quest>
+    <quest name="Orion Npc" startstorageid="678634" startstoragevalue="1">
+        <mission name="Diverse Objectives" storageid="678634" startvalue="1" endvalue="7">
+            <missionstate id="1" description="Bring me 1x Tear of Daraman (dropped by Demon Skeleton)."/>
+            <missionstate id="3" description="Kill 300 of Bog Raiders."/>
+            <missionstate id="6" description="Then bring me 50 green dragon scales (dropped by Dragon)."/>
+        </mission>
+    </quest>
+    <quest name="Graeme Npc" startstorageid="678645" startstoragevalue="1">
+        <mission name="Red Dragon Claw Quest" storageid="678645" startvalue="1" endvalue="2">
+            <missionstate id="1" description="I want to acquire a Red Dragon Claw. Can you assist me in finding one?"/>
+        </mission>
+    </quest>
+    <quest name="Sabry Npc" startstorageid="678783" startstoragevalue="1">
+        <mission name="Bog Raider Task" storageid="678783" startvalue="1" endvalue="7">
+            <missionstate id="1" description="Collect 100x green pieces of cloth (dropped by Bog Raider)."/>
+            <missionstate id="3" description="Kill 600 of Wailing Widows."/>
+            <missionstate id="6" description="Retrieve 1x Sniper Gloves (dropped by The Old Widow)."/>
+        </mission>
+    </quest>
+    <quest name="Sevon Npc" startstorageid="678789" startstoragevalue="1">
+        <mission name="Tortoise Shell Hunt" storageid="678789" startvalue="1" endvalue="2">
+            <missionstate id="1" description="Acquire 200 turtle shells (dropped by tortoise)."/>
+        </mission>
+    </quest>
+    <quest name="Lady Menna Npc" startstorageid="678679" startstoragevalue="1">
+        <mission name="Protectors Challenge" storageid="678680" startvalue="0" endvalue="1">
+            <missionstate id="1"
+                          description="Please be cautious. This statue is guarded by five protectors, and you will need to defeat them in order to complete the ritual and free my sister's soul."/>
+        </mission>
+    </quest>
+    <quest name="Captain Jack Npc" startstorageid="678694" startstoragevalue="1">
+        <mission name="Promotion Quest" storageid="678694" startvalue="1" endvalue="7">
+            <missionstate id="1"
+                          description="Dragon Lord stole my Citizen Doll, and I want your help to get it back for me (Dragon Lord Spawn)."/>
+            <missionstate id="3"
+                          description="My mission for you now is to check your strength, as the next mission will be challenging. In the Necromancer statue, known as the Hero Statue, you can touch it and come back to me (Necromancer Spawn)."/>
+            <missionstate id="6"
+                          description="NPC will take you to QUEST and better to have 5 people with EK to do it easy."/>
+        </mission>
+    </quest>
+    <quest name="Magnus Npc" startstorageid="678682" startstoragevalue="1">
+        <mission name="Gather Materials" storageid="678682" startvalue="1" endvalue="2">
+            <missionstate id="1" description="Acquire 50 red dragon scales and 50 red dragon leather."/>
+        </mission>
+    </quest>
+    <quest name="Little Angel Npc" startstorageid="678646" startstoragevalue="1">
+        <mission name="Promotion Quest" storageid="678646" startvalue="1" endvalue="7">
+            <missionstate id="1"
+                          description="You need to bring me 10 red pieces of cloth (dropped by Elite Akrabuut), 10 hydra eggs (dropped by The Many), 10 soul orbs (dropped by Furyosa)"/>
+            <missionstate id="3"
+                          description="You need to eliminate 500 Warlocks, but you must be cautious as they are known for their cunning"/>
+            <missionstate id="6"
+                          description="You need to find the Little Angel Wand, which can be acquired with Diamonds. It was stolen from me (Diamond Servant -3)"/>
+        </mission>
+    </quest>
+    <quest name="Viktor Npc" startstorageid="678690" startstoragevalue="1">
+        <mission name="Shard Retrieval" storageid="678690" startvalue="1" endvalue="2">
+            <missionstate id="1" description="Acquire 100x shards."/>
+        </mission>
+    </quest>
+    <quest name="Chondur Npc" startstorageid="678636" startstoragevalue="1">
+        <mission name="Stampor Collectibles" storageid="678636" startvalue="1" endvalue="2">
+            <missionstate id="1"
+                          description="Acquire 25 stampor horns, 25 stampor talons and 25 hollow stampor hoofs."/>
+        </mission>
+    </quest>
+    <quest name="Salem Npc" startstorageid="678786" startstoragevalue="1">
+        <mission name="Warlock's Bounty" storageid="678786" startvalue="1" endvalue="7">
+            <missionstate id="1"
+                          description="Collect 100x blue pieces of cloth and 100x white pieces of cloth (dropped by warlock)."/>
+            <missionstate id="3" description="Retrieve 1x Morgaroth heart (dropped by Morgaroth)."/>
+            <missionstate id="6" description="Retrieve 1x wild desert rose (dropped by Furyosa)."/>
+        </mission>
+    </quest>
+    <quest name="Mythical Elf Npc" startstorageid="678687" startstoragevalue="1">
+        <mission name="Extensive Collection Quest" storageid="678687" startvalue="1" endvalue="7">
+            <missionstate id="1" description="Please bring to me 100x seacrest scales (dropped by Serpent Spawn)."/>
+            <missionstate id="3" description="You need to eliminate 750 Banshee."/>
+            <missionstate id="6"
+                          description="I'd like your assistance in collecting 100x hellspawn tail (dropped by hellspawn), 100x slime moulds (dropped by Servants), 100x necromantic robe (dropped by Necromancer)."/>
+        </mission>
+    </quest>
+    <quest name="The King Npc" startstorageid="678712" startstoragevalue="1">
+        <mission name="Ankh Collection" storageid="678712" startvalue="1" endvalue="2">
+            <missionstate id="1"
+                          description="Acquire 75 ankhs (dropped by Dark Apprentice, Dark Magician, and Dark Monk) and 10x nettle blossoms (dropped by Plagueroot)."/>
+        </mission>
+    </quest>
+    <quest name="Hakem Npc" startstorageid="678709" startstoragevalue="1">
+        <mission name="Diverse Challenges" storageid="678709" startvalue="1" endvalue="7">
+            <missionstate id="1" description="Bring me 1x thorn seed (dropped by Black Knight), and once you return."/>
+            <missionstate id="3" description="Kill 700 of Infernalist, be careful on yourself."/>
+            <missionstate id="6"
+                          description="Please retrieve my magical music notes; they were stolen by elves. I live alone here, and recovering these items is important to me."/>
+        </mission>
+    </quest>
+    <quest name="Yehia Npc" startstorageid="678715" startstoragevalue="1">
+        <mission name="Death Mage Challenge" storageid="678715" startvalue="1" endvalue="3">
+            <missionstate id="1" description="Kill 5 Death Mage and come back to me."/>
+        </mission>
+    </quest>
+    <quest name="Shams Npc" startstorageid="678797" startstoragevalue="1">
+        <mission name="Swamp Collection" storageid="678797" startvalue="1" endvalue="2">
+            <missionstate id="1" description="Collect 100x swamp grass and 100x swampling mosses."/>
+        </mission>
+    </quest>
+    <quest name="Fena Npc" startstorageid="678799" startstoragevalue="1">
+        <mission name="Collection Tasks" storageid="678799" startvalue="1" endvalue="7">
+            <missionstate id="1" description="Collect 100x brown pieces of cloth (dropped by Shaper Matriarch)."/>
+            <missionstate id="4" description="Collect 100x beetle carapaces (dropped by Orclops Ravager)."/>
+            <missionstate id="6" description="Collect 200x withered scalps (dropped by Jungle Beasts)."/>
+        </mission>
+    </quest>
+    <quest name="Esam Npc" startstorageid="678800" startstoragevalue="1">
+        <mission name="Royal Man Mob Hunt" storageid="678800" startvalue="1" endvalue="3">
+            <missionstate id="1" description="Kill 3000 of Royal Man Mobs."/>
+        </mission>
+    </quest>
+    <quest name="Destma Npc" startstorageid="678735" startstoragevalue="1">
+        <mission name="Pirate Island Access" storageid="678735" startvalue="1" endvalue="2">
+            <missionstate id="1"
+                          description="Bring me 1x old silver key (dropped by elves) to gain access to Pirate Island."/>
+        </mission>
+    </quest>
+    <quest name="Golden Lords Npc" startstorageid="678642" startstoragevalue="1">
+        <mission name="Task Quest" storageid="678642" startvalue="1" endvalue="7">
+            <missionstate id="1"
+                          description="Then bring me 100 perfect behemoth fangs (Behemoth), unholy bones (Undead Dragon), demonic essences (Grim Reaper), and mind stones (Lich). Then I'll consider you worthy of bearing the Hero title"/>
+            <missionstate id="3"
+                          description="Kill 1000 of Golden Lords, that should put and end to whatever they are planning"/>
+            <missionstate id="6"
+                          description="Then bring me 100 fiery hearts"/>
+        </mission>
+    </quest>
+    <quest name="Saif Npc" startstorageid="678630" startstoragevalue="1">
+        <mission name="Complex Collection" storageid="678630" startvalue="1" endvalue="2">
+            <missionstate id="1" description="Bring me 10x draken sulphurs (dropped by Paiz The Pauperizer), 10x behemoth claws (dropped by Stonecracker), 10x shamanic hoods (dropped by Heartless) and 100x corrupted flags (dropped by Lizard Chosen)."/>
+        </mission>
+    </quest>
+    <quest name="Drakonix Npc" startstorageid="678698" startstoragevalue="1">
+        <mission name="Task Quest" storageid="678698" startvalue="1" endvalue="7">
+            <missionstate id="1"
+                          description="Prove that you really want to continue the missions with me, I need 400,000,000 golden coins (400 gold nuggets)"/>
+            <missionstate id="3"
+                         description="Kill 2000 Lizards Chosen. Be careful and take care of yourself"/>
+            <missionstate id="6"
+                          description="Then bring me Ferumbras' hat (dropped by Ferumbras)"/>
+        </mission>
+    </quest>
+    <quest name="Marshal Celeste Npc" startstorageid="678686" startstoragevalue="1">
+        <mission name="Insect Parts Collection" storageid="678686" startvalue="1" endvalue="2">
+            <missionstate id="1" description="I want to acquire 100 compound eyes (dropped by Spitter), 100 crawler head platings (dropped by Crawler) and 100 waspoid claws (dropped by Waspoid).."/>
+        </mission>
+    </quest>
+    <quest name="Sara" startstorageid="678790" startstoragevalue="1">
+        <mission name="Task Quest" storageid="678790" startvalue="1" endvalue="7">
+            <missionstate id="1" description="Collect 1x blue light (dropped by Inferno Blob)."/>
+            <missionstate id="4" description="Collect 1x Quill Pen (dropped by Dawn Strayer)."/>
+            <missionstate id="6" description="Collect 200x Greed's arm (dropped by Fungus Mobs)."/>
+        </mission>
+    </quest>
+    <quest name="Zithrox Npc" startstorageid="678855" startstoragevalue="1">
+        <mission name="Extensive Collection and Killing" storageid="678855" startvalue="1" endvalue="11">
+            <missionstate id="1" description="Loot 500x metal toes (dropped by Malofur Mangrinder)."/>
+            <missionstate id="3" description="Kill 3000 of Mercenarys."/>
+            <missionstate id="6"
+                          description="Loot 500x bonelord eyes (dropped by Braindeath) and 500x slimy leaf tentacles (dropped by Ogre Sage)."/>
+            <missionstate id="8" description="Loot 1x mono detector (dropped by Cursed Ape)."/>
+            <missionstate id="10"
+                          description="Loot 4x music sheets and then return. You can find each music sheet in a different monster, and each monster has its own special sheet. (Malofur Mangrinder - Ogre Sage - Mercenary Ranger - Braindeath)."/>
+        </mission>
+    </quest>
+    <quest name="Zin" startstorageid="26000" startstoragevalue="1">
+        <mission name="Varied Tasks" storageid="26001" startvalue="1" endvalue="3">
+            <missionstate id="1"
+                          description="First task is to help my sister, Semo. She is involved in the promotion quest, and you have to find her and give her the sword. You can use Exiva to locate Semo."/>
+            <missionstate id="2"
+                          description="Kill the Ise boss. I don't like her; she spies in the Dark Sorcerer's cave."/>
+            <missionstate id="3"
+                          description="Bring me my goromaphone (Replica). You can loot from dread lord Azazel, arachnogar, or venomclaw the tyrant."/>
+        </mission>
+    </quest>
+    <quest name="Ployus" startstorageid="33000" startstoragevalue="1">
+        <mission name="Legendary Warrior and Rahemos Challenge" storageid="33001" startvalue="1" endvalue="3">
+            <missionstate id="1" description="Kill the Legendary Warrior boss."/>
+            <missionstate id="2" description="Kill 3000 of Rahemos."/>
+            <missionstate id="3"
+                          description="Collect 100 bamboo sticks (dropped by defiler), 100 black hoods (dropped by vexclaw), and 100 frosty hearts (dropped by azure dragon)."/>
+        </mission>
+    </quest>
+    <quest name="Burak" startstorageid="13000" startstoragevalue="1">
+        <mission name="Azure Dragon Spawn Quest" storageid="13001" startvalue="1" endvalue="1">
+            <missionstate id="1"
+                          description="Collect 50 star coins, 1x frozen heart (dropped by Frostbite) and 1x crunor's heart (dropped by Eldritchbane)."/>
+        </mission>
+    </quest>
+    <quest name="Seth">
+        <mission name="Generic Mission">
+            <missionstate id="1" description="Complete the generic task."/>
+        </mission>
+    </quest>
+    <quest name="Jesy" startstorageid="12000" startstoragevalue="1">
+        <mission name="Dark Sorcerer's Heart Quest" storageid="12001" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Collect 50 dusk pryer heart (dropped by Dark Sorcerer)."/>
+        </mission>
+    </quest>
+    <quest name="Remon" startstorageid="10000" startstoragevalue="1">
+        <mission name="Pirate Collection Quest" storageid="10001" startvalue="1" endvalue="4">
+            <missionstate id="1"
+                          description="Retrieve 1x Ron the Ripper's sabre (dropped by Blackbeard the Ruthless)."/>
+            <missionstate id="2" description="Collect 100x Brutus Bloodbeard's hats (dropped by pirate mobs)."/>
+            <missionstate id="3" description="Collect 100x the Lethal Lissy's shirts (dropped by pirate mobs)."/>
+            <missionstate id="4"
+                          description="Collect 100x hooks, 100x Deadeye Devious' eye patches (dropped by Pirate mobs)."/>
+        </mission>
+    </quest>
+    <quest name="Desoky" startstorageid="25000" startstoragevalue="1">
+        <mission name="Defeat Blackbeard" storageid="25001" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Defeat 10 Blackbeard the Ruthless bosses."/>
+        </mission>
+    </quest>
+    <quest name="Diee" startstorageid="9000" startstoragevalue="1">
+        <mission name="Retrieve Golden Raid Token" storageid="9001" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Retrieve 1x golden raid token (dropped by Captain Bloodbeard)."/>
+        </mission>
+    </quest>
+    <quest name="Um Samy" startstorageid="5000" startstoragevalue="1">
+        <mission name="War Golem Challenge" storageid="5001" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Kill 15000 of war golem."/>
+        </mission>
+    </quest>
+    <quest name="Seamon" startstorageid="32000" startstoragevalue="1">
+        <mission name="Guzzlemaw Massacre" storageid="32001" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Kill 10000 of guzzlemaw."/>
+        </mission>
+    </quest>
+    <quest name="Abo Talb" startstorageid="11000" startstoragevalue="1">
+        <mission name="Diverse Challenges" storageid="11001" startvalue="1" endvalue="3">
+            <missionstate id="1" description="Retrieve 1x winter warden star (dropped by Guzzlemaw)."/>
+            <missionstate id="2" description="Kill 10000 of frazzlemaw."/>
+            <missionstate id="3" description="Retrieve omrafir heart (dropped by omrafir)."/>
+        </mission>
+    </quest>
+    <quest name="Yassen">
+        <mission name="Generic Mission">
+            <missionstate id="1" description="Complete the generic task."/>
+        </mission>
+    </quest>
+    <quest name="Shehab">
+        <mission name="Generic Mission">
+            <missionstate id="1" description="Complete the generic task."/>
+        </mission>
+    </quest>
+    <quest name="Edward" startstorageid="2000" startstoragevalue="1">
+        <mission name="Gather Tagralt Nuggets" storageid="2001" startvalue="1" endvalue="1">
+            <missionstate id="1"
+                          description="Bring me 200x tagralt nuggets (dropped by Shenlong), 500x star coins, 1000 gold nuggets."/>
+        </mission>
+        <mission name="Gather Hydra Eggs" storageid="2002" startvalue="1" endvalue="1">
+            <missionstate id="1"
+                          description="Bring me 200x hard-boiled hydra eggs (dropped by Acid Hydra), 500x star coins, 1000 gold nuggets."/>
+        </mission>
+        <mission name="Find Seahorse Figurine" storageid="2003" startvalue="1" endvalue="1">
+            <missionstate id="1"
+                          description="Then bring me 1x sea horse figurine (dropped by Meghanada), 500x star coins, 1000x gold nuggets."/>
+        </mission>
+    </quest>
+    <quest name="Wasem">
+        <mission name="Generic Mission">
+            <missionstate id="1" description="Complete the generic task."/>
+        </mission>
+    </quest>
+    <quest name="Abu Obaida" startstorageid="4000" startstoragevalue="1">
+        <mission name="Complex Task Series" storageid="4001" startvalue="1" endvalue="9">
+            <missionstate id="1" description="Kill 30,000 Mutated Visco."/>
+            <missionstate id="2" description="Kill 35,000 Acid Hydra."/>
+            <missionstate id="3" description="Kill 35,000 Lost Souls."/>
+            <missionstate id="4" description="Give me 3000 gold nuggets and 2000 star coins."/>
+            <missionstate id="5" description="Kill 15 Jungle Warrior bosses."/>
+            <missionstate id="6"
+                          description="Bring me 500x ectoplasmic sushi and 500x draken sulphur (dropped by Draken Warmaster)."/>
+            <missionstate id="7"
+                          description="Kill these monsters in order: 1 Infectanus, 1 Blackbeard the Ruthless, 1 Cerberus, 1 Demon Visco and 1 Shenlong Lord. If not in this order, task will be restarted."/>
+            <missionstate id="8"
+                          description="Now is the time for strength and speed. You have five minutes to touch the tree in the mission and return to me again the tree located in Jungle Warrior spawn."/>
+            <missionstate id="9" description="Kill 1250 raid bosses."/>
+        </mission>
+    </quest>
+</quests>

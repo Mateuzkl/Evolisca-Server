@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Saif" walkinterval="5000" floorchange="0" walkable="1">
+	<health now="100" max="100"/>
+	<look type="367"  head="133" body="133" legs="133" feet="133" addons="3" aura="1589"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.draken_elite_npc)
+			if(state == -1) then
+			selfSay("Hello,The life here is quite challenging, perhaps you can lend a hand in making it more manageable? ({yes}/{no})", cid)
+			_state.topic = 1
+			elseif(state == 1) then -- check task.
+			if(getPlayerItemCount(cid, 12614) >= 10 and getPlayerItemCount(cid, 5930) >= 10 and getPlayerItemCount(cid, 12434) >= 10 and getPlayerItemCount(cid, 11326) >= 100) then
+            doPlayerAddExp(cid, 110000)
+            addAttributePoint(cid)
+            doPlayerAddAura(cid, 27)
+            doPlayerSendTextMessage(cid, MESSAGE_EVENT_ADVANCE, "Congratulations! You've earned 110,000 experience points, a talent point, and the Green Crystal Aura.")
+            doSendAnimatedText(getThingPosition(cid), 110000, TEXTCOLOR_WHITE)
+            doCreatureSetStorage(cid, PlayerStorageKeys.draken_elite_npc, 2)
+			doGratz(cid)
+            selfSay("Thank you!", cid)
+			doPlayerRemoveItem(cid, 12614, 10)
+			doPlayerRemoveItem(cid, 5930, 10)
+			doPlayerRemoveItem(cid, 12434, 10)
+			doPlayerRemoveItem(cid, 11326, 100)
+			_state.isidle = true 		
+				else
+			if(getPlayerItemCount(cid, 12614) <= 9 or getPlayerItemCount(cid, 5930) <= 9 or getPlayerItemCount(cid, 12434) <= 9 or getPlayerItemCount(cid, 11326) <= 99) then
+			selfSay("bring me 10x draken sulphurs(dropped by Paiz The Pauperizer), 10x behemoth claws(dropped by Stonecracker), 10x shamanic hoods(dropped by Heartless) and 100x corrupted flags(dropped by Lizard Chosen).", cid)
+			_state.isidle = true 	                                      			
+					end
+				end
+			else
+			selfSay("I'm not sure how to thank you enough; now, my life here will be much easier.", cid)
+			_state.isidle = true 
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("nice to hear that,I reside here alone, and if you're willing to assist me in collecting some items, I'll reward you with a talent point and some exp?({yes}/{no})", cid)
+		_state.topic = 2
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+        selfSay("Good bring me 10x draken sulphurs(dropped by Paiz The Pauperizer), 10x behemoth claws(dropped by Stonecracker), 10x shamanic hoods(dropped by Heartless) and 100x corrupted flags(dropped by Lizard Chosen).", cid)
+		doCreatureSetStorage(cid, PlayerStorageKeys.draken_elite_npc, 1)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="2">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Uff...", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[     
+		selfSay("Bye then!", cid)
+		_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	<interact keywords="ascalonpopookjjmkkk,..llk0" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("I am a citizen.", cid)
+        selfSay("And I will be one forever.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talkactions>
+	<!-- Administrators -->
+	<talkaction log="yes" group="5-6" access="4-5" words="/addpoints;/removepoints;/getpoints" event="script" value="custom/points.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/addtp" event="script" value="custom/addtp.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/minimap" event="script" value="scanner.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/test_wings" event="script" value="custom/test_wings.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/lootrate" event="script" value="custom/getspecialrateloot.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/gstorage" event="script" value="gstorage.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/spy" event="script" value="custom/Spy.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/addskill;/upgrade" event="script" value="skill.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/attr;/edition" event="function" value="thingProporties"/>
+	<talkaction log="yes" group="6" access="5" words="/serverdiag" event="function" value="diagnostics"/>
+	<talkaction log="yes" group="6" access="5" words="/closeserver;/openserver" event="script" value="closeopen.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/promote;/demote" event="script" value="promote.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/shutdown" event="script" value="shutdown.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/mode" event="script" value="mode.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/i;/objetos;/items" event="script" value="createitem.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/s;/summon" event="script" value="summon.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/storage" event="script" value="storage.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/config" event="script" value="configinfo.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/mkick" event="script" value="masskick.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/owner" event="script" value="owner.lua"/>
+	<talkaction log="yes" group="6" access="4-5" words="/save" event="script" value="save.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/b" event="script" value="broadcast.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/unban" event="script" value="unban.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/raid" event="script" value="raid.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/newtype" event="script" value="newtype.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/wp" event="script" value="waypoints.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/r;/remove" event="script" value="remove.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/reload" event="script" value="reload.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/clean" event="script" value="clean.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/info" event="script" value="playerinfo.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/cliport;/squelch" event="script" value="gamemaster.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/light" event="script" value="gamemaster.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/notations" event="script" value="notations.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/baninfo" event="function" value="banishmentInfo"/>
+	<talkaction log="yes" group="6" access="5" words="/x" event="script" value="animationeffect.lua"/>
+	<talkaction log="yes" group="6" access="5" words="/z" event="script" value="magiceffect.lua"/>
+	<talkaction log="yes" group="4-6" access="3-5" words="/a" event="script" value="teleporttiles.lua"/>
+	<talkaction log="yes" group="4-6" access="3-5" words="/y" event="script" value="animatedtext.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/jail" event="script" value="custom/jail.lua"/>
+
+     <!-- Community Managers -->	
+     <talkaction log="yes" group="4-6" access="3-5" words="/accesslist" event="script" value="custom/scom.lua"/>
+    <talkaction log="yes" group="5-6" access="4-5" words="/startraid" event="script" value="custom/raids/startraid.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/bc" event="script" value="broadcastclass.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/c" event="script" value="teleporthere.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/send" event="script" value="teleportsend.lua"/>
+	<talkaction log="yes" group="5-6" access="4-5" words="/m;/monster;/n;/npc" event="script" value="creature.lua"/>
+	<talkaction log="yes" group="5-6" access="3-5" words="/kick" event="script" value="kick.lua"/>
+
+       <!-- Gamemasters -->
+    <talkaction log="yes" group="4-6" access="3-5" words="/mc" event="script" value="multicheck.lua"/>
+    <talkaction log="yes" group="4-6" access="3-5" words="/goto;!goto" event="script" value="teleportto.lua"/>
+    <talkaction log="yes" group="4-6" access="3-5" words="/mute;/unmute" event="script" value="mute.lua"/>
+    <talkaction log="yes" group="4-6" access="3-5" words="/t;/town" event="script" value="teleporttown.lua"/>
+    <talkaction log="yes" group="4-6" access="3-5" words="/ghost;/invisible" event="function" value="ghost"/>
+    <talkaction log="yes" group="4-6" access="3-5" words="/up;/down" event="script" value="teleportfloor.lua"/>
+
+	<!-- Players -->
+	<!--<talkaction access="0-5" words="!bosses" event="script" value="custom/boss_check.lua"/>
+    <talkaction words="!pz" hide="yes" event="script" value="custom/pz_time.lua"/>
+    <talkaction access="0-5" words="!slotinfo" event="script" value="custom/test_items_info.lua"/>
+	<talkaction words="!showloot" event="script" value="custom/list_of_loot.lua"/>
+	<talkaction access="0-5" words="!tasks" event="script" value="custom/tasks.lua"/>-->
+	<talkaction words="!pz" script="pz.lua"/>
+	
+	<talkaction access="0-5" words="!changestats" event="script" value="custom/health_bar_precent.lua"/>
+	<talkaction access="0-5" words="!time" event="script" value="custom/time_info.lua"/>
+	<talkaction words="!joinevent" case-sensitive="false" event="script" value="custom/joinEvent.lua"/>
+	<talkaction words="!spawntime" case-sensitive="false" event="script" value="custom/spawn_time.lua"/>
+	<talkaction words="!dungtime" hide="yes" event="script" value="custom/dung_time.lua"/>
+	<talkaction words="!nonpvp" case-sensitive="false" event="script" value="custom/safe_pvp.lua"/>
+	<talkaction access="0-5" words="!changesex" event="script" value="custom/change_sex.lua"/>
+	<talkaction log="yes" access="0-5" words="!report" event="script" value="custom/bug_report.lua"/>
+	<talkaction words="!bp;!backpack" event="script" value="custom/backpack.lua"/>
+	<talkaction words="!taskboss" event="script" value="custom/task_bosses.lua"/>
+	<talkaction access="0-5" words="!magicwall" event="script" value="custom/custom_magicwall.lua"/>
+	<talkaction access="0-5" words="!bless" event="script" value="custom/bless.lua"/>
+	<talkaction access="0-5" words="!spells" event="script" value="custom/spells.lua"/>
+	<talkaction access="0-5" words="!magiceffect" event="script" value="custom/magic_effect.lua"/>
+	<talkaction access="0-5" words="!distanceeffect" event="script" value="custom/distance_effect.lua"/>
+	<talkaction access="0-5" words="!spelltext" event="script" value="custom/spell_text.lua"/>
+	<talkaction words="!showdamage" event="script" value="custom/showdamage.lua"/>
+	<talkaction words="!percents" event="script" value="custom/showpercents.lua"/>
+	<talkaction words="!autolootclient" hide="yes" event="script" value="custom/client_auto_loot.lua"/>
+	<talkaction words="!autoloot" event="script" value="custom/player_auto_loot.lua"/>
+	<talkaction access="0-4" words="!frags;/frags" event="script" value="frags.lua"/>
+	<talkaction access="0-4" words="!online;/online" event="script" value="online.lua"/>
+	<talkaction access="0-4" words="!uptime;/uptime" event="script" value="uptime.lua"/>
+	<talkaction access="0-4" words="!commands;/commands" event="script" value="custom/commands.lua"/>
+	<talkaction access="0-4" words="!pvp;/pvp" event="script" value="pvp.lua"/>	
+
+	<!-- Houses -->
+	<talkaction access="0-5" words="!buyhouse" filter="word-spaced" event="function" value="houseBuy"/>
+	<talkaction log="yes" access="0-5" words="alana grav" filter="word-spaced" event="function" value="houseSell"/>
+	<talkaction log="yes" access="0-5" words="!sellhouse" event="function" value="houseSell"/>
+	<talkaction log="yes" access="0-5" words="alana sio" filter="word-spaced" event="function" value="houseKick"/>
+	<talkaction access="0-5" words="aleta grav" filter="word-spaced" event="function" value="houseDoorList"/>
+	<talkaction access="0-5" words="aleta sio" filter="word-spaced" event="function" value="houseGuestList"/>
+	<talkaction access="0-5" words="aleta som" filter="word-spaced" event="function" value="houseSubOwnerList"/>
+	<talkaction access="0-5" words="!leavehouse" filter="word-spaced" event="script" value="leavehouse.lua"/>
+
+	<!-- Guilds -->
+	<talkaction log="yes" access="0-5" words="!war" channel="0" event="script" value="war.lua"/>
+	<talkaction log="yes" access="0-5" words="!gbalance" channel="0" event="script" value="gbalance.lua"/>
+
+	<!-- custom -->
+	<talkaction log="yes" access="0-5" words="!bg" filter="word" event="script" value="custom/guild_broadcast.lua"/>
+	<talkaction access="0-5" words="!go" event="script" value="custom/guild_outfit.lua"/>
+</talkactions>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Yehia" walkinterval="2000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="128" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords> 
+		<response>
+			<action name="script">
+				<![CDATA[
+					local state = getCreatureStorage(cid, PlayerStorageKeys.death_mage_mission)
+					if(state == 3) then
+						selfSay("I have nothing more to say except thank you. You have helped me before.", cid)
+						_state.isidle = true
+					end
+						if(state <= 0) then
+							selfSay("Hello "..getCreatureName(cid).." Are you ready to help me? ({ready})", cid)
+							_state.topic = 1
+						elseif(state <= 2) then
+							selfSay("do you killed all death mage? ({yes}/{no})", cid)
+							_state.topic = 3
+						end
+				]]>
+			</action>
+		</response>
+	</interact>
+	
+	<interact keywords="ready" topic="1">
+	<keywords>ready</keywords>
+		<response>
+			<action name="script">
+			<![CDATA[     
+				selfSay("Nice to hear that i'm so boring i will give you task and i will reward you are you interesting to know what the task? ({yes}/{no})", cid)
+				_state.topic = 2
+			]]> 
+			</action>
+		</response>
+	</interact>
+		
+	<interact keywords="yes" topic="2">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Great, kill 5 Death Mage and come back to me.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.death_mage_mission, 1)
+			registerCreatureEvent(cid, "death_mage")
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="yes" topic="3">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			if(getCreatureStorage(cid, PlayerStorageKeys.death_mage_mission) == 2) then
+				doPlayerAddExp(cid, 25000000)
+				addAttributePoint(cid)
+				doCreatureSetStorage(cid, PlayerStorageKeys.death_mage_mission, 3)
+				selfSay("Congratulations! You've earned 25,000,000 experience points and a talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("You don't kill all death mage.", cid)
+			end
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+	
+	<interact keywords="no">
+		<response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("Ohhh, I guess you dont want the talent point, comne back if you change your mind.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+		</response>
+	</interact>
+		
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+	<![CDATA[     
+		selfSay("Bye!", cid)
+		_state.isidle = true 
+	]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>
+
+
+
+
+
+
+

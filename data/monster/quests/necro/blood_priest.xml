@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Blood Priest" nameDescription="a blood priest" race="blood" experience="0" speed="400" skulled="2" looting="1" manacost="0">
+	<health now="1200000" max="1200000"/>
+	<look type="553" corpse="41162" />
+	<targetchange interval="5000" chance="10"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1500" min="-1500" max="-3100"/>
+		<attack name="fire" interval="2000" chance="35" radius="6" target="0" min="-1500" max="-3000">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="20" range="1" min="-1000" max="-1800">
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+		<attack name="poison" interval="3000" chance="17" range="7" min="-1335" max="-2295">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+		<attack name="bloodhoof_attack" interval="5000" chance="25"/>
+	</attacks>
+	<defenses armor="35" defense="35"/>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kirll Karrrl!"/>
+		<voice sentence="Mooo!"/>
+	</voices>
+</monster>

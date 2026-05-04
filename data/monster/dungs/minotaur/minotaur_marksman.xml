@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Minotaur Marksman" nameDescription="a minotaur marksman" race="blood" experience="2500000" dungeon="1" skulled="1" looting="1" speed="650"><!--dungeon, promoted-->
+	<health now="3500000" max="3500000"/>
+	<look type="1735" head="133" body="133" legs="133" feet="133" corpse="0" />
+	<level min="4000" max="4000"/>
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	<attacks>
+		<attack name="physical" interval="1500" range="7" min="-3000" max="-5500">
+			<attribute key="shootEffect" value="bolt"/>
+		</attack>
+		<attack name="holy" interval="2000" chance="25" range="5" target="1" radius="3" min="-3000" max="-5500">
+			<attribute key="shootEffect" value="holy"/>
+			<attribute key="areaEffect" value="holyarea"/>
+		</attack>
+		<attack name="Advanced Thunder Shuriken" interval="2000" chance="40" min="-3000" max="-5500"/>
+	</attacks>
+	<defenses armor="80" defense="80">
+		<defense name="healing" interval="2000" chance="15" min="200000" max="400000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="60" />
+		<element earthPercent="60" />
+		<element icePercent="60" />
+		<element physicalPercent="60" />
+		<element energyPercent="60" />
+		<element deathPercent="60" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ruan Wihmpy!"/>
+		<voice sentence="Kaplar!"/>
+	</voices>
+	<loot>
+	</loot>
+</monster>

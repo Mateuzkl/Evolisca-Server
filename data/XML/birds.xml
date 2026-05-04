@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<birds> 
+	<bird id="1" clientid="1946" name="Spectre" premium="no" speed="20" /> 
+	<bird id="2" clientid="1947" name="Esabon" premium="no" speed="20" /> 
+	<bird id="3" clientid="2114" name="Green Bat" premium="no" speed="20" /> 
+	<bird id="4" clientid="2090" name="Ynremr" premium="no" speed="20" /> 
+	<bird id="5" clientid="2091" name="Bast" premium="no" speed="20" /> 
+	<bird id="6" clientid="2092" name="Lorenna" premium="no" speed="20" /> 
+	<bird id="7" clientid="2097" name="Iatosr" premium="no" speed="20" /> 
+	<bird id="8" clientid="2083" name="Flamebringer" premium="no" speed="20" /> 
+	<bird id="9" clientid="2089" name="Magmortar" premium="no" speed="20" /> 
+</birds>

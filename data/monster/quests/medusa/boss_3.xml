@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Karron" nameDescription="a karron" race="blood" experience="10850" speed="600" skulled="2" looting="1" manacost="0">
+	<health now="250000" max="250000"/>
+	<look type="277" head="0" body="0" legs="0" feet="0" corpse="41162"/>
+	<targetchange interval="2000" chance="5"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+	<event name="boss_summoner"/>
+	</script>
+	<attacks>
+		<attack name="melee" interval="1500" min="-2500" max="-4000"/>
+		<attack name="physical" interval="1500" chance="45" range="7" min="-2500" max="-3500">
+			<attribute key="shootEffect" value="whirlwindclub"/>
+		</attack>
+		<attack name="physical" interval="5000" chance="30" range="6" min="-2500" max="-4200">
+			<attribute key="shootEffect" value="largerock"/>
+		</attack>
+		<attack name="drunk" interval="15000" chance="25" duration="5000"/>
+	</attacks>
+	<defenses armor="35" defense="35"/>
+	<voices interval="5000" chance="10">
+		<voice sentence="Outis emoi g' onoma."/>
+		<voice sentence="Whack da humy!"/>
+		<voice sentence="Ai humy phary ty kaynon"/>
+	</voices>
+</monster>

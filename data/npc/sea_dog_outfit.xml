@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Remon" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="750" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.sea_dog_outfit_mission)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("If you are interested in proceeding with me, please say ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 4) then
+				selfSay("Do you have everything I asked for? ({yes}/{no})", cid)
+				_state.topic = 6 
+			elseif(state == 5) then
+				selfSay("You are interested? ({yes})", cid)			
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Do you find anything? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 1x Ron the Ripper's sabre (dropped by Blackbeard the Ruthless), and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.sea_dog_outfit_mission, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 6101) >= 1) then
+				doPlayerRemoveItem(cid, 6101, 1)
+				doCreatureSetStorage(cid, PlayerStorageKeys.sea_dog_outfit_mission, 2)
+				doCreatureSetStorage(cid, PlayerStorageKeys.sea_dog_outfit_unlock, 1)
+				addAttributePoint(cid)
+				selfSay("Huh, Good Job!", cid)
+				doPlayerAddExp(cid, 120000000)
+				selfSay("Congratulations! You've earned 120,000,000 experience points, talent point and unlocked sea dog outfit.", cid)
+				doGratz(cid)
+			else
+				selfSay("You need to Bring me 1x Ron the Ripper's sabre (dropped by Blackbeard the Ruthless).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			doCreatureSetStorage(cid, PlayerStorageKeys.sea_dog_outfit_mission, 4)
+			selfSay("Bring me 100x Brutus Bloodbeard's hats and 100x the Lethal Lissy's shirts(dropped by pirate mobs), and once you return, I will reward you for your effort.", cid)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="6">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 6099) >= 100 and getPlayerItemCount(cid, 6100) >= 100) then
+				doPlayerRemoveItem(cid, 6099, 100)
+				doPlayerRemoveItem(cid, 6100, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.sea_dog_outfit_mission, 5)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You have unlocked first sea dog addon.", cid)
+				doPlayerAddOutfitId(cid, 41, 1)
+				doGratz(cid)
+			else
+				selfSay("Bring me 100x Brutus Bloodbeard's hats and 100x the Lethal Lissy's shirts(dropped by pirate mobs).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 100x hooks, 100x Deadeye Devious' eye patchs and 100x eye patches (dropped by Pirate mobs).", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.sea_dog_outfit_mission, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 6098) >= 100 and getPlayerItemCount(cid, 6102) >= 100 and getPlayerItemCount(cid, 6097) >= 100) then
+				doPlayerRemoveItem(cid, 6098, 100)
+				doPlayerRemoveItem(cid, 6102, 100)
+				doPlayerRemoveItem(cid, 6097, 100)
+				doCreatureSetStorage(cid, PlayerStorageKeys.sea_dog_outfit_mission, 7)			
+				addAttributePoint(cid)
+				doGratz(cid)
+				selfSay("Congratulations! You have unlocked second sea dog addon.", cid)
+				doPlayerAddOutfitId(cid, 41, 2)
+				_state.isidle = true 
+			else
+				selfSay("bring me 100x hooks, 100x Deadeye Devious' eye patchs and 100x eye patches (dropped by Pirate mobs).", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the balls.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

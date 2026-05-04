@@ -1,0 +1,1537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<movements>
+	<movevent type="StepIn" actionid="16496" event="script" value="custom/quests/zaoan_badger_mount/enter_the_quest.lua"/>
+	<movevent type="StepIn" actionid="16495" event="script" value="custom/quests/dwarf_outfit/enter_the_quest.lua"/>
+	<movevent type="StepIn" uniqueid="15485" event="script" value="custom/quests/warlock/nightdweller.lua"/>
+	<movevent type="StepIn"  actionid="16490" event="script" value="custom/tiles/steelbeak_mount_quest_enter.lua"/>
+	<movevent type="StepIn"  actionid="16489" event="script" value="custom/tiles/dawn_mount_vocation.lua"/>
+	<movevent type="StepIn"  actionid="13402" event="script" value="custom/bosses_mc/new_bosses/savage_king.lua"/>
+	<movevent type="StepIn"  actionid="13403" event="script" value="custom/bosses_mc/new_bosses/ancient_fungus.lua"/>
+	<movevent type="StepIn"  actionid="13404" event="script" value="custom/bosses_mc/new_bosses/actors_power.lua"/>
+	<movevent type="StepIn"  actionid="13405" event="script" value="custom/bosses_mc/new_bosses/glooth bomb.lua"/>
+	<movevent type="StepIn"  actionid="13406" event="script" value="custom/bosses_mc/new_bosses/dracola.lua"/>
+	<movevent type="StepIn"  actionid="13407" event="script" value="custom/bosses_mc/new_bosses/ethershreck.lua"/>
+	<movevent type="StepIn"  actionid="13408" event="script" value="custom/bosses_mc/new_bosses/death_mage.lua"/>
+	<movevent type="StepIn"  actionid="13409" event="script" value="custom/bosses_mc/new_bosses/cerberus.lua"/>
+	<movevent type="StepIn"  actionid="13410" event="script" value="custom/bosses_mc/new_bosses/ward_barbarian.lua"/>
+	<movevent type="StepIn"  actionid="13411" event="script" value="custom/bosses_mc/new_bosses/Infectanus.lua"/>
+	<movevent type="StepIn"  actionid="13412" event="script" value="custom/bosses_mc/new_bosses/eldritchbane.lua"/>
+	<movevent type="StepIn"  actionid="13413" event="script" value="custom/bosses_mc/new_bosses/ise.lua"/>
+	<movevent type="StepIn"  actionid="13414" event="script" value="custom/bosses_mc/new_bosses/frostbite.lua"/>
+	<movevent type="StepIn"  actionid="13415" event="script" value="custom/bosses_mc/new_bosses/nyx.lua"/>
+	<movevent type="StepIn"  actionid="13416" event="script" value="custom/bosses_mc/new_bosses/Blackbeard the Ruthless.lua"/>
+	<movevent type="StepIn"  actionid="13417" event="script" value="custom/bosses_mc/snowdrake.lua"/>
+	<movevent type="StepIn"  actionid="13418" event="script" value="custom/bosses_mc/new_bosses/mossfang.lua"/>
+	<movevent type="StepIn"  actionid="13419" event="script" value="custom/bosses_mc/new_bosses/bosses_raid_area.lua"/>
+	<movevent type="StepIn"  actionid="13420" event="script" value="custom/bosses_mc/new_bosses/ebon_tidecaller.lua"/>
+	<movevent type="StepIn"  actionid="14401" event="script" value="custom/roulette_system/roulette_system_out.lua"/>
+	<movevent type="StepIn"  actionid="14400" event="script" value="custom/roulette_system/roulette_system.lua"/>
+	<movevent type="StepIn"  actionid="13400" event="script" value="custom/bosses_mc/chillax.lua"/>
+	<movevent type="StepIn"  actionid="13401" event="script" value="custom/bosses_mc/grimreaper.lua"/>
+	<movevent type="StepIn"  actionid="16483" event="script" value="custom/events/bosses_event/enter_bosses_event.lua"/>
+	<movevent type="AddItem" tileitem="1" actionid="16482" event="script" value="custom/idle_reset.lua"/>
+	<movevent type="StepIn" actionid="16481" event="script" value="custom/thorn_set_change.lua"/>
+	<movevent type="StepIn" actionid="16480" event="script" value="custom/thorn_set_change.lua"/>
+	<movevent type="StepIn" actionid="16477" event="script" value="custom/events/lms/last_man_standing_event.lua"/>
+	<movevent type="StepIn" actionid="16476" event="script" value="custom/events/big_foot/join_big_foot.lua"/>
+	<movevent type="StepIn" actionid="16470" event="script" value="custom/enter_daily_bosses.lua"/>
+	<movevent type="StepIn" actionid="16469" event="script" value="custom/enter_weekly_bosses.lua"/>
+	<!--bomberman-->
+	<movevent type="StepIn" uniqueid="15465" event="script" value="custom/quests/sot/sot_tp_to_reward_room.lua"/>
+	<movevent type="StepIn" uniqueid="15462" event="script" value="custom/quests/maza_abdo_island/maza.lua"/>
+	<movevent type="AddItem" tileitem="1" actionid="15444" event="script" value="custom/quests/lost_temple/lost_temple_basins.lua"/>
+	<movevent type="AddItem" tileitem="1" uniqueid="15461" event="script" value="custom/quests/lost_temple/lost_temple_altar.lua"/>
+	<movevent type="StepIn" actionid="15460" event="script" value="custom/quests/sot/fire_shooter_sand.lua"/>
+	<movevent type="AddItem" tileitem="1" actionid="15459" event="script" value="custom/quests/sot/sand_terra.lua"/>
+	<movevent type="StepIn" actionid="2015" event="script" value="custom/quests/end_game_weapon/helmet_acc_chek.lua"/>
+	<movevent type="AddItem" tileitem="1" actionid="15458" event="script" value="custom/quests/end_game_weapon/castle_helmet.lua"/>
+	<movevent type="StepIn" actionid="15049" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepIn" actionid="15050" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepIn" actionid="15051" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepIn" actionid="15052" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepIn" actionid="15053" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepIn" actionid="15054" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepIn" actionid="15055" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepIn" actionid="15220" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepOut" actionid="15049" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepOut" actionid="15050" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepOut" actionid="15051" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepOut" actionid="15052" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepOut" actionid="15053" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepOut" actionid="15054" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepOut" actionid="15055" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="StepOut" actionid="15220" event="script" value="custom/quests/end_game_weapon/bastion_puzzle.lua"/>
+	<movevent type="AddItem" tileitem="1" actionid="15451" event="script" value="custom/quests/end_game_weapon/castle.lua"/>
+	<movevent type="AddItem" tileitem="1" actionid="15457" event="script" value="custom/quests/end_game_weapon/castle.lua"/>
+	<movevent type="StepIn" actionid="15452" event="script" value="custom/quests/end_game_weapon/castle.lua"/>
+	<movevent type="StepIn" actionid="15122" event="script" value="custom/quests/end_game_weapon/enter_quest_task.lua"/>
+	<movevent type="StepIn" uniqueid="63508" event="script" value="custom/quests/end_game_anhi/npc_mission_done_check.lua"/>
+	<movevent type="StepIn" uniqueid="63507" event="script" value="custom/quests/end_backpack/anvil_check.lua"/>
+	<movevent type="StepIn" actionid="15115" event="script" value="custom/jail_teleport_exit.lua" />
+	<movevent type="StepIn" actionid="15114" event="script" value="pillow_puzzle_reset.lua" />
+	<movevent type="StepIn" actionid="15297" event="script" value="pillow puzzle.lua" />
+	<movevent type="StepIn" actionid="15298" event="script" value="pillow puzzle.lua" />
+	<movevent type="StepIn" actionid="15113" event="script" value="custom/quests/dwarf_outfit/last-room.lua"/>
+	<movevent type="StepIn" actionid="15112" event="script" value="custom/quests/dwarf_outfit/statue_room_check.lua"/>
+	<movevent type="StepIn" actionid="15111" event="script" value="custom/quests/elfe_quest/tp_monster_check.lua"/>
+	<movevent type="StepIn" actionid="15110" event="script" value="custom/quests/elfe_quest/check_npc_mission.lua"/>
+	<movevent type="StepIn" actionid="15109" event="script" value="custom/quests/endgame_amulet/last_tp_boss.lua"/>
+	<movevent type="StepIn" actionid="15108" event="script" value="custom/quests/end_game_emmo/check_stones.lua"/>
+	<movevent type="StepIn" actionid="15107" event="script" value="custom/pirate_island/pirate_hourly_boss.lua"/>
+	<movevent type="StepIn" actionid="15106" event="script" value="custom/roshamuul_island/rosh_hourly_boss.lua"/>
+	<movevent type="StepIn" actionid="15105" event="script" value="custom/quests/weapon_1800/roc_tiles.lua"/>
+	<movevent type="StepIn" actionid="15104" event="script" value="custom/quests/weapon_1800/roc_tile.lua"/>
+	<movevent type="StepIn" actionid="15103" event="script" value="custom/roshamuul_island/tp_to_island.lua"/>
+	<movevent type="StepIn" uniqueid="63500-63506" event="script" value="custom/bosses/bosses_teleports.lua"/>
+	<movevent type="StepIn" actionid="15102" event="script" value="custom/pirate_island/tp_in_elvs.lua"/>
+	<movevent type="StepIn" itemid="10571" event="script" value="custom/events/bomber/bomb.lua"/>
+	<movevent type="StepIn" actionid="15101" event="script" value="custom/events/bomber/bomb_tile.lua"/>
+	<movevent type="StepIn" actionid="15415" event="script" value="custom/events/bomber/bomb_tile.lua"/>
+	<movevent type="StepIn" actionid="91020" event="script" value="custom/events/big_foot/join_big_foot.lua"/>
+	<movevent type="StepIn" actionid="39984" event="script" value="custom/eventspushsqm.lua"/>
+	<movevent type="StepIn" actionid="10027-10029" event="script" value="custom/quests/saga_outfit/rooms_number.lua"/>
+	<movevent type="StepIn" actionid="10026" event="script" value="custom/quests/armor_1k+/last_room_check.lua"/>
+	<movevent type="StepIn" actionid="10025" event="script" value="custom/quests/amulet_1k+/reward_room_check.lua"/>
+	<movevent type="StepIn" actionid="10023-10024" event="script" value="custom/quests/weapons_1k+/room_check_monster.lua"/>
+	<movevent type="StepIn" actionid="10022" event="script" value="custom/quests/weapons_1k+/teleport_check.lua"/>
+	<movevent type="StepIn" actionid="10021" event="script" value="custom/quests/invis_items/tp_permission.lua"/>
+	<movevent type="StepIn" actionid="10020" event="script" value="custom/quests/immue_item/second_mission_permit.lua"/>
+	<movevent type="StepIn" actionid="10019" event="script" value="custom/quests/immue_item/immue_anhi_pass.lua"/>
+	<movevent type="StepIn" actionid="10018" event="script" value="custom/daily_reward/daily_reward_out.lua"/>
+	<movevent type="StepIn" uniqueid="63401" event="script" value="custom/daily_reward/daily_reward_teleport.lua"/>
+	<movevent type="StepIn" itemid="29431" event="script" value="custom/orb_bonus.lua"/>
+	<movevent type="StepIn" actionid="2014" event="script" value="custom/test_clone.lua"/>
+	<movevent type="StepIn" uniqueid="10017" event="script" value="custom/modalwindow/teleporter.lua"/>
+	<movevent type="StepIn" actionid="15251" event="script" value="custom/check_points/chpoint_activate.lua"/>
+	<movevent type="StepIn" actionid="10016" event="script" value="custom/protection_from_monster.lua"/>
+	<movevent type="StepOut" actionid="10016" event="script" value="custom/protection_from_monster.lua"/>
+	<movevent type="StepIn" uniqueid="10015" event="script" value="custom/quests/ring_600/pass_to_final_room.lua"/>
+	<movevent type="StepIn" uniqueid="10014" event="script" value="custom/quests/draken_shield/stone_pass.lua"/>
+	<movevent type="StepIn" uniqueid="10013" event="script" value="custom/quests/fire_fighter/items_check.lua"/>
+	<movevent type="StepIn" actionid="15284" event="script" value="custom/quests/craft_pick/craft_room_check.lua"/>
+	<movevent type="StepIn" actionid="15282-15283" event="script" value="custom/quests/fire_fighter/fighter_rooms.lua"/>
+	<movevent type="StepIn" actionid="15277-15281" event="script" value="custom/quests/lizard_chosen/lizard_chosen.lua"/>
+	<movevent type="StepIn" uniqueid="10012" event="script" value="custom/quests/dragonlord/maza.lua"/>
+	<movevent type="StepIn" uniqueid="58741" event="script" value="custom/quests/serpent/serpent_quest_room.lua"/>
+	<movevent type="StepIn" uniqueid="9014" event="script" value="custom/quests/warlock/anvil_check.lua"/>
+	<movevent type="StepIn" actionid="15434" event="script" value="custom/quests/fury/element_spheres.lua"/>
+	
+	<movevent type="StepIn" uniqueid="14001-14030" event="script" value="custom/task_bosses/task_bosses.lua"/>
+
+	<movevent type="StepIn" actionid="25870" event="script" value="custom/tiles/Spawn_Parchment_exit.lua"/>
+	<movevent type="StepIn" actionid="50003-50015" event="script" value="custom/tiles/teleport_room_level_access.lua"/>
+	<movevent type="StepIn" uniqueid="63402-63416" event="script" value="custom/tiles/teleport_room.lua"/>
+	<movevent type="StepIn" actionid="1203" event="script" value="custom/soulgateout.lua"/>
+	<movevent type="StepIn" actionid="8770" event="script" value="custom/soulgate.lua"/>
+	<!-- Decaying tiles -->
+	<movevent type="StepIn" itemid="293" event="script" value="decay.lua"/>
+	<movevent type="StepIn" itemid="461" event="script" value="decay.lua"/>
+
+	<!-- Swimming -->
+	<movevent type="StepIn" itemid="4828-4831" event="script" value="swimming.lua"/>
+	<movevent type="StepOut" itemid="4828-4831" event="script" value="swimming.lua"/>
+	<movevent type="StepIn" itemid="7943-7954" event="script" value="swimming.lua"/>
+	<movevent type="StepOut" itemid="7943-7954" event="script" value="swimming.lua"/>
+
+	<!-- Underwater drown -->
+	<movevent type="StepIn" itemid="5405-5410" event="script" value="drown.lua"/>
+	<movevent type="StepOut" itemid="5405-5410" event="script" value="drown.lua"/>
+
+	<!-- (Depot & Level) tiles -->
+	<movevent type="StepIn" itemid="416" event="script" value="tiles.lua"/>
+	<movevent type="StepOut" itemid="417" event="script" value="tiles.lua"/>
+	<movevent type="StepIn" itemid="426" event="script" value="tiles.lua"/>
+	<movevent type="StepOut" itemid="425" event="script" value="tiles.lua"/>
+	<movevent type="StepIn" itemid="446" event="script" value="tiles.lua"/>
+	<movevent type="StepOut" itemid="447" event="script" value="tiles.lua"/>
+	<movevent type="StepIn" itemid="3216" event="script" value="tiles.lua"/>
+	<movevent type="StepOut" itemid="3217" event="script" value="tiles.lua"/>
+	<movevent type="StepIn" itemid="3202" event="script" value="tiles.lua"/>
+	<movevent type="StepOut" itemid="3215" event="script" value="tiles.lua"/>
+	<movevent type="StepIn" itemid="11062" event="script" value="tiles.lua"/>
+	<movevent type="StepOut" itemid="11063" event="script" value="tiles.lua"/>
+	<!-- <movevent type="StepIn" itemid="8714" event="script" value="tiles.lua"/> -->
+
+	<!-- Traps -->
+	<movevent type="StepIn" itemid="1510" event="script" value="trap.lua"/>
+	<movevent type="StepOut" itemid="1511" event="script" value="trap.lua"/>
+	<movevent type="StepIn" itemid="1512" event="script" value="trap.lua"/>
+	<movevent type="StepOut" itemid="1513" event="script" value="trap.lua"/>
+	<movevent type="StepIn" itemid="2579" event="script" value="trap.lua"/>
+	<movevent type="RemoveItem" itemid="2579" event="script" value="trap.lua"/>
+
+	<!-- Citizen teleport -->
+	<movevent type="StepIn" itemid="1387" event="script" value="citizen.lua"/>
+
+	<!-- Walkback when walking on quest chest -->
+	<movevent type="StepIn" itemid="1738" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1740" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" fromid="1746" toid="1749" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" fromid="12664" toid="12665" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" fromid="12796" toid="12797" event="script" value="walkback.lua"/>
+
+	<!-- (Level & quest) doors -->
+	<movevent type="StepOut" itemid="1224" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1226" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1228" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1230" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1242" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1244" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1246" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1248" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1256" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1258" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1260" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="1262" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="3541" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="3550" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="3543" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="3552" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5104" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5106" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5113" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5115" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5122" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5124" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5131" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5133" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5289" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5291" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5293" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5295" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5746" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="5749" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6203" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6205" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6207" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6209" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6260" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6262" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6264" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6266" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6897" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6899" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6906" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="6908" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="7039" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="7041" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="7048" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="7050" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="8552" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="8554" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="8556" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="8558" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="9176" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="9178" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="9180" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="9182" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="9278" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="9280" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="9282" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="9284" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10279" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10281" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10283" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10285" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10474" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10476" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10483" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10485" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10777" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10781" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10783" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10786" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10790" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="10792" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="12096" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="12098" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="12103" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="12105" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="12194" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="12196" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="12203" event="script" value="closingdoor.lua"/>
+	<movevent type="StepOut" itemid="12205" event="script" value="closingdoor.lua"/>
+	<movevent type="StepIn" itemid="1224" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1226" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1228" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1230" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1242" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1244" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1256" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1258" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1246" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1248" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1260" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="1262" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="3541" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="3543" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="3550" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="3552" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5104" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5106" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5113" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5115" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5122" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5124" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5131" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5133" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5289" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5291" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5293" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5295" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5746" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="5749" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6203" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6205" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6207" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6209" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6260" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6262" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6264" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6266" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6897" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6899" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6906" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="6908" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="7039" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="7041" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="7048" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="7050" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="8552" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="8554" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="8556" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="8558" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="9176" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="9178" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="9180" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="9182" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="9278" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="9280" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="9282" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="9284" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10279" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10281" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10283" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10285" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10474" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10476" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10483" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10485" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10777" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10781" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10783" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10786" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10790" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="10792" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="12096" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="12098" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="12103" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="12105" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="12194" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="12196" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="12203" event="script" value="walkback.lua"/>
+	<movevent type="StepIn" itemid="12205" event="script" value="walkback.lua"/>
+
+	<!-- Snow footprint tiles -->
+	<movevent type="StepIn" itemid="670" event="script" value="snow.lua"/>
+	<movevent type="StepIn" itemid="6580-6594" event="script" value="snow.lua"/>
+
+	<!-- Cooking -->
+	<!-- Create bread movements -->
+	<movevent type="AddItem" tileitem="1" itemid="1786" event="script" value="dough.lua"/>
+	<movevent type="AddItem" tileitem="1" itemid="1788" event="script" value="dough.lua"/>
+	<movevent type="AddItem" tileitem="1" itemid="1790" event="script" value="dough.lua"/>
+	<movevent type="AddItem" tileitem="1" itemid="1792" event="script" value="dough.lua"/>
+
+	<!-- Campfires -->
+	<movevent type="StepIn" itemid="1423-1425" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1423-1425" event="function" value="onAddField"/>
+
+	<!-- Others -->
+	<movevent type="StepIn" itemid="4208" event ="script" value="junglemaw.lua"/>
+	<movevent type="AddItem" tileitem="1" itemid="4208" event="script" value="junglemaw.lua"/>
+	<movevent type="StepIn" itemid="8072" event="script" value="yellowpillow.lua"/>
+
+	<!-- Fields -->
+	<movevent type="StepIn" itemid="1487" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1487" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1488" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1488" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1489" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1489" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1490" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1490" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1491" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1491" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1492" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1492" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1493" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1493" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1494" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1494" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1495" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1495" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1496" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1496" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1497" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1497" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1498" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1498" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1499" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1499" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1500" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1500" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1501" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1501" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1502" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1502" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1503" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1503" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1504" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1504" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1505" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1505" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1506" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1506" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1507" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1507" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="7359" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="7360" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="11098" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="11098" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="11099" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="11099" event="function" value="onAddField"/>
+
+
+	
+
+<!-- Helmets -->
+		<!-- Rich helmet -->
+		<movevent type="Equip" itemid="40808" slot="head" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40808" slot="head" event="function" value="onDeEquipItem"/>
+
+   <!-- ceremonial mask -->
+		<movevent type="Equip" itemid="2501" slot="head" level="120" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2501" slot="head" event="function" value="onDeEquipItem"/>
+
+	<!-- mystic turban -->
+		<movevent type="Equip" itemid="2663" slot="head" level="200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2663" slot="head" event="function" value="onDeEquipItem"/>
+
+	<!-- mage's cap -->
+		<movevent type="Equip" itemid="13756" slot="head" level="320" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="13756" slot="head" event="function" value="onDeEquipItem"/>
+
+    <!-- Yalahari Mask -->
+		<movevent type="Equip" itemid="9778" slot="head" level="420" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="9778" slot="head" event="function" value="onDeEquipItem"/>
+
+	<!-- shroud of despair -->
+		<movevent type="Equip" itemid="25413" slot="head" level="700" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="25413" slot="head" event="function" value="onDeEquipItem"/>
+	
+	<!-- Elite Draken Helmet -->
+		<movevent type="Equip" itemid="12645" slot="head" level="820" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="12645" slot="head" event="function" value="onDeEquipItem"/>
+
+	<!-- ominous helmet -->
+		<movevent type="Equip" itemid="40860" slot="head" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40860" slot="head" event="function" value="onDeEquipItem"/>
+
+	<!-- thorn helmet -->
+		<movevent type="Equip" itemid="41460" slot="head" level="1800" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41460" slot="head" event="function" value="onDeEquipItem"/>
+
+	<!-- soulshade helmet -->
+		<movevent type="Equip" itemid="41389" slot="head" level="2100" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41389" slot="head" event="function" value="onDeEquipItem"/>
+
+	<!-- soulshelmet -->
+		<movevent type="Equip" itemid="38991" slot="head" level="2500" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="38991" slot="head" event="function" value="onDeEquipItem"/>
+
+    <!-- titan wrath helmet -->
+		<movevent type="Equip" itemid="41427" slot="head" level="3500" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41427" slot="head" event="function" value="onDeEquipItem"/>
+
+	<!-- Armors -->
+    <!-- Rich armor -->
+		<movevent type="Equip" itemid="40809" slot="armor" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40809" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- furious frock -->
+		<movevent type="Equip" itemid="21725" slot="armor" level="100" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="21725" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- Witchhunter's Cloak -->
+		<movevent type="Equip" itemid="8821" slot="armor" level="150" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="8821" slot="armor" event="function" value="onDeEquipItem"/>
+		
+	<!-- Dwarven Armor -->
+		<movevent type="Equip" itemid="2503" slot="armor" level="220" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2503" slot="armor" event="function" value="onDeEquipItem"/>
+
+    <!-- Dark Lord's Cape -->
+		<movevent type="Equip" itemid="8865" slot="armor" level="300" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="8865" slot="armor" event="function" value="onDeEquipItem"/>
+
+    <!-- Yalahari Armor -->
+		<movevent type="Equip" itemid="9776" slot="armor" level="420" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="9776" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- ghost chestplate -->
+		<movevent type="Equip" itemid="37463" slot="armor" level="540" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="37463" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- depth lorica -->
+		<movevent type="Equip" itemid="15407" slot="armor" level="650" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="15407" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- Royal Draken Mail -->
+		<movevent type="Equip" itemid="12642" slot="armor" level="820" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="12642" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- firesoul tabard -->
+		<movevent type="Equip" itemid="25186" slot="armor" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="25186" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- earthsoul tabard -->
+		<movevent type="Equip" itemid="25187" slot="armor" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="25187" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- thundersoul tabard -->
+		<movevent type="Equip" itemid="25188" slot="armor" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="25188" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- thorn armor -->
+		<movevent type="Equip" itemid="41461" slot="armor" level="1800" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41461" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- soulshade armor -->
+		<movevent type="Equip" itemid="41390" slot="armor" level="2100" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41390" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- soulshroud -->
+		<movevent type="Equip" itemid="38931" slot="armor" level="2500" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="38931" slot="armor" event="function" value="onDeEquipItem"/>
+
+    <!-- titan wrath armor -->
+	    <movevent type="Equip" itemid="41428" slot="armor" level="3500" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41428" slot="armor" event="function" value="onDeEquipItem"/>
+
+	<!-- Legs -->
+    <!-- Rich legs -->
+		<movevent type="Equip" itemid="40819" slot="legs" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40819" slot="legs" event="function" value="onDeEquipItem"/>
+
+    <!-- Dwarven Legs -->
+		<movevent type="Equip" itemid="2504" slot="legs" level="150" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2504" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- blue legs -->
+		<movevent type="Equip" itemid="7730" slot="legs" level="220" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="7730" slot="legs" event="function" value="onDeEquipItem"/>
+
+    <!-- grasshopper legs -->
+		<movevent type="Equip" itemid="15490" slot="legs" level="320" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="15490" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- Yalahari Leg Piece -->
+		<movevent type="Equip" itemid="9777" slot="legs" level="420" event="function" value="onEquipItem"/>
+	   <movevent type="DeEquip" itemid="9777" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- ancestor legs -->
+		<movevent type="Equip" itemid="40351" slot="legs" level="700" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40351" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- draken legs -->
+		<movevent type="Equip" itemid="12643" slot="legs" level="820" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="12643" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- nubien legs -->
+		<movevent type="Equip" itemid="40852" slot="legs" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40852" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- thorn legs -->
+		<movevent type="Equip" itemid="41462" slot="legs" level="1800" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41462" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- soulshade legs -->
+		<movevent type="Equip" itemid="41391" slot="legs" level="2100" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41391" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- soulslegs -->
+		<movevent type="Equip" itemid="38927" slot="legs" level="2500" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="38927" slot="legs" event="function" value="onDeEquipItem"/>
+
+    <!-- titan wrath legs -->
+		<movevent type="Equip" itemid="41429" slot="legs" level="3500" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41429" slot="legs" event="function" value="onDeEquipItem"/>
+
+	<!-- Boots -->
+	<!-- rich boots -->
+		<movevent type="Equip" itemid="40820" slot="feet" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40820" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!-- Firewalker Boots -->
+		<movevent type="Equip" itemid="9932" slot="feet" level="200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="9932" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!-- golden boots -->
+		<movevent type="Equip" itemid="2646" slot="feet" level="300" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2646" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!--Soft Boots -->
+		<movevent type="Equip" itemid="6132" slot="feet" level="420" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="6132" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!--kraken boots -->
+		<movevent type="Equip" itemid="40949" slot="feet" level="580" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40949" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!--draken boots -->
+		<movevent type="Equip" itemid="12646" slot="feet" level="820" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="12646" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!--austere boots -->
+		<movevent type="Equip" itemid="40951" slot="feet" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40951" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!--thorn boots -->
+		<movevent type="Equip" itemid="41463" slot="feet" level="1800" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41463" slot="feet" event="function" value="onDeEquipItem"/>
+
+    <!--soulshade boots -->
+	    <movevent type="Equip" itemid="41392" slot="feet" level="2100" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41392" slot="feet" event="function" value="onDeEquipItem"/>
+
+    <!--titan wrath boots-->
+		<movevent type="Equip" itemid="41430" slot="feet" level="3500" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="41430" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!--soulstalkers -->
+		<movevent type="Equip" itemid="38933" slot="feet" level="2500" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="38933" slot="feet" event="function" value="onDeEquipItem"/>
+
+	<!-- Shields -->
+    <!-- Rich Shield -->
+		<movevent type="Equip" itemid="40821" slot="shield" event="function" value="onEquipItem">
+		            <vocation id="3"/>  
+		            <vocation id="4"/>
+		            <vocation id="7"/>  
+		            <vocation id="8"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="40821" slot="shield" event="function" value="onDeEquipItem"/>
+
+   <!-- Rich spellbook -->
+		<movevent type="Equip" itemid="16112" slot="shield" event="function" value="onEquipItem">
+		            <vocation id="1"/>  
+		            <vocation id="2"/>
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="16112" slot="shield" event="function" value="onDeEquipItem"/>
+
+    <!-- spellbook of warding -->
+		<movevent type="Equip" itemid="8901" slot="shield" level="100" event="function" value="onEquipItem">
+		            <vocation id="1"/>  
+		            <vocation id="2"/>
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="8901" slot="shield" event="function" value="onDeEquipItem"/>
+
+    <!-- guardian shield -->
+		<movevent type="Equip" itemid="2515" slot="shield" level="100" event="function" value="onEquipItem">
+		            <vocation id="3"/>  
+		            <vocation id="4"/>
+		            <vocation id="7"/>  
+		            <vocation id="8"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="2515" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- blessed shield -->
+		<movevent type="Equip" itemid="2523" slot="shield" level="200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2523" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- nightmare shield -->
+		<movevent type="Equip" itemid="6391" slot="shield" level="300" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="6391" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- shield of honour -->
+		<movevent type="Equip" itemid="2517" slot="shield" level="420" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2517" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- necromancer shield -->
+		<movevent type="Equip" itemid="6433" slot="shield" level="700" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="6433" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- draken Shield -->
+		<movevent type="Equip" itemid="12644" slot="shield" level="820" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="12644" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- titan shield -->
+		<movevent type="Equip" itemid="40851" slot="shield" level="1200" event="function" value="onEquipItem">
+		            <vocation id="7"/>  
+		            <vocation id="8"/>
+		            <vocation id="11"/>  
+		            <vocation id="12"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="40851" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- snake god's wristguard -->
+		<movevent type="Equip" itemid="12647" slot="shield" level="1200" event="function" value="onEquipItem">
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+		            <vocation id="9"/>  
+		            <vocation id="10"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="12647" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- thorn shield -->
+		<movevent type="Equip" itemid="41464" slot="shield" level="1800" event="function" value="onEquipItem">
+		            <vocation id="7"/>  
+		            <vocation id="8"/>
+		            <vocation id="11"/>  
+		            <vocation id="12"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="41464" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- umbral master spellbook -->
+		<movevent type="Equip" itemid="22424" slot="shield" level="1800" event="function" value="onEquipItem">
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+		            <vocation id="9"/>  
+		            <vocation id="10"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="22424" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- soulshade shield -->
+		<movevent type="Equip" itemid="41400" slot="shield" level="2100" event="function" value="onEquipItem">
+		            <vocation id="7"/>  
+		            <vocation id="8"/>
+		            <vocation id="11"/>  
+		            <vocation id="12"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="41400" slot="shield" event="function" value="onDeEquipItem"/>
+
+    <!-- soulshade spellbook -->
+	<movevent type="Equip" itemid="41393" slot="shield" level="2100" event="function" value="onEquipItem">
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+		            <vocation id="9"/>  
+		            <vocation id="10"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="41393" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- soulbastion -->
+		<movevent type="Equip" itemid="38934" slot="shield" level="2500" event="function" value="onEquipItem">
+		            <vocation id="7"/>  
+		            <vocation id="8"/>
+		            <vocation id="11"/>  
+		            <vocation id="12"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="38934" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- soulspellbook -->
+		<movevent type="Equip" itemid="39101" slot="shield" level="2500" event="function" value="onEquipItem">
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+		            <vocation id="9"/>  
+		            <vocation id="10"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="39101" slot="shield" event="function" value="onDeEquipItem"/>
+
+    <!-- titan wrath shield -->
+		<movevent type="Equip" itemid="41431" slot="shield" level="3500" event="function" value="onEquipItem">
+		            <vocation id="7"/>  
+		            <vocation id="8"/>
+		            <vocation id="11"/>  
+		            <vocation id="12"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="41431" slot="shield" event="function" value="onDeEquipItem"/>
+
+	<!-- titan wrath spellbook -->
+		<movevent type="Equip" itemid="41309" slot="shield" level="3500" event="function" value="onEquipItem">
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+		            <vocation id="9"/>  
+		            <vocation id="10"/>
+	            </movevent>
+		<movevent type="DeEquip" itemid="41309" slot="shield" event="function" value="onDeEquipItem"/>
+
+<!-- backpacks -->
+	<!-- demon backpack -->
+		<movevent type="Equip" itemid="10518" level="8" slot="backpack" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="10518" slot="backpack" event="function" value="onDeEquipItem"/>
+
+	<!-- expedition backpack -->
+		<movevent type="Equip" itemid="11241" level="8" slot="backpack" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="11241" slot="backpack" event="function" value="onDeEquipItem"/>
+
+	<!-- winged backpack -->
+		<movevent type="Equip" itemid="40939" level="1200" slot="backpack" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40939" slot="backpack" event="function" value="onDeEquipItem"/>
+
+	<!-- ghost backpack -->
+		<movevent type="Equip" itemid="40937" level="1200" slot="backpack" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40937" slot="backpack" event="function" value="onDeEquipItem"/>
+
+	<!-- festive backpack -->
+		<movevent type="Equip" itemid="40938" level="1200" slot="backpack" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40938" slot="backpack" event="function" value="onDeEquipItem"/>
+
+
+	<!-- Rings -->
+	<!-- might ring -->
+		<movevent type="Equip" itemid="2164" slot="ring" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2164" slot="ring" event="function" value="onDeEquipItem"/>
+
+    <!-- time ring -->
+	   <movevent type="Equip" itemid="2169" slot="ring" event="function" value="onEquipItem"/>
+	   <movevent type="Equip" itemid="2206" slot="ring" event="function" value="onEquipItem"/>
+	   <movevent type="DeEquip" itemid="2206" slot="ring" event="function" value="onDeEquipItem"/>
+	   
+    <!-- Rich Ring -->
+		<movevent type="Equip" itemid="37456" slot="ring" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="37456" slot="ring" event="function" value="onDeEquipItem"/>
+
+	<!-- royal ring -->
+	    <movevent type="Equip" itemid="7967" slot="ring" level="350" event="function" value="onEquipItem"/>
+	    <movevent type="DeEquip" itemid="7967" slot="ring" event="function" value="onDeEquipItem"/>
+
+    <!-- ring of the sky -->
+	    <movevent type="Equip" itemid="2123" slot="ring" level="500" event="function" value="onEquipItem"/>
+	    <movevent type="DeEquip" itemid="2123" slot="ring" event="function" value="onDeEquipItem"/>
+
+	<!-- mystic ember ring -->
+	    <movevent type="Equip" itemid="7697" slot="ring" level="820" event="function" value="onEquipItem"/>
+	    <movevent type="DeEquip" itemid="7697" slot="ring" event="function" value="onDeEquipItem"/>
+
+	<!-- vampire's signet ring -->
+	    <movevent type="Equip" itemid="40932" slot="ring" level="1200" event="function" value="onEquipItem"/>
+	    <movevent type="DeEquip" itemid="40932" slot="ring" event="function" value="onDeEquipItem"/>
+
+	<!-- sweetheart ring -->
+	    <movevent type="Equip" itemid="40933" slot="ring" level="1200" event="function" value="onEquipItem"/>
+	    <movevent type="DeEquip" itemid="40933" slot="ring" event="function" value="onDeEquipItem"/>
+
+	<!-- star ring -->
+	    <movevent type="Equip" itemid="13826" slot="ring" level="1200" event="function" value="onEquipItem"/>
+	    <movevent type="DeEquip" itemid="13826" slot="ring" event="function" value="onDeEquipItem"/>
+
+	<!-- soulring -->
+	    <movevent type="Equip" itemid="36451" slot="ring" level="3000" event="function" value="onEquipItem"/>
+	    <movevent type="DeEquip" itemid="36451" slot="ring" event="function" value="onDeEquipItem"/>
+
+	<!-- Amulets -->
+	<!-- stone skin amulet -->
+		<movevent type="Equip" itemid="2197" slot="necklace" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2197" slot="necklace" event="function" value="onDeEquipItem"/>
+
+    <!-- Rich amulet -->
+		<movevent type="Equip" itemid="40857" slot="necklace" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="40857" slot="necklace" event="function" value="onDeEquipItem"/>
+
+    <!-- yalahari amulet -->
+		<movevent type="Equip" itemid="2131" slot="necklace" level="450" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2131" slot="necklace" event="function" value="onDeEquipItem"/>
+		
+	<!-- mystic ember amulet -->
+		<movevent type="Equip" itemid="2218" slot="necklace" level="820" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2218" slot="necklace" event="function" value="onDeEquipItem"/>
+
+	<!-- glacier amulet -->
+		<movevent type="Equip" itemid="7888" slot="necklace" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="7888" slot="necklace" event="function" value="onDeEquipItem"/>
+
+	<!-- gearwheel chain -->
+		<movevent type="Equip" itemid="23541" slot="necklace" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="23541" slot="necklace" event="function" value="onDeEquipItem"/>
+
+	<!-- sapphire amulet -->
+		<movevent type="Equip" itemid="2138" slot="necklace" level="1200" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2138" slot="necklace" event="function" value="onDeEquipItem"/>
+
+	<!-- soulamulet -->
+		<movevent type="Equip" itemid="2196" slot="necklace" level="2000" event="function" value="onEquipItem"/>
+		<movevent type="DeEquip" itemid="2196" slot="necklace" event="function" value="onDeEquipItem"/>
+
+
+<!-- charm -->
+    <!-- start charm (first items) -->
+    <movevent type="Equip" itemid="40965" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="40965" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- noble sword (donation) -->
+	<movevent type="Equip" itemid="24684" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="24684" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- nightmare doll (charm) -->
+	<movevent type="Equip" itemid="11144" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="11144" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- dread doll (charm) -->
+	<movevent type="Equip" itemid="13559" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="13559" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!--powerful doll (charm) -->
+	<movevent type="Equip" itemid="41276" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="41276" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- bone fiddle (charm) -->
+	<movevent type="Equip" itemid="33276" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="33276" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- burnt out devourer core (charm) -->
+	<movevent type="Equip" itemid="26343" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="26343" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- rich doll (charm) -->
+	<movevent type="Equip" itemid="41305" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="41305" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- pinata dragon -->
+	<movevent type="Equip" itemid="27730" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="27730" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- lion doll (charm)-->
+	<movevent type="Equip" itemid="41022" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="41022" slot="charm" event="function" value="onDeEquipItem"/>
+
+	<!-- devourer core (charm)-->
+	<movevent type="Equip" itemid="26342" slot="charm" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="26342" slot="charm" event="function" value="onDeEquipItem"/>
+
+
+	<!-- ammo -->
+	<!-- rich bag (ammo slot) -->
+	<movevent type="Equip" itemid="38944" slot="ammo" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="38944" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- Universal tool (ammo slot) -->
+	<movevent type="Equip" itemid="10944" slot="ammo" level="8" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="10944" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- tuning fork (ammo slot) -->
+	<movevent type="Equip" itemid="40964" slot="ammo" level="200" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="40964" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- reduction doll (ammo slot) -->
+	<movevent type="Equip" itemid="41063" slot="ammo" level="800" event="function" value="onEquipItem">
+		            <vocation id="8"/>  
+		            <vocation id="12"/>
+	            </movevent>
+	<movevent type="DeEquip" itemid="41063" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- death gaze (ammo slot) -->
+	<movevent type="Equip" itemid="40924" slot="ammo" level="1000" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="40924" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- lit moon mirror (ammo slot) -->
+	<movevent type="Equip" itemid="40963" slot="ammo" level="800" event="function" value="onEquipItem">
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+		            <vocation id="7"/>  
+		            <vocation id="9" showInDescription="0"/>
+		            <vocation id="10" showInDescription="0"/> 
+		            <vocation id="11" showInDescription="0"/>
+	            </movevent>
+	<movevent type="DeEquip" itemid="40963" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- claw of 'The Noxious Spawn (ammo slot) -->
+	<movevent type="Equip" itemid="10309" slot="ammo" level="350" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="10309" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- ornamented brooch (ammo slot) -->
+	<movevent type="Equip" itemid="12424" slot="ammo" level="450" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="12424" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- phoenix statue (ammo slot) -->
+	<movevent type="Equip" itemid="12667" slot="ammo" level="600" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="12667" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- vampiric crest (ammo slot) -->
+	<movevent type="Equip" itemid="9955" slot="ammo" level="800" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="9955" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- rift lamp (ammo slot) -->
+	<movevent type="Equip" itemid="25391" slot="ammo" level="1200" event="function" value="onEquipItem">
+		            <vocation id="8"/>  
+		            <vocation id="12"/>
+	            </movevent>
+	<movevent type="DeEquip" itemid="25391" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- ivory lyre (ammo slot) -->
+	<movevent type="Equip" itemid="36282" slot="ammo" level="1200" event="function" value="onEquipItem">
+		            <vocation id="5"/>  
+		            <vocation id="6"/>
+		            <vocation id="9"/>  
+		            <vocation id="10"/>
+	            </movevent>
+	<movevent type="DeEquip" itemid="36282" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- frozen starlight (ammo slot) -->
+	<movevent type="Equip" itemid="2361" slot="ammo" level="1200" event="function" value="onEquipItem">
+		            <vocation id="7"/>  
+		            <vocation id="11"/>
+	            </movevent>
+	<movevent type="DeEquip" itemid="2361" slot="ammo" event="function" value="onDeEquipItem"/>
+
+<!-- note souls (ammo slot) -->
+	<movevent type="Equip" itemid="36511" slot="ammo" level="2000" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="36511" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- compass life (ammo slot) -->
+	<movevent type="Equip" itemid="41280" slot="ammo" level="3000" event="function" value="onEquipItem"/>
+	<movevent type="DeEquip" itemid="41280" slot="ammo" event="function" value="onDeEquipItem"/>
+
+	<!-- knight weapons -->
+	<!-- sword for donator -->
+	            <movevent type="Equip" itemid="2390" slot="hand" level="8" event="function" value="onEquipItem">
+		            <vocation id="4"/>  
+		            <vocation id="8"/>
+	            </movevent>
+	            <movevent type="DeEquip" itemid="2390" slot="hand" event="function" value="onDeEquipItem"/>
+	        <!-- Rich Sword -->
+	            <movevent type="Equip" itemid="40822" slot="hand" level="8" event="function" value="onEquipItem">
+		            <vocation id="4"/>  
+		            <vocation id="8"/>
+	            </movevent>
+	            <movevent type="DeEquip" itemid="40822" slot="hand" event="function" value="onDeEquipItem"/>
+            <!-- Rich Axe -->
+	            <movevent type="Equip" itemid="40824" slot="hand" level="8" event="function" value="onEquipItem">
+		            <vocation id="4"/>  
+		            <vocation id="8"/>
+	            </movevent>
+	            <movevent type="DeEquip" itemid="40824" slot="hand" event="function" value="onDeEquipItem"/>
+            <!-- Rich Club -->
+	            <movevent type="Equip" itemid="40823" slot="hand" level="8" event="function" value="onEquipItem">
+		            <vocation id="4"/>  
+		            <vocation id="8"/>
+	            </movevent>
+	            <movevent type="DeEquip" itemid="40823" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- fire sword -->
+				<movevent type="Equip" itemid="2392" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2392" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- fire axe -->
+				<movevent type="Equip" itemid="2432" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2432" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- skull staff -->
+				<movevent type="Equip" itemid="2436" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2436" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- blacksteel sword -->
+				<movevent type="Equip" itemid="7406" level="80" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="7406" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- relic sword -->
+				<movevent type="Equip" itemid="7383" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="7383" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- sapphire hammer -->
+				<movevent type="Equip" itemid="7437" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="7437" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- noble axe -->
+				<movevent type="Equip" itemid="7456" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="7456" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- magic sword -->
+				<movevent type="Equip" itemid="2400" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2400"  slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- stonecutter axe -->
+				<movevent type="Equip" itemid="2431" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="2431" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- thunder hammer -->
+				<movevent type="Equip" itemid="2421" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2421" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- avenger -->
+				<movevent type="Equip" itemid="6528" level="300" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="6528" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- impaler -->
+				<movevent type="Equip" itemid="7435" level="300" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="7435" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- chaos mace -->
+				<movevent type="Equip" itemid="7427" level="300" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="7427" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- the justice seeker -->
+				<movevent type="Equip" itemid="7390" level="320" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="7390" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- cranial basher -->
+				<movevent type="Equip" itemid="7415" level="320" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="7415" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- royal axe -->
+				<movevent type="Equip" itemid="7434" level="320" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="7434" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- the epiphany -->
+				<movevent type="Equip" itemid="8931" level="420" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8931" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- dark trinity mace -->
+				<movevent type="Equip" itemid="8927" level="400" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8927" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- solar axe -->
+				<movevent type="Equip" itemid="8925" level="400" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8925" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- shiny blade -->
+				<movevent type="Equip" itemid="18465" level="600" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="18465" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- hellforged axe -->
+				<movevent type="Equip" itemid="8924" level="600" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8924" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- abyss hammer -->
+				<movevent type="Equip" itemid="7414" level="600" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="7414" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- heavy mace -->
+				<movevent type="Equip" itemid="2452" level="700" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="2452" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- demonwing axe -->
+				<movevent type="Equip" itemid="8926" level="700" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8926" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- emerald sword -->
+				<movevent type="Equip" itemid="8930" level="700" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8930" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- the calamity -->
+				<movevent type="Equip" itemid="8932" level="800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8932" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- deepling axe -->
+				<movevent type="Equip" itemid="15404" level="800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="15404" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- the stomper -->
+				<movevent type="Equip" itemid="8929" level="800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8929" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- violet sword -->
+				<movevent type="Equip" itemid="40907" level="1000" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="40907" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- violet axe -->
+				<movevent type="Equip" itemid="40908" level="1000" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="40908" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- violet hammer -->
+				<movevent type="Equip" itemid="40909" level="1000" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="40909" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- umbral master slayer -->
+				<movevent type="Equip" itemid="22403" level="1250" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="22403" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- umbral master chopper -->
+				<movevent type="Equip" itemid="22409" level="1250" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="22409" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- umbral master mace -->
+				<movevent type="Equip" itemid="22412" level="1250" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="22412" slot="hand" event="function" value="onDeEquipItem"/>			
+			<!-- red mithril sword -->
+				<movevent type="Equip" itemid="25926" level="1500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="25926" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- red mithril axe -->
+				<movevent type="Equip" itemid="25934" level="1500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="25934" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- red mithril hammer -->
+				<movevent type="Equip" itemid="25942" level="1500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="25942" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- falcon battleaxe -->
+				<movevent type="Equip" itemid="41466" level="1800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41466" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- falcon longsword -->
+				<movevent type="Equip" itemid="41465" level="1800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41465" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- falcon mace -->
+				<movevent type="Equip" itemid="41467" level="1800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41467" slot="hand" event="function" value="onDeEquipItem"/>
+            <!-- Soulshade axe -->
+				<movevent type="Equip" itemid="41397" level="2100" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41397" slot="hand" event="function" value="onDeEquipItem"/>
+            <!-- Soulshade sword -->
+				<movevent type="Equip" itemid="41398" level="2100" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41398" slot="hand" event="function" value="onDeEquipItem"/>
+            <!-- Soulshade mace -->
+				<movevent type="Equip" itemid="41396" level="2100" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41396" slot="hand" event="function" value="onDeEquipItem"/>
+
+				<!-- soulcutter -->
+				<movevent type="Equip" itemid="38917" level="2500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="38917" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- soulbiter -->
+				<movevent type="Equip" itemid="38919" level="2500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="38919" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- Soulmaimer -->
+				<movevent type="Equip" itemid="38922" level="2500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="38922" slot="hand" event="function" value="onDeEquipItem"/>
+             <!-- titan wrath club -->
+				<movevent type="Equip" itemid="41437" level="3500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41437" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- titan wrath sword -->
+				<movevent type="Equip" itemid="41426" level="3500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41426" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- titan wrath axe -->
+				<movevent type="Equip" itemid="41436" level="3500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Knight"/>
+					<vocation id="4;8;12" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41436" slot="hand" event="function" value="onDeEquipItem"/>
+	<!-- paladin weapons -->
+	<!-- bow for donator -->
+	            <movevent type="Equip" itemid="8858" slot="hand" level="8" event="function" value="onEquipItem">
+		            <vocation id="3"/>  
+		            <vocation id="7"/>
+	                </movevent>
+	                <movevent type="DeEquip" itemid="8858" slot="hand" event="function" value="onDeEquipItem"/>	
+	        <!-- rich crossbow -->
+	            <movevent type="Equip" itemid="40848" slot="hand" level="8" event="function" value="onEquipItem">
+		            <vocation id="3"/>  
+		            <vocation id="7"/>
+	                </movevent>
+	                <movevent type="DeEquip" itemid="40848" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- crossbow -->
+				<movevent type="Equip" itemid="2455" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2455" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- the devileye -->
+				<movevent type="Equip" itemid="8852" level="80" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="8852" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- modified crossbow -->
+				<movevent type="Equip" itemid="8849" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8849" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- arbalest -->
+				<movevent type="Equip" itemid="5803" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="5803" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- composite hornbow -->
+				<movevent type="Equip" itemid="8855" level="300" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8855" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- the ironworker -->
+				<movevent type="Equip" itemid="8853" level="420" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8853" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- crystal crossbow -->
+				<movevent type="Equip" itemid="18453" level="600" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="18453" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- rift crossbow -->
+				<movevent type="Equip" itemid="25523" level="700" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="25523" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- cobra crossbow -->
+				<movevent type="Equip" itemid="35228" level="800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="35228" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- chain bolter -->
+				<movevent type="Equip" itemid="8850" level="1000" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="8850" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- ornate crossbow -->
+				<movevent type="Equip" itemid="15644" level="1250" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="15644" slot="hand" event="function" value="onDeEquipItem"/>	
+			<!-- crossbow of destruction -->
+				<movevent type="Equip" itemid="30691" level="1500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="30691" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- thorn spitter -->
+				<movevent type="Equip" itemid="41469" level="1800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41469" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- soulshade spitter -->
+				<movevent type="Equip" itemid="41394" level="2100" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41394" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- soulpiercer -->
+				<movevent type="Equip" itemid="38924" level="2500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="38924" slot="hand" event="function" value="onDeEquipItem"/>
+            <!-- titan wrath bow -->
+				<movevent type="Equip" itemid="41435" level="3500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Paladin"/>
+					<vocation id="3;7;11" showInDescription="0"/>
+				</movevent>
+				<movevent type="DeEquip" itemid="41435" slot="hand" event="function" value="onDeEquipItem"/>
+	<!-- mage weapons -->	
+	        <!-- Rich wand -->
+	            <movevent type="Equip" itemid="40825" slot="hand" level="8" event="function" value="onEquipItem">
+	              	<vocation id="1"/>  
+		            <vocation id="2;5;6;9;10"/>
+	                </movevent>
+	                <movevent type="DeEquip" itemid="40825" slot="hand" event="function" value="onDeEquipItem"/>	
+			<!-- wand of vortex -->
+				<movevent type="Equip" itemid="2190" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2190" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- Wand of Cosmic Energy -->
+				<movevent type="Equip" itemid="2189" level="80" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2189" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- shimmer wand -->
+				<movevent type="Equip" itemid="13880" level="120" slot="hand" eevent="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="13880" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- crystal wand -->
+				<movevent type="Equip" itemid="2184" level="120" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="2184" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- wand of defiance -->
+				<movevent type="Equip" itemid="18390" level="320" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="18390" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- jester wand -->
+				<movevent type="Equip" itemid="7958" level="300" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="7958" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- Ferumbras' staff -->
+				<movevent type="Equip" itemid="25420" level="420" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="25420" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- blessed staff -->
+				<movevent type="Equip" itemid="7429" level="600" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="7429" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- attunement staff -->
+				<movevent type="Equip" itemid="7410" level="700" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="7410" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- novice's arcane staff -->
+				<movevent type="Equip" itemid="12327" level="820" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="12327" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- lion wand -->
+				<movevent type="Equip" itemid="38987" level="1000" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="38987" slot="hand" event="function" value="onDeEquipItem"/>
+			<!-- wand of destruction -->
+				<movevent type="Equip" itemid="30692" level="1500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="30692" slot="hand" event="function" value="onDeEquipItem"/>	
+							<!-- falcon wand -->
+				<movevent type="Equip" itemid="41470" level="1800" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="41470" slot="hand" event="function" value="onDeEquipItem"/>
+            <!-- Soulshade wand -->
+				<movevent type="Equip" itemid="41399" level="2100" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="41399" slot="hand" event="function" value="onDeEquipItem"/>
+				<!-- soultainter -->
+				<movevent type="Equip" itemid="38925" level="2500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="38925" slot="hand" event="function" value="onDeEquipItem"/>
+            <!-- titan wrath wand -->
+				<movevent type="Equip" itemid="41434" level="3500" slot="hand" event="function" value="onEquipItem">
+					<vocation name="Sorcerer"/>
+					<vocation name="Druid"/>
+					<vocation id="1;2;5;6;9;10" showInDescription="0"/>
+				</movevent>	
+				<movevent type="DeEquip" itemid="41434" slot="hand" event="function" value="onDeEquipItem"/>
+</movements>

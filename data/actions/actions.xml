@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>  
+	<action itemid="43549" event="script" value="custom/outfits/dwarf_geomancer_outfit.lua"/>
+	<action uniqueid="23550-23560" event="script" value="custom/boss_system/boss_spawn_lever/unique_artifact.lua"/>
+	<action uniqueid="23548" event="script" value="custom/quests/warlock/Nightdweller_reward.lua"/>
+	<action uniqueid="23544-23547" event="script" value="custom/quests/warlock/Nightdweller.lua"/>
+	<action uniqueid="23543" event="script" value="custom/tin_lizzard.lua"/>
+	<action uniqueid="23542" event="script" value="custom/daily_reward/daily_reward_module.lua"/>
+	<action uniqueid="23541" event="script" value="custom/quests/steelbeak_mount/steelbeak_mount_quest.lua"/>
+	<action uniqueid="23540" event="script" value="custom/quests/steelbeak_mount/anhi_steelbeak.lua"/>
+	<action uniqueid="23530" event="script" value="custom/quests/zaoan_badger_mount/lever_to_enter.lua"/>
+	<action itemid="45916" event="script" value="custom/boosts/roulette_exp_potion.lua"/>
+	<action itemid="24301" event="script" value="custom/outfits/recruiter_outfit.lua"/>
+	<action actionid="31101" event="script" value="custom/roulette_system/Roulette.lua"/>
+	<action itemid="45838" event="script" value="custom/outfits/Gorvash_outfit.lua"/>
+	<action itemid="43148" event="script" value="custom/task_boss_doll.lua"/>
+	<action actionid="25188" event="script" value="custom/quests/kollos_quest/kollos_arena.lua"/>
+	<action itemid="36905" event="script" value="custom/magicshield.lua"/>
+	<action itemid="42394" event="script" value="custom/exaltation chest.lua"/>
+	<action actionid="25187" event="script" value="custom/elite_seacrest_serpent.lua"/>
+	<action actionid="25185" event="script" value="custom/anvil.lua"/>
+	<action itemid="40398" event="script" value="custom/boosts/event_exp_potion.lua"/>
+	<action actionid="1546100-1546100" event="script" value="custom/tasks/talent200+/tree_rorc_talent_2000.lua"/>
+	<action itemid="25172" event="script" value="custom/dungeon_reset.lua"/>
+	<action uniqueid="63566" event="script" value="custom/tasks/talent200+/jungle_warrior_tree.lua"/>
+	<action uniqueid="63560" event="script" value="custom/quests/lost_temple/first_gem.lua"/>
+	<action uniqueid="63561" event="script" value="custom/quests/lost_temple/second_gem.lua"/>
+	<action uniqueid="63562" event="script" value="custom/quests/lost_temple/the_doll.lua"/>
+	<action itemid="40975" event="script" value="custom/damage_increase_stone.lua"/>
+	<action itemid="40829" event="script" value="custom/damage_reduction_stone.lua"/>
+	<action actionid="15454" event="script" value="custom/quests/sot/sand_terra.lua"/>
+	<action uniqueid="10085;10086" event="script" value="custom/quests/sot/sand_terra_first_chest.lua"/>
+	<action actionid="15453" event="script" value="custom/quests/end_game_weapon/castle_sundial.lua"/>
+	<action itemid="41270;10503;41273" event="script" value="custom/shader/extra_shaders_items.lua"/>
+	<action itemid="29033;45754;10133;11401;41228;42180" event="script" value="custom/aura/aura_items.lua"/>
+	<action itemid="45933;40866;11115;45688;36407;42181" event="script" value="custom/wings/wings-items.lua"/>
+	<action actionid="40195" event="script" value="custom/quests/anhi_end_game/anhi.lua"/>
+	<action actionid="40194" event="script" value="custom/quests/end_game_backpack/chest_reward.lua"/>
+	<action uniqueid="63550-63554" event="script" value="custom/quests/end_game_backpack/anvils.lua"/>
+	<action itemid="2390;7958;8858" event="script" value="custom/melee.lua"/>
+	<action itemid="42422" event="script" value="custom/boosts/duneg_exp_potion.lua"/>
+	<action actionid="40193" event="script" value="custom/quests/dwarf_outfit/outfit_chest.lua"/>
+	<action actionid="15471-15473" event="script" value="custom/quests/dwarf_outfit/status.lua"/>
+	<action actionid="40192" event="script" value="custom/quests/elf_outfit/outfit_chest.lua"/>
+	<action actionid="15466-15470" event="script" value="custom/quests/dark_light_outfit_quest/first_mission.lua"/>
+	<action actionid="15465" event="script" value="custom/quests/bog raider/bog_raider_arena.lua"/>
+	<action itemid="5468" event="script" value="custom/quests/endgame_amulet/fire_flask.lua"/>
+	<action itemid="45694" event="script" value="custom/time_quest.lua"/>
+	<action actionid="15460-15464" event="script" value="custom/quests/end_game_ammo/click_stone.lua"/>
+	<action uniqueid="30023" event="script" value="custom/quests/amulet_1k+/access_ball.lua"/>
+	<action uniqueid="30022" event="script" value="custom/quests/amulet_1k+/summone_boss.lua"/>
+	<action actionid="15428-15432" event="script" value="custom/quests/stats_rosh_boss.lua"/>
+	<action itemid="40841" event="script" value="custom/gemes/Donataion/reflect_orb.lua"/>
+	<action itemid="45834" event="script" value="custom/global_exp_boost.lua"/>
+	<action itemid="28308" event="script" value="custom/outfits/retro_outfit.lua"/>
+	<action uniqueid="63512-63520" event="script" value="custom/boss_system/boss_system_levers/boss_system_levers.lua"/>
+	<action itemid="36424" event="script" value="custom/rotten_heart.lua"/>
+	<action actionid="15427" event="script" value="custom/quests/immue_items/second_npc_mission_out.lua"/>
+	<action itemid="10138" event="script" value="custom/add_2_golden_account.lua"/>
+	<action itemid="37458;25379;44476" event="script" value="custom/attribute_points/attribute_point_use_item.lua"/>
+	<action itemid="28663" event="script" value="custom/random_reward_box.lua"/>
+	<action itemid="41052" event="script" value="custom/manarunes/evolisca_mana.lua"/>
+	<action itemid="41049" event="script" value="custom/manarunes/evolisca_healing.lua"/>
+	<action itemid="41050" event="script" value="custom/manarunes/evolisca_spirit.lua"/>
+	<action actionid="15426" event="script" value="custom/quests/ring_of_sky/ring_chest.lua"/>
+	<action actionid="15425" event="script" value="custom/magical_music_notes.lua"/>
+	<action actionid="15424" event="script" value="custom/wand_goblin_raid.lua"/>
+	<action itemid="6497" event="script" value="custom/surprisebag.lua"/>
+	<action actionid="15423" event="script" value="custom/quests/draken legs/chest_reward_quest.lua"/>
+	<action actionid="15422" event="script" value="custom/quests/warlock/chest_reward.lua"/>
+	<action actionid="15421" event="script" value="custom/quests/captain_jeck/citizen_dol_chestl.lua"/>
+	<action actionid="15420" event="script" value="custom/quests/captain_jeck/heavy_medal.lua"/>
+	<action itemid="37419" event="script" value="custom/red_skull_remover.lua"/>
+	<action itemid="33265" event="script" value="custom/orange_key.lua"/>
+	<action actionid="15419" event="script" value="custom/quests/captain_jeck/hero_statue.lua"/>
+	<action actionid="15418" event="script" value="custom/quests/captain_jeck/citizen_doll.lua"/>
+	<action actionid="15415" event="script" value="custom/events/bomber/bomberman_event.lua"/>
+	<action uniqueid="40191" event="script" value="custom/quests/dwarven_legs/dwarven_legs_chest.lua"/>
+	<action itemid="45914" event="script" value="custom/magic_wall_customization.lua"/>
+	<action uniqueid="40190" event="script" value="custom/quests/upgraded_spell/reward_book.lua"/>
+	<action itemid="10223" event="script" value="custom/fishing_system/normal.lua" allowfaruse="1"/>
+	<action itemid="41523" event="script" value="custom/fishing_system/custom.lua" allowfaruse="1"/>
+	<action itemid="41522" event="script" value="custom/fishing_system/last.lua" allowfaruse="1"/>
+	<action actionid="40189" event="script" value="custom/quests/saga_outfit/reward_chest.lua"/>
+	<action actionid="40184-40187" event="script" value="custom/quests/saga_outfit/rooms_acce.lua"/>
+	<action itemid="2667" event="script" value="custom/fish/normal.lua"/>
+	<action itemid="7159" event="script" value="custom/fish/green.lua"/>
+	<action itemid="2669" event="script" value="custom/fish/north.lua"/>
+	<action itemid="7158" event="script" value="custom/fish/rainbow_trouts.lua"/>
+	<action itemid="41352" event="script" value="custom/fish/wanda_fish.lua"/>
+	<action itemid="43467" event="script" value="custom/auto_loot_extra.lua"/>
+	<action actionid="40188" event="script" value="custom/quests/menna_jack/sumone_skeleton.lua"/>
+	<action itemid="14337" event="script" value="custom/quests/treasure_map.lua"/>
+	<action itemid="41381" event="script" value="custom/remove_immune.lua"/>
+	<action actionid="40179-40183" event="script" value="custom/quests/armor_1k+/summone_mobs.lua"/>
+
+	<action uniqueid="30021" event="script" value="custom/quests/weapons_1k+/remove_stone.lua"/><!--1k weapons quest--> 
+	<action uniqueid="30020" event="script" value="custom/quests/weapons_1k+/items_promis.lua"/><!--1k weapons quest--> 
+	<action uniqueid="30019" event="script" value="custom/quests/1k+_rings/energyfence3.lua"/><!--1k ring quest--> 
+     <action itemid="33546" event="script" value="custom/add_golden_account.lua"/>
+     <action uniqueid="30018" event="script" value="custom/quests/immue_items/third_npc_mission.lua"/><!--in Little Devil monster hunt--> 
+     <action actionid="30017" event="script" value="custom/quests/immue_items/second_npc_mission.lua"/><!--in elite spider boss room-->
+     <action uniqueid="30016" event="script" value="custom/quests/immue_items/immue_anhi.lua"/>
+     <action actionid="40178" event="script" value="custom/quests/Invis_items/thechest.lua"/>
+	<action uniqueid="51180" event="script" value="custom/quests/Invis_items/door_permission.lua"/>
+	<action itemid="41284" event="script" value="custom/outfits/dungeon_token.lua"/> <!-- from dungeon npc-->
+	<action itemid="41283" event="script" value="custom/outfits/litle_devil.lua"/> <!-- litle devil monster loot-->
+	<action actionid="40177" event="script" value="custom/quests/litle_angle_wand/litle_angle_wand.lua"/>
+	<action actionid="34801" event="script" value="custom/daily_reward/reward_chests.lua"/>
+	<action itemid="25337" event="script" value="custom/daily_reward/stone_hammer.lua"/>
+	<action itemid="13294;13307;13293;15546;34809;13291;13535;13298;15545" event="script" value="custom/mounts/taming_mount.lua"/>	
+	<!--<action itemid="41060" event="script" value="custom/outfits/adddoll.lua"/>
+	<action itemid="36510" event="script" value="custom/birds/birds_doll.lua"/>
+	<action itemid="41298" event="script" value="custom/wings/extra_wings.lua"/>
+	<action itemid="41294" event="script" value="custom/aura/extra_aura.lua"/>
+	<action itemid="42139" event="script" value="custom/mounts/mountdoll.lua"/>-->
+	<action itemid="13508;18447;18448;21452;22726;41310;41286;27605;43468;13247;43466;43691;45521;45522;45523;45524;45706;45757;10136;32014;42174;41100;46201;46225" event="script" value="custom/dung_mounts/mounts.lua"/>
+	<action actionid="40121-40127" event="script" value="custom/not_used/test_chest.lua"/>
+	<action itemid="2553;36448;2324" event="script" value="custom/Mining/Minerar.lua"/>
+	<action itemid="15434" event="script" value="custom/soul_Pearls.lua"/>
+	<action itemid="41197" event="script" value="custom/exp_potion2.lua"/>
+	<action itemid="12648" event="script" value="custom/ray_prism.lua" allowfaruse="1"/>
+	<action itemid="9737" event="script" value="custom/craft/Craft_stones_remover.lua"/>
+	<action itemid="41373;41374;41375;41379;41380" event="script" value="custom/craft/Craft_stones.lua"/>
+	<action itemid="27851" event="script" value="custom/craft/Craft_machin.lua"/>
+	<action itemid="41282" event="script" value="custom/warp_tp.lua"/>
+	<action itemid="13529" event="script" value="custom/Spawn_Parchment.lua"/>
+	<action itemid="2392;2432;2436" event="script" value="custom/melee.lua"/>
+	<action itemid="29216;25427" event="script" value="custom/promotion_items/promotion_items.lua" />
+    <!--<action uniqueid="51001-51030" event="script" value="custom/attribute_points/attribute_point_use_thing.lua"/>-->
+	<action itemid="41241" event="script" value="custom/boss_raid.lua"/>
+	<action itemid="10455" event="buffer"><![CDATA[
+			unregisterCreatureEvent(cid, "NameScroll")
+			registerCreatureEvent(cid, "NameScroll")
+			_result = false
+		]]></action>
+		<action itemid="41306" event="script" value="custom/task_modules.lua"/>
+	<!-- upgrade system -->
+	<action itemid="41048;41051" event="script" value="custom/upgrade_system/upgrade_system.lua"/>
+	<action itemid="41046" event="script" value="custom/upgrade_system/remove_upgrade.lua"/>
+		<!-- manarunes -->
+	<!-- normal mana rune -->
+	<action itemid="8472;26030;2281;2283;2280;2282;2284;7588;7591;8473;26031;2272;2275;2276;7620;7589;7590;26029;2297;2296;2299" event="script" value="custom/manarunes/custom_potions.lua"/>
+	<action itemid="2265" event="script" value="custom/manarunes/ek_mana_rune.lua"/>
+	<action itemid="46072" event="script" value="custom/outfits/tormenter.lua"/> <!-- roulette_system -->
+	<action itemid="27634" event="script" value="custom/outfits/grove_keeper.lua"/> <!-- craft -->
+	<action itemid="45749" event="script" value="custom/outfits/the_killer_outfit.lua"/> <!-- craft -->
+	<action itemid="45748" event="script" value="custom/outfits/power _rangers_outfit.lua"/> <!-- craft -->
+	<action itemid="45750" event="script" value="custom/outfits/super_Knight_outfit.lua"/> <!-- craft -->
+	<action itemid="33278" event="script" value="custom/outfits/hand_inquisition_outfit.lua"/> <!-- daily chest -->
+	<action itemid="27598" event="script" value="custom/outfits/cave_explorer_outfit.lua"/>  <!-- crusd chest -->
+	<action itemid="40427" event="script" value="custom/outfits/revenant_outfit.lua"/>  <!-- frozen dung-->
+	<action itemid="37465" event="script" value="custom/outfits/poltergeist_outfit.lua"/>  <!-- random reward box-->
+	<action itemid="42184" event="script" value="custom/outfits/pharaoh_outfit.lua"/>  <!-- event master npc-->
+	<action itemid="10124" event="script" value="custom/outfits/battle_mage.lua"/>  <!-- 3k dungeon-->
+	<action itemid="9970" event="script" value="custom/small_recharger.lua"/>
+	<action actionid="15194" event="script"  value="custom/anvil.lua"/>
+	<action itemid="24776" event="script" value="custom/stamina_doll.lua" />
+	<action itemid="5785;40906" event="script" value="custom/premium_items.lua" />
+	<action itemid="41044" event="script" value="custom/boosts/exp_potion.lua"/>
+	<action itemid="41045" event="script" value="custom/boosts/loot_potion.lua"/>
+	<action itemid="41057" event="script" value="custom/sellerwand.lua"/>
+	<action itemid="40857;2218;2131;2138;7888;23541;2196" event="script" value="custom/necklace.lua"/>
+	<action itemid="8300" event="script" value="custom/immune.lua"/>
+	<action itemid="21703" event="script" value="custom/invis_crystal.lua"/>
+	<!-- Default script, responsible for destroyItem -->
+	<action default="yes" event="script" value="default.lua"/>
+
+	<!-- Quests -->
+	<action actionid="2000" event="script" value="quests/system.lua"/>
+	<action itemid="1740;1747-1749" event="script" value="quests/quests.lua"/>
+	<action uniqueid="8000-8090;9003" event="script" value="custom/quests/quests.lua"/>
+	<action uniqueid="10004" event="script" value="custom/quests/demon_skeleton/0lvl_arena.lua"/>
+	<action uniqueid="30030" event="script" value="custom/quests/dragon_quest/drag_annih.lua"/>
+	<action uniqueid="15284-15287" event="script" value="custom/quests/warlock/anvils.lua"/>
+	<action actionid="15435" event="script" value="custom/quests/fury/elemental_sphrese.lua"/>
+	<action uniqueid="44705" event="script" value="custom/quests/hydra/hydra_levers.lua"/>
+	<action uniqueid="5000-5004" event="script" value="custom/quests/medusa/quests_room.lua"/>
+	<action uniqueid="44706" event="script" value="custom/quests/medusa/quests_room.lua"/>
+	<action uniqueid="44707" event="script" value="custom/quests/sea_serpent/quest_chest.lua"/>
+	<action uniqueid="44708" event="script" value="custom/quests/necro/necro_quest_room.lua"/>
+	<action uniqueid="30015" event="script" value="custom/quests/ghastly_dragon/ghastly_anhi.lua"/>
+	<action uniqueid="15438" event="script" value="custom/quests/behemoth/behemoth_quest.lua"/>
+	<action uniqueid="15439" event="script" value="custom/quests/undead_dragon/undead_quest.lua"/>
+	<action actionid="18001" script="custom/quests/lizard_chosen/tiledoor.lua" />  
+    <action actionid="18002" script="custom/quests/lizard_chosen/tiledoor1.lua" /> 
+    <action actionid="18003" script="custom/quests/lizard_chosen/tiledoor2.lua" /> 
+    <action actionid="18004" script="custom/quests/lizard_chosen/tiledoor3.lua" />  
+    <action actionid="18005" script="custom/quests/lizard_chosen/tiledoor4.lua" /> 
+    <action uniqueid="10083" event="script" value="custom/quests/lizard_chosen/lizard_spellbook.lua"/>
+    <action actionid="15440" script="custom/quests/fire_fighter/fighter_quest.lua" /> 
+    <action actionid="15441" script="custom/quests/dtaken_shield/draken_shield.lua" />
+    <action uniqueid="63275" event="script" value="custom/quests/demon_oak_mechanism/demon_oak_mechanism.lua" />
+    <action itemid="8293" event="script" value="custom/quests/demon_oak_mechanism/demon_oak_mechanism.lua"/> 
+    <action itemid="40837;40831;40835;40839;40350" event="script" value="custom/quests/dtaken_shield/container_quest.lua"/>
+    <action itemid="41014" event="script" value="custom/quests/ring_600/jungle_fire.lua"/>
+    <action actionid="15442" script="custom/quests/ring_600/quest_chest.lua" /> 
+
+	<!-- Text -->
+	<action itemid="1957;7722;10122" event="script" value="other/text.lua"/>
+
+	<!-- Weapons enchanting (Gems) -->
+	<action itemid="2146-2147;2149-2150;7759-7762" event="script" value="other/enchanting.lua"/>
+
+	<!-- Change gold -->
+	<action itemid="2148;2152;2157;2160" event="script" value="other/changegold.lua"/>
+
+	<!-- Tools -->
+	<action itemid="2420;2442" event="script" value="tools/machete.lua"/>
+	<action itemid="2550" event="script" value="tools/scythe.lua"/>
+	<action itemid="2580" event="script" value="tools/fishing_rod.lua" allowfaruse="1"/>
+	<action itemid="2554;5710" event="script" value="tools/shovel.lua"/>
+	<action itemid="2120;7731" event="script" value="tools/rope.lua"/>
+	<action itemid="5908;5942" event="script" value="tools/skinning.lua"/>
+	<action itemid="10511;10513;10515" event="script" value="tools/squeeze.lua"/>
+	<action itemid="41988" event="script" value="decrease.lua"/>
+
+	<!-- Consumables (Liquids+Foods) -->
+	<action itemid="1775;2005-2009;2011-2015;2023;2031-2034;2562;2574-2577;3941-3942;5553;10150" event="script" value="liquids/containers.lua"/>
+	<action itemid="6558" event="script" value="liquids/demonic_blood.lua"/>
+	<action itemid="7618;8704" event="script" value="liquids/potions.lua"/>
+	<action itemid="7439" event="script" value="liquids/berserk_potion.lua"/>
+	<action itemid="7440" event="script" value="liquids/mastermind_potion.lua"/>
+	<action itemid="7443" event="script" value="liquids/bullseye_potion.lua"/>
+	<action itemid="8474" event="script" value="liquids/antidote_potion.lua"/>
+	<action itemid="2328;2362;2666-2691;2695-2696;2787-2796;5097;5678;6125;6278-6279;6393-6394;6501;6541-6545;6569;6574;7245;7372-7377;7909;7963;8112;8838-8845;8847;9005;9114;10454;11246;11429;12415-12418;12638-12639" event="script" value="foods/food.lua"/>
+	<action itemid="9992" event="script" value="foods/rotworm_stew.lua"/>
+	<action itemid="9993" event="script" value="foods/hydra_tongue_salad.lua"/>
+	<action itemid="9994" event="script" value="foods/roasted_dragon_wings.lua"/>
+	<action itemid="9995" event="script" value="foods/fried_tropical_terrorbird.lua"/>
+	<action itemid="9996" event="script" value="foods/banana_chocolate_shake.lua"/>
+	<action itemid="9997" event="script" value="foods/veggie_casserole.lua"/>
+	<action itemid="9998" event="script" value="foods/filled_jalapeno_peppers.lua"/>
+	<action itemid="9999" event="script" value="foods/blessed_steak.lua"/>
+	<action itemid="10000" event="script" value="foods/carrot_cake.lua"/>
+	<action itemid="10001" event="script" value="foods/northern_fishburger.lua"/>
+	<action itemid="12540" event="script" value="foods/coconut_shrimp_bake.lua"/>
+	<action itemid="12542" event="script" value="foods/pot_of_blackjack.lua"/>
+	<action itemid="12543" event="script" value="foods/demonic_candy_ball.lua"/>
+	<action itemid="12544" event="script" value="foods/sweet_mangonaise_elixir.lua"/>
+
+	<!-- Spellbooks -->
+	<action itemid="2175;6120;8190;8900-8904;8918;12647" event="script" value="other/spellbook.lua"/>
+
+	<!-- Construction kits -->
+	<action itemid="3901-3938;5086-5088;6114-6115;6372-6373;7503;7700;7960-7962;8692-8693;9974;10295" event="script" value="other/constructionkits.lua"/>
+	<action itemid="7904-7907" event="script" value="other/furniturebeds.lua"/>
+
+	<!-- Music, instruments -->
+	<action itemid="2070-2085;2094-2095;2332;2364;2367-2374;3951-3953;3957;5786;6123;9561;6572" event="script" value="other/music.lua"/>
+
+	<!-- Teleport (stairs, ladders) -->
+	<action itemid="430;1369;1386;3678;5543;8580;8599;10035;13010" event="script" value="other/teleport.lua"/>
+
+	<!-- Bread Creating -->
+	<action itemid="2692;2694" event="script" value="other/createbread.lua"/>
+
+	<!-- Doors -->
+		<!-- Doors -->
+	<action itemid="1209-1214;1219-1262;1539-1542;3535-3552;4913-4918;5082-5085;5098-5145;5278-5295;5515-5518;5732-5737;5745-5749;6192-6209;6249-6266;6795-6802;6891-6908;7033-7050;7054-7057;8541-8558;9165-9184;9267-9284;10268-10285;10468-10486;10775-10777;10780-10786;10789-10792;12092-12105;12188-12190;12193-12199;12202-12205" event="script" value="other/doors.lua"/>
+		<!-- Keys -->
+	<action itemid="2086-2092;10032;10091" event="script" value="other/keys.lua"/>
+		<!-- Windows -->
+	<action itemid="5303-5305;6436-6473;6788-6791;7025-7032;10264-10267;10488-10491" event="script" value="other/windows.lua"/>
+
+	<!-- Watches -->
+	<action itemid="1728-1731;1877;1881;2036;6091-6092;8187" event="script" value="other/watch.lua"/>
+
+	<!-- Reaction -->
+	<action itemid="5080;5669;5791;6512;6388;6566;8974;8977;8981;8982" event="script" value="other/reaction.lua"/>
+	<action itemid="8985;9002;9004;10018;10063-10064;10107-10108;10318;10718-10719" event="script" value="other/reaction.lua"/>
+
+	<!-- Other -->
+	<action itemid="2566;2096" event="script" value="other/pumpkinhead.lua"/>
+	<action itemid="2114" event="script" value="other/piggybank.lua"/>
+	<action itemid="2600" event="script" value="tools/inkwell.lua"/>
+	<action itemid="2785" event="script" value="other/blueberrybush.lua"/>
+	<action itemid="5792-5797" event="script" value="other/dice.lua"/>
+	<action itemid="6576" event="script" value="other/fireworksrocket.lua"/>
+	<action itemid="6578" event="script" value="other/partyhat.lua"/>
+	<action itemid="8110" event="script" value="other/present.lua"/>
+	<action itemid="7735" event="script" value="other/spellwand.lua"/>
+	<!--<action itemid="7537;7585" event="script" value="other/spideregg.lua" />-->
+	<action itemid="6561;12424" event="script" value="other/blessings.lua"/>
+
+	<!-- offLineTraining -->
+	<action itemid="1444;1448;1449;3705;3739" event="script" value="other/offlinetraining.lua"/>
+
+	<action itemid="1947" event="buffer"><![CDATA[
+			unregisterCreatureEvent(cid, "vocation_scroll")
+			registerCreatureEvent(cid, "vocation_scroll")
+			_result = false
+		]]></action>
+</actions>

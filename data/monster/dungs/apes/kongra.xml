@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Kongra" nameDescription="a dungeon monster" race="blood" experience="35000" speed="310" dungeon="1" skulled="1" looting="1"><!--dungeon, promoted-->
+	<health now="3500" max="3500"/>
+	<look type="116" corpse="41162" corpseActionId = "41022"/>
+	<level min="100" max="100"/>
+	<targetchange interval="5000" chance="15"/>
+	<strategy attack="100" defense="0"/>
+	<levelconfig experience="250" health="100" damage="80" speed="50" />
+	
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="75"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+         <event name="auto_loot"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-200"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-130" max="-210">
+			<attribute key="shootEffect" value="largerock"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="30" range="2" min="-130" max="-250">
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+	</attacks>
+	
+	<defenses armor="20" defense="0"/>
+	
+	<voices interval="5000" chance="5">
+		<voice sentence="Hugah!"/>
+		<voice sentence="Ungh! Ungh!"/>
+		<voice sentence="Huaauaauaauaa!"/>
+	</voices>
+	
+	<loot>
+        <item id="5883" countmax="1" chance="5000"/><!-- ape fur -->
+	</loot>
+</monster>

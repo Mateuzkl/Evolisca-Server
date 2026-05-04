@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Metal Gargoyle" nameDescription="a metal gargoyle" race="energy" experience="790000" evented = "8" speed="650" skulled="1" looting="1" manacost="0">
+	<health now="600000" max="600000"/>
+	<look type="601" corpse="41162" />
+	<level min="2800" max="3200"/>
+	<targetchange interval="2000" chance="5" />
+	<strategy attack="100" defense="0" />
+	<levelconfig experience="250" health="100" damage="0" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag isblockable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<script>
+		<event name="auto_loot"/>
+        <event name="orb_bonus"/>
+        <event name="crusd_chest_bonus"/>
+	</script>  
+	<attacks>
+		<attack name="melee" interval="2000" min="-9000" max="-16000"/>
+		<attack name="death" interval="2000" chance="30" length="8" spread="0" min="-10000" max="-14000">
+			<attribute key="areaEffect" value="yellowenergy" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="25" target="1" range="7" radius="3" min="-10000" max="-14000">
+			<attribute key="areaEffect" value="mortarea" />
+			<attribute key="shootEffect" value="suddendeath" />
+		</attack>
+		<attack name="death" interval="2000" chance="30" range="7" target="1" min="-10000" max="-15000">
+      		<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="rednote" />
+    	</attack>
+	</attacks>
+	<defenses armor="60" defense="60" />
+	<elements>
+    <element firePercent="30" />
+    <element earthPercent="30" />
+    <element energyPercent="30" />
+    <element deathPercent="30" />
+    <element physicalPercent="30" />
+    <element holyPercent="30" />
+    <element icePercent="30" />
+  </elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity earth="1" />
+		<immunity paralyze="1" />
+		<immunity lifedrain="1" />
+	</immunities>
+	<voices interval="2000" chance="5">
+		<voice sentence="*click*" />
+		<voice sentence="*clonk*" />
+		<voice sentence="*stomp*" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="80" chance="43750"/><!-- gold coin -->
+		<item id="2148" countmax="75" chance="43750"/><!-- gold coin -->
+		<item id="2152" countmax="50" chance="65000"/><!-- Platinum Coin -->
+		<item id="25380" countmax="1" chance="50"/><!-- talent token -->
+		<item id="23564" countmax="1" chance="100"/><!-- metal jaws -->
+		<item id="3983;2495;2469;7894;8888;2500;2472;8885;8884" countmax="1" chance="4000" /><!-- legs -->
+		<item id="5462;2644;11118;11240;2537;2514;2499" countmax="1" chance="3000" /><!-- great shield;demon shield;crystal boots -->
+		<item id="40407" chance="300"/><!-- star coins -->
+	</loot>
+</monster>

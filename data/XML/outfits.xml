@@ -1,0 +1,646 @@
+<?xml version="1.0"?>
+<outfits>
+    <outfit id="1"> <!-- from npc in retworm-->
+        <list gender="0" lookType="136" name="Citizen"/> 
+        <list gender="1" lookType="128" name="Citizen"/>
+    </outfit>
+
+    <outfit id="2" quest="678785"> <!-- from Sabry npc-->
+        <list gender="0" lookType="137" name="Hunter"/> 
+        <list gender="1" lookType="129" name="Hunter"/>
+    </outfit>
+
+    <outfit id="3" quest="678697"> <!-- from npc Drakonix-->
+        <list gender="0" lookType="138" name="Mage"/> 
+        <list gender="1" lookType="130" name="Mage"/>
+    </outfit>
+
+    <outfit id="4"> <!-- Cosmetics system-->
+        <list gender="0" lookType="139" name="Knight"/> 
+        <list gender="1" lookType="131" name="Knight"/>
+    </outfit>
+
+    <outfit id="5" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="140" name="Noblewoman"/> 
+        <list gender="1" lookType="132" name="Nobleman"/>
+    </outfit>
+
+    <outfit id="6" premium="no" quest="678788"> <!--from npc Salem-->
+        <list gender="0" lookType="141" name="Summoner"/> 
+        <list gender="1" lookType="133" name="Summoner"/>
+    </outfit>
+
+    <outfit id="7" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="142" name="Warrior"/> 
+        <list gender="1" lookType="134" name="Warrior"/>
+    </outfit>
+
+    <outfit id="8" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="147" name="Barbarian"/> 
+        <list gender="1" lookType="143" name="Barbarian"/>
+    </outfit>
+
+    <outfit id="9" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="148" name="Druid"/> 
+        <list gender="1" lookType="144" name="Druid"/>
+    </outfit>
+
+    <outfit id="10" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="149" name="Wizard"/> 
+        <list gender="1" lookType="145" name="Wizard"/>
+    </outfit>
+
+    <outfit id="11" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="150" name="Oriental"/> 
+        <list gender="1" lookType="146" name="Oriental"/>
+    </outfit>
+
+    <outfit id="12" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="155" name="Pirate"/> 
+        <list gender="1" lookType="151" name="Pirate"/>
+    </outfit>
+
+    <outfit id="13" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="156" name="Assassin"/> 
+        <list gender="1" lookType="152" name="Assassin"/>
+    </outfit>
+
+    <outfit id="14" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="157" name="Beggar"/> 
+        <list gender="1" lookType="153" name="Beggar"/>
+    </outfit>
+
+    <outfit id="15" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="158" name="Shaman"/> 
+        <list gender="1" lookType="154" name="Shaman"/>
+    </outfit>
+
+    <outfit id="16" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="252" name="Norsewoman"/> 
+        <list gender="1" lookType="251" name="Norseman"/>
+    </outfit>
+
+    <outfit id="17" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="269" name="Nightmare"/> 
+        <list gender="1" lookType="268" name="Nightmare"/>
+    </outfit>
+
+    <outfit id="18" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="270" name="Jester"/> 
+        <list gender="1" lookType="273" name="Jester"/>
+    </outfit>
+
+    <outfit id="19" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="279" name="Brotherhood"/> 
+        <list gender="1" lookType="278" name="Brotherhood"/>
+    </outfit>
+
+    <outfit id="20" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="288" name="Demonhunter"/> 
+        <list gender="1" lookType="289" name="Demonhunter"/>
+    </outfit>
+
+    <outfit id="21" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="324" name="Yalaharian"/> 
+        <list gender="1" lookType="325" name="Yalaharian"/>
+    </outfit>
+
+    <outfit id="22" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="336" name="Warmaster"/> 
+        <list gender="1" lookType="335" name="Warmaster"/>
+    </outfit>
+
+    <outfit id="23" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="366" name="Wayfarer"/> 
+        <list gender="1" lookType="367" name="Wayfarer"/>
+    </outfit>
+
+    <outfit id="24" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="514" name="Soil Guardian"/> 
+        <list gender="1" lookType="516" name="Soil Guardian"/>
+    </outfit>
+
+    <outfit id="25" premium="no"> <!-- Cosmetics system-->
+        <list gender="0" lookType="618" name="Glooth Engineer"/> 
+        <list gender="1" lookType="610" name="Glooth Engineer"/>
+    </outfit>   
+
+    <outfit id="26" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1372" name="Rascoohan"/> 
+        <list gender="1" lookType="1371" name="Rascoohan"/>
+    </outfit>
+
+    <outfit id="27" premium="no"> <!-- store -->
+        <list gender="0" lookType="1211" name="Golden"/> 
+        <list gender="1" lookType="1210" name="Golden"/>
+    </outfit>
+
+    <outfit id="28" quest="19636"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="963" name="Retro Warrior"/> 
+        <list gender="1" lookType="962" name="Retro Warrior"/>
+    </outfit>
+
+    <outfit id="29" quest="19635"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="965" name="Retro Summoner"/> 
+        <list gender="1" lookType="964" name="Retro Summoner"/>
+    </outfit>
+
+    <outfit id="30" quest="19634"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="967" name="Retro Noblewoman"/> 
+        <list gender="1" lookType="966" name="Retro Nobleman"/>
+    </outfit>
+
+    <outfit id="31" quest="19632"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="969" name="Retro Mage"/> 
+        <list gender="1" lookType="968" name="Retro Mage"/>
+    </outfit>
+    <outfit id="32" quest="19633"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="971" name="Retro Knight"/> 
+        <list gender="1" lookType="970" name="Retro Knight"/>
+    </outfit>
+
+    <outfit id="33" quest="19631"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="973" name="Retro Hunter"/> 
+        <list gender="1" lookType="972" name="Retro Hunter"/>
+    </outfit>
+    <outfit id="34" quest="19630"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="975" name="Retro Citizen"/> 
+        <list gender="1" lookType="974" name="Retro Citizen"/>
+    </outfit>
+
+    <outfit id="35" premium="no"> <!-- from random box-->
+        <list gender="0" lookType="1271" name="Poltergeist"/>
+        <list gender="1" lookType="1270" name="Poltergeist"/>
+    </outfit>
+
+    <outfit id="36" premium="no" quest="678702"> <!-- frozen dung-->
+        <list gender="0" lookType="1323" name="Revenant"/>
+        <list gender="1" lookType="1322" name="Revenant"/>
+    </outfit>
+
+    <outfit id="37" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1385 " name="Rune Master"/> 
+        <list gender="1" lookType="1384" name="Rune Master"/>
+    </outfit>
+
+    <outfit id="38" premium="no"><!-- store and Cosmetics system-->
+        <list gender="0" lookType="1383" name="Merry Garb"/>
+        <list gender="1" lookType="1382" name="Merry Garb"/>
+    </outfit>
+
+    <outfit id="39" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1289" name="Dragon Slayer"/> 
+        <list gender="1" lookType="1288" name="Dragon Slayer"/>
+    </outfit>
+
+    <outfit id="40" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="635" name="Conjurer"/> 
+        <list gender="1" lookType="634" name="Conjurer"/>
+    </outfit>
+
+    <outfit id="41" premium="no" quest="678737"> <!-- from Remon npc-->
+        <list gender="0" lookType="749" name="Sea Dog"/>
+        <list gender="1" lookType="750" name="Sea Dog"/>
+    </outfit>
+
+    <outfit id="42" premium="no" quest="678972"> <!-- from Sesmo Npc-->
+        <list gender="0" lookType="1127" name="Pumpkin Mummy"/>
+        <list gender="1" lookType="1128" name="Pumpkin Mummy"/>
+    </outfit>
+
+    <outfit id="43" premium="no" quest="678745"> <!-- from npc in rosh island-->
+        <list gender="0" lookType="852" name="Winter Warden"/> 
+        <list gender="1" lookType="853" name="Winter Warden"/>
+    </outfit>
+
+    <outfit id="44" premium="no"> <!-- from event token npc-->
+        <list gender="0" lookType="956" name="Pharaoh"/>
+        <list gender="1" lookType="955" name="Pharaoh"/>
+    </outfit>
+
+    <outfit id="45" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="471" name="Entrepreneur"/> 
+        <list gender="1" lookType="472" name="Entrepreneur"/>
+    </outfit>
+
+    <outfit id="46" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="464" name="Deepling"/> 
+        <list gender="1" lookType="463" name="Deepling"/>
+    </outfit>
+
+    <outfit id="47" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="542" name="Demon"/> 
+        <list gender="1" lookType="541" name="Demon"/>
+    </outfit>
+
+    <outfit id="48" premium="no" quest="678629"><!-- from crusd chest-->
+        <list gender="0" lookType="575" name="Cave Explorer"/> 
+        <list gender="1" lookType="574" name="Cave Explorer"/>
+    </outfit>
+
+    <outfit id="49" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="578" name="Dream Warden"/> 
+        <list gender="1" lookType="577" name="Dream Warden"/>
+    </outfit>
+ 
+    <outfit id="50" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="900" name="Lupine Warden"/> 
+        <list gender="1" lookType="899" name="Lupine Warden"/>
+    </outfit>
+
+    <outfit id="51" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="664" name="Chaos Acolyte"/> 
+        <list gender="1" lookType="665" name="Chaos Acolyte"/>
+    </outfit>
+
+    <outfit id="52" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="666" name="Death Herald"/> 
+        <list gender="1" lookType="667" name="Death Herald"/>
+    </outfit>
+
+    <outfit id="53" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="683" name="Ranger"/> 
+        <list gender="1" lookType="684" name="Ranger"/>
+    </outfit>
+
+    <outfit id="54" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="874" name="Philosopher"/> 
+        <list gender="1" lookType="873" name="Philosopher"/>
+    </outfit>
+
+    <outfit id="55" premium="no"> <!--from addon doll-->
+        <list gender="0" lookType="724" name="Evoker"/> 
+        <list gender="1" lookType="725" name="Evoker"/>
+    </outfit>   
+
+    <outfit id="56" premium="no"> <!-- from daily reward-->
+        <list gender="0" lookType="1244" name="Hand of the Inquisition"/> 
+        <list gender="1" lookType="1243" name="Hand of the Inquisition"/>
+    </outfit>
+
+    <outfit id="57" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1051" name="Siege Master"/> 
+        <list gender="1" lookType="1050" name="Siege Master"/>
+    </outfit>
+
+    <outfit id="58" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1203" name="Void Master"/> 
+        <list gender="1" lookType="1202" name="Void Master"/>
+    </outfit>
+
+    <outfit id="59" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1935" name="Arbalester"/> 
+        <list gender="1" lookType="1936" name="Arbalester"/>
+    </outfit>
+
+    <outfit id="60" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1928" name="Fencer"/> 
+        <list gender="1" lookType="1929" name="Fencer"/>
+    </outfit>
+
+    <outfit id="61" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1926" name="Percht Raider"/> 
+        <list gender="1" lookType="1927" name="Percht Raider"/>
+    </outfit>
+
+    <outfit id="62" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1922" name="Makeshift Warrior"/> 
+        <list gender="1" lookType="1923" name="Makeshift Warrior"/>
+    </outfit>
+
+     <outfit id="63" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1930" name="Formal Dress"/> 
+        <list gender="1" lookType="1931" name="Formal Dress"/>
+    </outfit>
+
+     <outfit id="64" premium="no" quest="678976"> <!-- from npc Tailor-->
+        <list gender="0" lookType="1918" name="Shadowlotus Disciple"/>
+        <list gender="1" lookType="1919" name="Shadowlotus Disciple"/>
+    </outfit>
+
+     <outfit id="65" premium="no" quest="678726"> <!-- from zin npc-->
+        <list gender="0" lookType="1914" name="Ghost Blade"/>
+        <list gender="1" lookType="1915" name="Ghost Blade"/>
+    </outfit>
+
+    <outfit id="66" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="1937" name="Dragon Knight"/> 
+        <list gender="1" lookType="1938" name="Dragon Knight"/>
+    </outfit>
+
+    <outfit id="67" premium="no" quest="678650"> <!-- from npc in Defiler [Ployus]-->
+        <list gender="0" lookType="2161" name="Legendary Warrior"/> 
+        <list gender="1" lookType="2161" name="Legendary Warrior"/>
+    </outfit>
+
+    <outfit id="68" premium="no" quest="678775"> <!-- from npc in rosh [shehab]-->
+        <list gender="0" lookType="2130" name="Darklight Evoker"/> 
+        <list gender="1" lookType="2129" name="Darklight Evoker"/>
+    </outfit>
+
+    <outfit id="69" premium="no"> <!--from npc for dungeon token-->
+        <list gender="0" lookType="2139" name="Flamefury Mage"/> 
+        <list gender="1" lookType="2138" name="Flamefury Mage"/>
+    </outfit>
+
+    <outfit id="70" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="2143" name="Ancient Aucar"/> 
+        <list gender="1" lookType="2144" name="Ancient Aucar"/>
+    </outfit>
+
+    <outfit id="71" premium="no" quest="678647"> <!-- from npc in hydra hunt [little angle]-->
+        <list gender="0" lookType="2134" name="Little Angel"/> 
+        <list gender="1" lookType="2135" name="Little Angel"/>
+    </outfit>
+
+    <outfit id="72" premium="no"> <!-- loot from Little Devil monster-->
+        <list gender="0" lookType="2136" name="Little Devil"/> 
+        <list gender="1" lookType="2137" name="Little Devil"/>
+    </outfit>
+
+    <outfit id="73" premium="no">
+        <list gender="0" lookType="2124" name="Armoured Archer"/>
+        <list gender="1" lookType="2123" name="Armoured Archer"/>
+    </outfit>
+
+    <outfit id="74" premium="no" quest="678798"> <!-- from npc in elder wyrm-->
+        <list gender="0" lookType="2126" name="Decaying Defender"/>
+        <list gender="1" lookType="2125" name="Decaying Defender"/>
+    </outfit>
+
+    <outfit id="75" premium="no" quest="679009"> <!-- from npc Mossad in Plaguesmith -->
+        <list gender="0" lookType="2118" name="Nordic Chieftain"/>
+        <list gender="1" lookType="2117" name="Nordic Chieftain"/>
+    </outfit>
+
+    <outfit id="76" premium="no"> <!-- store and Cosmetics system-->
+        <list gender="0" lookType="2003" name="Fire-Fighter"/>
+        <list gender="1" lookType="2002" name="Fire-Fighter"/>
+    </outfit>
+
+    <outfit id="77" quest="678643"> <!-- from npc in Behemoth hunt [Golden Lord]-->
+        <list gender="0" lookType="1700" name="Demon Lord"/>
+        <list gender="1" lookType="1700" name="Demon Lord"/>
+    </outfit>
+
+    <outfit id="78" quest="678655"> <!-- quest 820-->
+        <list gender="0-3" lookType="160" name="Dwarf"/>    
+    </outfit>
+
+   <outfit id="79" quest="678656"> <!-- quest 420-->
+        <list gender="0-3" lookType="159" name="Elfe"/>    
+    </outfit>
+
+    <outfit id="80" quest="678643"> <!-- craft system-->
+        <list gender="0" lookType="2145" name="Power Rangers"/>
+        <list gender="1" lookType="2142" name="Power Rangers"/>
+    </outfit>
+
+    <outfit id="81" quest="678657"> <!-- craft system-->
+        <list gender="0-3" lookType="1871" name="Super Knight"/>    
+    </outfit>
+
+    <outfit id="82" quest="678658"> <!-- craft system-->
+        <list gender="0-3" lookType="1725" name="The Killer"/>    
+    </outfit>
+
+     <outfit id="83"> <!-- craft system-->
+        <list gender="0" lookType="1400" name="Crown"/>
+        <list gender="1" lookType="1399" name="Crown"/>
+    </outfit>
+
+    <outfit id="84" quest="678681"><!-- quest-->
+        <list gender="0" lookType="1661" name="Saga"/>
+        <list gender="1" lookType="1662" name="Saga"/>
+    </outfit>
+
+    <outfit id="85" quest="678689"><!-- from banshee npc-->
+        <list gender="0" lookType="1136" name="Mythical Elf"/>
+        <list gender="1" lookType="1137" name="Mythical Elf"/>
+    </outfit>
+
+    <outfit id="86" quest="678713"><!-- from npc in new island  The King-->
+        <list gender="0-3" lookType="332" name="The King"/>
+    </outfit>
+
+    <outfit id="87" quest="678730"><!-- from npc in demons  Seth-->
+        <list gender="0-3" lookType="2190" name="The Demon"/>
+    </outfit>
+
+    <outfit id="88" quest="678796"><!-- from npc in  royal man-->
+        <list gender="0-3" lookType="2195" name="Royal Man"/>
+    </outfit>
+
+    <outfit id="89" premium="no"><!-- dungeon 3k -->
+        <list gender="0" lookType="1070" name="Battle Mage"/>
+        <list gender="1" lookType="1069" name="Battle Mage"/>
+    </outfit>
+
+     <outfit id="90" premium="no" quest="678993">
+        <list gender="0" lookType="2214" name="Draccoon Herald"/>
+        <list gender="1" lookType="2213" name="Draccoon Herald"/>
+    </outfit>
+
+    <outfit id="91" premium="no" quest="678994">
+        <list gender="0" lookType="929" name="Festive"/>
+        <list gender="1" lookType="931" name="Festive"/>
+    </outfit>
+
+    <outfit id="92" premium="no" quest="678995">
+        <list gender="0" lookType="2232" name="Frost Tracer"/>
+        <list gender="1" lookType="2231" name="Frost Tracer"/>
+    </outfit>
+
+    <outfit id="93" premium="no" quest="679001">
+        <list gender="0" lookType="2111" name="Gorvash"/>
+        <list gender="1" lookType="2110" name="Gorvash"/>
+    </outfit>
+
+
+     <!-- NEW OUTFIT START FROM HERE -->
+    <outfit id="94"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="1332" name="Jouster"/>
+        <list gender="1" lookType="1331" name="Jouster"/>
+    </outfit>
+
+    <outfit id="95"> 
+        <list gender="0" lookType="1339" name="Moth Cape"/>
+        <list gender="1" lookType="1338" name="Moth Cape"/>
+    </outfit>
+
+    <outfit id="96"> <!-- store -->
+        <list gender="0" lookType="1395" name="Black Outfit"/>
+        <list gender="1" lookType="1394" name="Black Outfit"/>
+    </outfit>
+
+    <outfit id="97" premium="no" quest="679003">
+        <list gender="0" lookType="909" name="Grove Keeper"/>
+        <list gender="1" lookType="908" name="Grove Keeper"/>
+    </outfit>
+
+    <outfit id="98"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="1147" name="Dream Warrior"/>
+        <list gender="1" lookType="1146" name="Dream Warrior"/>
+    </outfit>
+
+    <outfit id="99">  <!-- Cosmetics npc -->
+        <list gender="0" lookType="1103" name="Sinister Archer"/>
+        <list gender="1" lookType="1102" name="Sinister Archer"/>
+    </outfit>
+
+    <outfit id="100">  <!-- Cosmetics npc -->
+        <list gender="0" lookType="1095" name="Discoverer"/>
+        <list gender="1" lookType="1094" name="Discoverer"/>
+    </outfit>
+
+     <outfit id="101"> <!-- from Mercenary task in daily missions-->
+        <list gender="0" lookType="1057" name="Mercenary"/>
+        <list gender="1" lookType="1056" name="Mercenary"/>
+    </outfit>
+
+    <outfit id="102">
+        <list gender="0" lookType="1023" name="Sun Priest"/>
+        <list gender="1" lookType="1024" name="Sun Priest"/>
+    </outfit>
+
+    <outfit id="103"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="1020" name="Herbalist"/>
+        <list gender="1" lookType="1021" name="Herbalist"/>
+    </outfit>
+
+    <outfit id="104">  <!-- store and Cosmetics system -->
+        <list gender="0" lookType="958" name="Trophy Hunter"/>
+        <list gender="1" lookType="957" name="Trophy Hunter"/>
+    </outfit>
+
+    <outfit id="105"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="885" name="Arena Champion"/>
+        <list gender="1" lookType="884" name="Arena Champion"/>
+    </outfit>
+
+    <outfit id="106"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="696" name="Puppeteer"/>
+        <list gender="1" lookType="697" name="Puppeteer"/>
+    </outfit>
+
+     <outfit id="107">  <!-- store and Cosmetics system -->
+        <list gender="0" lookType="694" name="Ceremonial Garb"/>
+        <list gender="1" lookType="695" name="Ceremonial Garb"/>
+    </outfit>
+
+    <outfit id="108"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="636" name="Beastmaster"/>
+        <list gender="1" lookType="637" name="Beastmaster"/>
+    </outfit>
+
+    <outfit id="109"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="632" name="Champion"/>
+        <list gender="1" lookType="633" name="Champion"/>
+    </outfit>
+
+     <outfit id="110">
+        <list gender="0" lookType="620" name="Jersey"/>
+        <list gender="1" lookType="619" name="Jersey"/>
+    </outfit>
+
+    <outfit id="111"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="466" name="Insectoid"/>
+        <list gender="1" lookType="465" name="Insectoid"/>
+    </outfit>
+
+    <outfit id="112"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="845" name="Rift Warrior"/>
+        <list gender="1" lookType="846" name="Rift Warrior"/>
+    </outfit>
+
+    <outfit id="113" quest="679002"> <!-- from roulette system-->
+        <list gender="0" lookType="745" name="Recruiter"/>
+        <list gender="1" lookType="746" name="Recruiter"/>
+    </outfit>
+
+    <outfit id="114"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="732" name="Seaweaver"/>
+        <list gender="1" lookType="733" name="Seaweaver"/>
+    </outfit>
+
+    <outfit id="115"><!-- store and Cosmetics system -->
+        <list gender="0" lookType="433" name="Elementalist"/>
+        <list gender="1" lookType="432" name="Elementalist"/>
+    </outfit>
+
+    <outfit id="116"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="431" name="Afflicted"/>
+        <list gender="1" lookType="430" name="Afflicted"/>
+    </outfit>
+
+    <outfit id="117"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="513" name="Crystal Warlord"/>
+        <list gender="1" lookType="512" name="Crystal Warlord"/>
+    </outfit>
+
+    <outfit id="118"> <!-- store and Cosmetics system -->
+        <list gender="0" lookType="1293" name="Trailblazer"/>
+        <list gender="1" lookType="1292" name="Trailblazer"/>
+    </outfit>
+
+    <outfit id="119"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="1252" name="Orcsoberfest Garb"/>
+        <list gender="1" lookType="1251" name="Orcsoberfest Garb"/>
+    </outfit>
+
+    <outfit id="120">  <!-- Cosmetics npc -->
+        <list gender="0" lookType="1246" name="Breezy Garb"/>
+        <list gender="1" lookType="1245" name="Breezy Garb"/>
+    </outfit>
+
+    <outfit id="121">  <!-- from Little Devil Boss task in daily missions-->
+        <list gender="0" lookType="1207" name="Lion of War"/>
+        <list gender="1" lookType="1206" name="Lion of War"/>
+    </outfit>
+
+    <outfit id="122"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="1174" name="Owl Keeper"/>
+        <list gender="1" lookType="1173" name="Owl Keeper"/>
+    </outfit>
+
+    <outfit id="123"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="1187" name="Guidon Bearer"/>
+        <list gender="1" lookType="1186" name="Guidon Bearer"/>
+    </outfit>
+
+    <outfit id="124"> <!-- Cosmetics npc -->
+        <list gender="0" lookType="1280" name="Herder"/>
+        <list gender="1" lookType="1279" name="Herder"/>
+    </outfit>
+
+    <outfit id="125"> 
+        <list gender="0" lookType="2253" name="Celestial Avenger"/>
+        <list gender="1" lookType="2252" name="Celestial Avenger"/>
+    </outfit>
+
+    <outfit id="126"> 
+        <list gender="0" lookType="2300" name="Blade Dancer"/>
+        <list gender="1" lookType="2299" name="Blade Dancer"/>
+    </outfit>
+
+    <outfit id="127"> 
+        <list gender="0" lookType="2337" name="Beekeeper"/>
+        <list gender="1" lookType="2336" name="Beekeeper"/>
+    </outfit>
+
+     <outfit id="128" quest="679004">  <!-- loot from Toxic Coil-->
+        <list gender="0" lookType="2218" name="Dwarf Geomancer"/>
+        <list gender="1" lookType="2218" name="Dwarf Geomancer"/>
+    </outfit>
+
+     <outfit id="129"> 
+        <list gender="0" lookType="2302" name="Rootwalker"/>
+        <list gender="1" lookType="2301" name="Rootwalker"/>
+    </outfit>
+
+    <outfit id="130" quest="679005">  <!-- roulette_system-->
+        <list gender="0" lookType="2223" name="Tormenter"/>
+        <list gender="1" lookType="2222" name="Tormenter"/>
+    </outfit>
+
+</outfits>

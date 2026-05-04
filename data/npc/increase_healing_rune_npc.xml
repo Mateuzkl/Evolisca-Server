@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Edward" walkinterval="5000" floorchange="0" walkable="0">
+	<health now="100" max="100"/>
+	<look type="132" head="133" body="133" legs="133" feet="133" addons="3"/>
+	
+	<interaction talkradius="4" idletime="30">
+	
+	<interact keywords="hi" focus="1">
+	<keywords>hello</keywords>
+    <response>
+		<action name="script">
+			<![CDATA[
+			local state = getCreatureStorage(cid, PlayerStorageKeys.increase_healing_rune_npc)
+			if(state <= 0) then 
+				selfSay("Do you ready to start? ({yes}/{no})", cid)
+				_state.topic = 1
+			elseif(state == 1) then
+				selfSay("Do you have everything I requested? ({yes}/{no})", cid)
+				_state.topic = 4
+			elseif(state == 2) then
+				selfSay("I am expressing my readiness to demonstrate that I am fully prepared to take responsibility for this task. ({yes})", cid)
+				_state.topic = 5	
+			elseif(state == 4) then
+				if(getPlayerItemCount(cid, 36168) >= 200 and getPlayerItemCount(cid, 40407) >= 500 and getPlayerItemCount(cid, 2157) >= 1000) then
+				doPlayerRemoveItem(cid, 36168, 200)
+				doPlayerRemoveItem(cid, 40407, 500)
+				doPlayerRemoveItem(cid, 2157, 1000)
+				doCreatureSetStorage(cid, PlayerStorageKeys.increase_healing_rune_npc, 5)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned a 2 talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("Bring me 200x tagralt nuggets (dropped by Shenlong), 500x star coins, 1000 gold nuggets.", cid)
+			end
+			_state.isidle = true  
+			elseif(state == 5) then
+				selfSay("Are you ready for the final mission? ({yes})", cid)	
+				_state.topic = 7
+			elseif(state == 6) then
+				selfSay("Do you have everything I requested? ({yes}/{no})", cid)
+				_state.topic = 9
+			else
+				selfSay("Got nothing to say.", cid)
+				_state.isidle = true
+			end
+			]]> 
+		</action>
+	</response>
+	</interact>
+
+	
+	<interact keywords="yes" topic="1">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 200x hard-boiled hydra eggs (dropped by Acid Hydra), 500x star coins, 1000 gold nuggets and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.increase_healing_rune_npc, 1)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="yes" topic="4">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 38782) >= 200 and getPlayerItemCount(cid, 40407) >= 500 and getPlayerItemCount(cid, 2157) >= 1000) then
+				doPlayerRemoveItem(cid, 40407, 500)
+				doPlayerRemoveItem(cid, 2157, 1000)
+				doPlayerRemoveItem(cid, 38782, 200)
+				doCreatureSetStorage(cid, PlayerStorageKeys.increase_healing_rune_npc, 2)
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+				selfSay("Congratulations! You've earned a 2 talent point.", cid)
+				doGratz(cid)
+			else
+				selfSay("Bring me 200x hard-boiled hydra eggs (dropped by Acid Hydra), 500x star coins, 1000 gold nuggets.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+<interact keywords="yes" topic="5">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			selfSay("Bring me 200x tagralt nuggets (dropped by Shenlong), 500x star coins, 1000 gold nuggets and once you return, I will reward you for your effort.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.increase_healing_rune_npc, 4)	
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+
+	<interact keywords="yes" topic="7">
+    <response>
+		<action name="script">
+		<![CDATA[  
+			selfSay("Then bring me 1x sea horse figurine (dropped by Meghanada), 500x star coins, 1000x gold nuggets.", cid)
+			doCreatureSetStorage(cid, PlayerStorageKeys.increase_healing_rune_npc, 6)
+			_state.isidle = true
+		]]> 
+		</action>
+	</response>
+	</interact>
+
+	<interact keywords="yes" topic="9">
+    <response>
+		<action name="script">
+		<![CDATA[ 
+			if(getPlayerItemCount(cid, 36158) >= 1 and getPlayerItemCount(cid, 40407) >= 500 and getPlayerItemCount(cid, 2157) >= 1000) then
+				doPlayerRemoveItem(cid, 36158, 1)
+				doPlayerRemoveItem(cid, 40407, 500)
+				doPlayerRemoveItem(cid, 2157, 1000)
+				doCreatureSetStorage(cid, PlayerStorageKeys.increase_healing_rune_npc, 7)			
+				addAttributePoint(cid)
+				addAttributePoint(cid)
+			if getPlayerVocation(cid) == 4 or getPlayerVocation(cid) == 8 or getPlayerVocation(cid) == 12 then
+			setPlayerStorageValue(cid, PlayerStorageKeys.upgraded_healing_rune, 1000)
+			setPlayerStorageValue(cid, PlayerStorageKeys.upgraded_mana_rune, 400)
+			selfSay("Congratulations! You've earned 2 talent points. Your mana rune healing has increased by +400, and your HP rune healing has increased by +1000", cid)
+			end
+
+			if getPlayerVocation(cid) == 1 or getPlayerVocation(cid) == 5 or getPlayerVocation(cid) == 9 or getPlayerVocation(cid) == 2 or getPlayerVocation(cid) == 6 or getPlayerVocation(cid) == 10 then
+			setPlayerStorageValue(cid, PlayerStorageKeys.upgraded_mana_rune, 2000)
+			selfSay("Congratulations! You've earned 2 talent points. Your mana rune healing has increased by +2000.", cid)
+			end
+
+			if getPlayerVocation(cid) == 3 or getPlayerVocation(cid) == 7 or getPlayerVocation(cid) == 11 then
+			setPlayerStorageValue(cid, PlayerStorageKeys.upgraded_healing_rune, 1000)
+			setPlayerStorageValue(cid, PlayerStorageKeys.upgraded_mana_rune, 1000)
+			selfSay("Congratulations! You've earned 2 talent points. Your mana rune/hp healing has increased by +1000.", cid)
+			end
+				doGratz(cid)
+				_state.isidle = true 
+			else
+				selfSay("Then bring me 1x sea horse figurine (dropped by Meghanada), 500x star coins, 1000x gold nuggets.", cid)
+			end
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>
+	
+	<interact keywords="no">
+    <response>
+		<action name="script">
+		<![CDATA[     
+			selfSay("I knew you didn't have the items.", cid)
+			_state.isidle = true 
+		]]> 
+		</action>
+	</response>
+	</interact>	
+
+	<interact keywords="bye" focus="0">
+    <response>
+	<action name="script">
+		<![CDATA[
+		selfSay("Bye.", cid)
+		_state.isidle = true 
+		]]> 
+	</action>
+	</response>
+	</interact>
+	
+	</interaction>
+</npc>

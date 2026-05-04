@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Minotaur Wizard" nameDescription="an Minotaur Wizard" race="blood" experience="2500000" dungeon="1" skulled="1" looting="1" speed="650"><!--dungeon, promoted-->
+	<health now="3500000" max="3500000"/>
+	<look type="1733" head="133" body="133" legs="133" feet="133" corpse="0" />
+	<level min="4000" max="4000"/>
+	<targetchange interval="4000" chance="10" />
+	<levelconfig experience="250" health="100" damage="50" speed="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<script>
+        <event name="orb_bonus"/>
+        <event name="dungeaon_mobs"/>
+    </script>
+	<attacks>
+		<attack name="Energy Strike" interval="1200" min="-3000" max="-5500"/>
+		<attack name="ranged_stun_stone" interval="2000" chance="10" range="5"/>
+		<attack name="Rage of the Skies" interval="2000" chance="40" min="-3000" max="-5500"/>
+	</attacks>
+	<defenses armor="85" defense="85">
+		<defense name="healing" interval="2000" chance="15" min="6000" max="9000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="40" />
+		<element earthPercent="40" />
+		<element icePercent="40" />
+		<element physicalPercent="40" />
+		<element energyPercent="40" />
+		<element deathPercent="40" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Learrn tha secrret uf deathhh!"/>
+		<voice sentence="Kaplar!"/>
+	</voices>
+	<loot>
+	</loot>
+</monster>
